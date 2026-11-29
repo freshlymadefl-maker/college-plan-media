@@ -1,5 +1,10 @@
 # Answer bank log (newest first)
 
+## 2026-11-29
+- When do UF and FSU early decisions come out, and what does "deferred" mean?
+- When do December SAT scores come out?
+- I heard the Bright Futures test scores went up. Does that affect my junior?
+
 ## 2026-11-22
 - We applied to UF Early Action. When do we hear back, and is it too late to apply Regular?
 - Is there a deadline for the FAFSA, or can we wait until spring?
