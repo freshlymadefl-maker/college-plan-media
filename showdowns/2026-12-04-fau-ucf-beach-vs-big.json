@@ -11,8 +11,8 @@
   "name": "Florida Atlantic University", "short": "FAU", "place": "Boca Raton + 5 more campuses",
   "color": "#003366", "photo": "photos/commons/fau-campus/4.jpg",
   "big": "<3", "bigsmall": "miles to the ocean (Boca)",
-  "bullets": ["700-acre Boca campus, ~94 acres set aside for nature", "6 campuses across South Florida", "Suite-style housing for 4,500+ students in Boca"],
-  "source": "fau.edu (Quick Facts 25, Locations)", "vote": "OWLS"
+  "bullets": ["Apply with the FAU app or the Common App", "6 campuses across South Florida", "Suite-style housing for 4,500+ students in Boca"],
+  "source": "fau.edu (Locations, How to Apply)", "vote": "OWLS"
  },
  "b": {
   "label": "UCF", "sub": "Orlando",
