@@ -1,0 +1,10 @@
+window.CFG={mode:'notes',look:'pastel',dur:10,series:'10th grade',
+hook:{text:'a 10th grade parent’s winter break checklist ✔️',size:54,y:170},
+title:'winter break (the gentle version)',date:'for my 10th grader 🧡',lnSize:42,
+lines:[{t:0.4,check:true,text:'sleep in. seriously.'},
+ {t:1.5,check:true,text:'ask: “what class do you want next year?”'},
+ {t:2.7,check:true,text:'add this fall’s awards to the brag folder'},
+ {t:3.9,check:true,text:'log any service hours (your district approves them)'},
+ {t:5.2,check:true,text:'one fun thing together. no college talk.'}],
+doodles:[{n:'heart-coral',x:910,y:1500,w:80,rot:10,t:5.2},{n:'star-gold',x:80,y:1510,w:80,rot:-10,t:2.7}],
+end:{t:7.0,text:'Save this for break + send to a 10th grade parent',y:1550}};

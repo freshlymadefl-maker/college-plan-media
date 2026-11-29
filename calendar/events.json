@@ -525,6 +525,13 @@
   "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
  },
  {
+  "date": "2027-02-23",
+  "title": "SAT late registration deadline (Mar 6 test)",
+  "who": "Juniors + seniors",
+  "note": "11:59pm ET; additional fees may apply.",
+  "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+ },
+ {
   "date": "2027-02-27",
   "title": "ACT national test date",
   "who": "Juniors + seniors",
@@ -532,11 +539,25 @@
   "src": "https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html"
  },
  {
+  "date": "2027-03-01",
+  "title": "USF rolling application deadline (fall/summer 2027)",
+  "who": "Seniors",
+  "note": "Materials due Mar 15; rolling decisions start in early March.",
+  "src": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx"
+ },
+ {
   "date": "2027-03-06",
   "title": "SAT test day",
   "who": "Juniors",
   "note": "",
   "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+ },
+ {
+  "date": "2027-03-15",
+  "title": "USF rolling materials deadline",
+  "who": "Seniors",
+  "note": "For students who applied by the Mar 1 rolling deadline.",
+  "src": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx"
  },
  {
   "date": "2027-04-01",

@@ -1,0 +1,11 @@
+window.CFG={mode:'notes',look:'xmas',dur:10,
+hook:{text:'Dear Santa letter: Florida senior parent edition 🎅',size:52,y:170},
+title:'Dear Santa,',date:'December 3 · from a senior parent',lnSize:46,
+lines:[{t:0.5,text:'all I want this year:'},
+ {t:1.4,text:'🎁 one portal that says “congrats”'},
+ {t:2.5,text:'🎁 a teen who answers texts in under 3 hours'},
+ {t:3.7,text:'🎁 one dinner without the word “deadline”'},
+ {t:4.9,text:'🎁 FSU materials in by Dec 8 (please)'},
+ {t:6.1,text:'P.S. I’ve been very good. I only refreshed the portal 41 times today.'}],
+doodles:[{n:'star-gold',x:900,y:300,w:80,rot:12,t:1.4}],
+end:{t:7.7,text:'Send to a senior parent who deserves a nap 🎄',y:1540}};

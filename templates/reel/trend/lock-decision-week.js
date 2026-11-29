@@ -1,0 +1,10 @@
+window.CFG={mode:'lock',look:'dark',dur:10,
+hook:{text:'a senior parent’s lock screen during decision week 📱',size:50,y:110},
+time:'7:02',date:'Sunday, December 6',
+notifs:[{t:0.5,app:'Messages',icon:'💬',title:'Class of 2027 Parents (38)',text:'did anyone else hear from UCF Friday??'},
+ {t:1.6,app:'Calendar',icon:'📅',title:'Wed, Dec 9',text:'USF early action decisions'},
+ {t:2.8,app:'Calendar',icon:'📅',title:'Fri, Dec 11',text:'UF Early Decision decisions'},
+ {t:4.0,app:'Email',icon:'🎓',title:'Application portal',text:'Your application status has been updated.'},
+ {t:5.2,app:'Messages',icon:'🙄',title:'My senior',text:'mom pls stop checking my portal'}],
+doodles:[{n:'star-gold',x:930,y:250,w:70,rot:12,t:0}],
+end:{t:6.6,text:'Send to the parent who checks the portal more than their kid 👀',y:1560,size:46}};

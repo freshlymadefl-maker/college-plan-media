@@ -1,0 +1,37 @@
+{
+ "folder": "2026-12-04-showdown-fau-ucf",
+ "pill": "Florida school showdown",
+ "question": "Beach campus or big campus: FAU or UCF?",
+ "vote_q": "Which campus vibe would your senior pick?",
+ "vote_note": "FAU + UCF early action decisions come out today, Dec 4. 🎉",
+ "not_affiliated": "FAU or UCF",
+ "a": {
+  "label": "FAU", "sub": "Boca Raton",
+  "cover": "photos/commons/fau-campus/5.jpg",
+  "name": "Florida Atlantic University", "short": "FAU", "place": "Boca Raton + 5 more campuses",
+  "color": "#003366", "photo": "photos/commons/fau-campus/4.jpg",
+  "big": "<3", "bigsmall": "miles to the ocean (Boca)",
+  "bullets": ["700-acre Boca campus, ~94 acres set aside for nature", "6 campuses across South Florida", "Suite-style housing for 4,500+ students in Boca"],
+  "source": "fau.edu (Quick Facts 25, Locations)", "vote": "OWLS"
+ },
+ "b": {
+  "label": "UCF", "sub": "Orlando",
+  "cover": "photos/commons/ucf-student-union/4.jpg",
+  "name": "University of Central Florida", "short": "UCF", "place": "Orlando",
+  "color": "#B08D2E", "photo": "photos/commons/ucf-student-union/1.jpg",
+  "big": "70,674", "bigsmall": "students (Fall 2025)",
+  "bullets": ["1,420-acre main campus", "112 bachelor's degree programs", "Early action decisions: Dec 4"],
+  "source": "ucf.edu (UCF Facts 2025-26)", "vote": "KNIGHTS"
+ },
+ "second": {
+  "photo": "photos/commons/ucf-student-union/3.jpg",
+  "pill": "Ocean breeze vs. big-campus energy",
+  "title": "Same state, very different vibes 🌴",
+  "lead": "One is a short drive from the Atlantic. The other has 70,674 students in Orlando. Here's how they compare, from each school's own site. Then vote."
+ },
+ "credits": [
+  "\"FAU Parliament Hall\" by Kmgcoolguy4 (CC BY-SA 3.0)",
+  "\"FAU Sean Stein Pavilion\" by Kmgcoolguy4 (CC BY-SA 3.0)",
+  "\"UCF Student Union\" (3 photos) by elisfkc from Orlando, FL (CC BY-SA 2.0)"
+ ]
+}
