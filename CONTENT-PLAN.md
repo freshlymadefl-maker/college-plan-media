@@ -44,6 +44,12 @@ Rules, every week:
 ### Look bank (rotate)
 Clean navy (our classic) · Scrapbook (kraft paper, tape, polaroids, Caveat handwriting, doodles) · Bold color-block (big flat color panels, oversized type, gold accents) · Phone UI (lock screen / notes / chat, light mode and dark mode) · Soft pastel (sky + cream, rounded cards) · Seasonal (Thanksgiving / December / Valentine's palettes) · Retro print (halftone dots, sticker labels, slightly off-register type).
 
+## REEL SAFE ZONE (owner, Nov 30: "be careful because they're very close to the edge… a lot of it is getting cut off" by Instagram's overlays)
+Instagram covers y<200 (header), x>940 for y 860-1600 (like/comment/share/save) and y>1500 (username, audio, caption). Every word and key graphic stays inside x 60-940, y 210-1480.
+- trend-reel.html, native-reel.html and receipt-reel.html now do this automatically (safeLayout: hook below the header, content under the hook, end card anchored above the caption zone, right margin 140px, overflowing content shrinks to fit). Any NEW template must do the same.
+- Before scheduling ANY Reel: `python3 scripts/safe_zone_check.py check.jpg <video.mp4>` and LOOK: no text in the red zones. Videos made elsewhere (desktop runs) get the same check.
+- Nov 30: re-rendered the 13 Reels scheduled Nov 30–Dec 6 that had text under the overlays (audio kept) and swapped them in Metricool.
+
 ## REEL COVERS (owner, Nov 19: "make sure you are choosing a good cover image to use for the reels? most of them are mostly blank") — EVERY Reel and TikTok video
 Why they looked blank: our formats BUILD on screen (empty checklist/tier list/search bar, kinetic words), so frame 0 is nearly empty, and the hook sits near the top where the profile grid's center crop cuts it off.
 Rule: every Instagram/Facebook Reel and every TikTok video gets a custom cover image.

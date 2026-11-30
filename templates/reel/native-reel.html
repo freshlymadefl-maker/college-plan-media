@@ -52,6 +52,11 @@ html.clear, body.clear { background:transparent !important; }  /* bg:'clear' = r
 .logo { position:absolute; left:0; right:0; bottom:110px; text-align:center; }
 .logo img { height:54px; }
 .ar { font-family:'Inter'; font-weight:700; }
+/* SAFE ZONE (owner, Nov 30 2026): keep words inside x 60-940, y 210-1480 so Instagram's
+   buttons (right side) and caption/username (bottom) never cover them. See scripts/safe_zone_check.py. */
+.st,.stack{left:60px;right:140px}
+.phone{left:70px;right:150px}
+.bingo{left:60px;right:140px}
 </style></head>
 <body>
 <div class="bgw" id="bgw"></div>
@@ -74,7 +79,7 @@ else (C.bg||[]).forEach(b => { const d = el('div','bgi',null,document.getElement
 if (C.logo === false) { const lg = document.querySelector('.logo'); lg.innerHTML = C.logoText ? '<span style="font:800 34px Poppins;letter-spacing:6px;color:' + (C.logoColor||'#fff') + '">' + C.logoText + '</span>' : ''; }
 if (Array.isArray(C.bg)) { const dm = el('div','dim',null,document.getElementById('bgw')); if (C.dim != null) dm.style.opacity = C.dim; }
 // hook (frame 0)
-if (C.hook) { const h = sticker(Object.assign({kind:'white', y:220, size:66}, C.hook)); E.push({d:h, t:0}); }
+if (C.hook) { const h = sticker(Object.assign({kind:'white', y:220, size:66}, C.hook)); h.style.top = Math.max(210, C.hook.y==null?220:C.hook.y) + 'px'; E.push({d:h, t:0}); window._hook = h; }
 // stacked items
 if (C.items) { const s = el('div','stack'); s.style.top = (C.itemsTop || 760) + 'px';
   C.items.forEach(o => { const d = o.y != null ? sticker(o) : sticker(o, s); E.push({d, t:o.t*1000, until:o.until!=null?o.until*1000:null}); }); }
@@ -92,7 +97,7 @@ if (C.bingo) { const b = C.bingo, g = el('div','bingo'); g.style.top = (b.y||560
     const k = b.order.indexOf(i); if (k >= 0) E.push({d:ring, t:(b.start + k*b.step)*1000, ring:true}); }); }
 (C.doodles||[]).forEach(o => { const d = el('img','dd'); d.src = '../doodles/' + o.n + '.svg';
   Object.assign(d.style, {left:o.x+'px', top:o.y+'px', width:o.w+'px'}); d.dataset.rot = o.rot||0; E.push({d, t:(o.t||0)*1000, doodle:true}); });
-if (C.end) { const d = sticker(Object.assign({kind:'gold', y:1560, size:56}, {text:C.end.text + (C.end.sub ? '<br><small style="font-size:.72em">' + C.end.sub + '</small>' : ''), y:C.end.y})); E.push({d, t:C.end.t*1000}); }
+if (C.end) { const d = sticker(Object.assign({kind:'gold', y:1560, size:56}, {text:C.end.text + (C.end.sub ? '<br><small style="font-size:.72em">' + C.end.sub + '</small>' : ''), y:C.end.y})); d.style.top = 'auto'; d.style.bottom = '440px'; window._end = d; E.push({d, t:C.end.t*1000}); }
 const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 window.setT = function(t){
   E.forEach(e => {
@@ -109,6 +114,18 @@ window.setT = function(t){
   });
   if (window._msgs) window._msgs.scrollTop = window._msgs.scrollHeight;
 };
+// SAFE ZONE layout, once fonts are loaded: content starts under the hook and stops above the end sticker / caption zone
+function safeLayout(){
+  let y = 210; if (window._hook) y = window._hook.getBoundingClientRect().bottom + 24;
+  let lim = 1480; if (window._end) { const d = window._end; const o = d.style.display; d.style.display = ''; lim = d.getBoundingClientRect().top - 20; d.style.display = o; }
+  const p = document.querySelector('.phone');
+  if (p) { const top = Math.max(parseFloat(p.style.top), y); p.style.top = top + 'px'; p.style.height = Math.min(parseFloat(p.style.height), lim - top) + 'px'; }
+  const s = document.querySelector('.stack'); if (s && parseFloat(s.style.top) < y) s.style.top = y + 'px';
+  const g = document.querySelector('.bingo'); if (g) { if (parseFloat(g.style.top) < y) g.style.top = y + 'px'; const r = g.getBoundingClientRect(); if (r.bottom > lim) { g.style.transformOrigin = '50% 0'; g.style.transform = 'scale(' + Math.max(.6, (lim - r.top) / r.height) + ')'; } }
+  document.querySelectorAll('#root > .st').forEach(d => { if (d === window._hook || d === window._end) return; const t = parseFloat(d.style.top); if (t > 0 && t < y) d.style.top = y + 'px'; if (t > lim - 60) d.style.top = (lim - 140) + 'px'; });
+}
+const _setT0 = window.setT; let _laid = false;
+window.setT = function(t){ if (!_laid && document.fonts.status === 'loaded') { _laid = true; safeLayout(); } _setT0(t); };
 setT(0);
 </script>
 </body></html>

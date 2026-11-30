@@ -10,7 +10,7 @@
 html,body{width:1080px;height:1920px;overflow:hidden}
 body{position:relative;font-family:'Inter',sans-serif;background:radial-gradient(circle at 50% 30%,#1E6B47 0%,#14513A 45%,#0C3626 100%)}
 .snow{position:absolute;border-radius:50%;background:#fff;opacity:.55}
-.hook{position:absolute;left:60px;right:60px;top:90px;text-align:center}
+.hook{position:absolute;left:60px;right:60px;top:210px;text-align:center} /* SAFE ZONE Nov 30: below Instagram's header */
 .hook span{font-family:'Poppins';font-weight:700;font-size:62px;line-height:1.38;background:#fff;color:#8E1B1B;padding:6px 24px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .slot{position:absolute;left:150px;right:150px;height:34px;border-radius:17px;background:#0A2A1D;box-shadow:inset 0 6px 12px rgba(0,0,0,.5)}
 .clip{position:absolute;left:170px;right:170px;overflow:hidden}
@@ -58,7 +58,7 @@ let s='';for(let i=0;i<46;i++){const r=4+((i*37)%9);s+=`<div class="snow" data-x
 document.getElementById('snow').innerHTML=s;
 let laid=false,slotY,clipTop,clipH,steps;
 function lay(){const hb=hookB()+50;slotY=hb;const sl=document.getElementById('slot');sl.style.top=slotY+'px';
- clipTop=slotY+17;const cl=document.getElementById('clip');cl.style.top=clipTop+'px';clipH=1920-150-clipTop;cl.style.height=clipH+'px';
+ clipTop=slotY+17;const cl=document.getElementById('clip');cl.style.top=clipTop+'px';clipH=1480-clipTop;cl.style.height=clipH+'px';
  // y-offset (from paper top) of bottom of each part
  const pt=P.getBoundingClientRect().top;
  steps=C.lines.map((x,i)=>({t:x.t,h:document.getElementById('ln'+i).getBoundingClientRect().bottom-pt+20}));
