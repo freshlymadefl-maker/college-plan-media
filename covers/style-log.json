@@ -66,5 +66,9 @@
  {
   "name": "pn-kinetic-whole-person",
   "style": "split"
+ },
+ {
+  "name": "dorm-math-reel",
+  "style": "card"
  }
 ]
