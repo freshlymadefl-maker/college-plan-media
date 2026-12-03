@@ -70,5 +70,9 @@
  {
   "name": "dorm-math-reel",
   "style": "card"
+ },
+ {
+  "name": "finals-forecast-reel",
+  "style": "split"
  }
 ]

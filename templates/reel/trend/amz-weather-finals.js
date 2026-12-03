@@ -1,0 +1,12 @@
+window.CFG={mode:'weather',look:'xmas',dur:9.5,
+hook:{text:'finals week forecast for my college kid’s dorm 🌨️',size:58,y:160},
+title:'Finals week: one dorm room',sub:'chance of “pray for me 🙏” texts: 100%',
+days:[{t:0.7,d:'MON',icon:'⛈️',note:'2 exams + 1 paper',pct:'care package: sticky tabs'},
+ {t:1.6,d:'TUE',icon:'🌫️',note:'library until close',pct:'care package: a big tumbler'},
+ {t:2.5,d:'WED',icon:'🥶',note:'8am exam, cold walk',pct:'care package: hand warmers'},
+ {t:3.4,d:'THU',icon:'🌪️',note:'“studying” in bed',pct:'care package: a lap desk'},
+ {t:4.3,d:'FRI',icon:'🌙',note:'roommate up at 3am',pct:'care package: white noise machine'},
+ {t:5.2,d:'SAT',icon:'🌤️',note:'phone on a cereal box',pct:'care package: a phone stand'},
+ {t:6.1,d:'SUN',icon:'🌈',note:'LAST EXAM',pct:'home to sleep for 3 days'}],
+doodles:[{n:'star-gold',x:900,y:1700,w:80,rot:10,t:6.1}],
+end:{t:7.2,text:'Shop my picks: link in bio 🛒',sub:'finals week care package ideas',y:1500,c:'#fff'}};
