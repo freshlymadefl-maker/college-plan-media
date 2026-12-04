@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-03T02:19Z",
+ "updated": "2026-12-04T02:18Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/Dgcg8lHpUlA/",
+   "img": "social/img/Dgcg8lHpUlA.jpg",
+   "date": "20261202120615",
+   "label": "Dec 2",
+   "caption": "Visiting a campus over winter break? Save these 7 questions \ud83d\udccc",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/DgSNj02lRIr/",
    "img": "social/img/DgSNj02lRIr.jpg",
@@ -57,14 +65,6 @@
    "date": "20261114120408",
    "label": "Nov 14",
    "caption": "Black Florida seniors: a $40,000 scholarship, due Dec 1. \ud83c\udf93",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/DfrlzthiMds/",
-   "img": "social/img/DfrlzthiMds.jpg",
-   "date": "20261113120559",
-   "label": "Nov 13",
-   "caption": "Best Greek life: FSU or UCF? \ud83c\udfdb\ufe0f",
    "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
