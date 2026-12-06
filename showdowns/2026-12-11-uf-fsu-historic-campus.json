@@ -1,0 +1,59 @@
+{
+ "folder": "2026-12-11-showdown-uf-fsu",
+ "pill": "Florida school showdown",
+ "question": "Prettiest old-school campus: UF or FSU?",
+ "vote_q": "Which brick-and-oak campus wins your heart?",
+ "vote_note": "UF Early Decision results come out by tonight, Dec 11. FSU's early results: Dec 17. 💙",
+ "not_affiliated": "UF or FSU",
+ "a": {
+  "label": "UF",
+  "sub": "Gainesville",
+  "cover": "photos/commons/uf-campus/2.jpg",
+  "name": "University of Florida",
+  "short": "UF",
+  "place": "Gainesville",
+  "color": "#0021A5",
+  "photo": "photos/commons/uf-campus/5.jpg",
+  "big": "2,000",
+  "bigsmall": "acres in Gainesville",
+  "bullets": [
+   "63,148 students (Fall 2025)",
+   "1,000+ buildings on the main campus",
+   "Early Decision results: by Dec 11"
+  ],
+  "source": "news.ufl.edu (UF Facts); admissions.ufl.edu",
+  "vote": "GATORS"
+ },
+ "b": {
+  "label": "FSU",
+  "sub": "Tallahassee",
+  "cover": "photos/commons/fsu-campus/6.jpg",
+  "name": "Florida State University",
+  "short": "FSU",
+  "place": "Tallahassee",
+  "color": "#782F40",
+  "photo": "photos/commons/fsu-campus/3.jpg",
+  "big": "1851",
+  "bigsmall": "year founded",
+  "bullets": [
+   "Oldest continuous site of higher education in Florida",
+   "487.6-acre main campus in Tallahassee",
+   "Early decision + early action results: Dec 17"
+  ],
+  "source": "fsu.edu (About FSU, Fast Facts); admissions.fsu.edu",
+  "vote": "NOLES"
+ },
+ "second": {
+  "photo": "photos/commons/fsu-campus/1.jpg",
+  "pill": "Brick, oaks + palm trees",
+  "title": "Two classic Florida campuses 🌴",
+  "lead": "Red brick, big trees and a lot of history. Here's what each school says about itself. Then vote for the prettiest."
+ },
+ "credits": [
+  "\"Gville UF Auditorium04\" by Ebyabe (CC BY-SA 3.0)",
+  "\"Gville UF Buckman Hall01\" by Ebyabe (CC BY-SA 3.0)",
+  "\"Gray Street entrance to Florida State University\" by The Bushranger (CC BY-SA 4.0)",
+  "\"Legacy Fountain of Florida State University\" by Looking for an A (CC BY-SA 4.0)",
+  "\"Florida State University residence halls\" by Sirberus at English Wikipedia (public domain)"
+ ]
+}

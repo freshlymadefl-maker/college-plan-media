@@ -448,6 +448,13 @@
   "src": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html"
  },
  {
+  "date": "2027-01-13",
+  "title": "UNF standard decisions released",
+  "who": "Seniors",
+  "note": "For applications completed by the Dec 16 standard deadline. Dates subject to change.",
+  "src": "https://www.unf.edu/admissions/freshman.html"
+ },
+ {
   "date": "2027-01-15",
   "title": "USF Regular Decision materials due",
   "who": "Seniors",
@@ -467,6 +474,13 @@
   "who": "Seniors",
   "note": "Decisions Feb 10, 2027.",
   "src": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx"
+ },
+ {
+  "date": "2027-01-21",
+  "title": "FIU regular decisions released (Dec 16 applicants)",
+  "who": "Seniors",
+  "note": "Deposit due May 1, 2027.",
+  "src": "https://admissions.fiu.edu/how-to-apply/freshman-applicant/"
  },
  {
   "date": "2027-01-22",
@@ -546,6 +560,13 @@
   "src": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx"
  },
  {
+  "date": "2027-03-02",
+  "title": "FIU final application deadline (fall 2027)",
+  "who": "Seniors",
+  "note": "Last decisions by Apr 2, 2027.",
+  "src": "https://admissions.fiu.edu/how-to-apply/freshman-applicant/"
+ },
+ {
   "date": "2027-03-06",
   "title": "SAT test day",
   "who": "Juniors",
@@ -565,6 +586,20 @@
   "who": "Seniors",
   "note": "$2,000/yr Florida grant for Hispanic students with a 3.0 unweighted GPA. Apply on the Florida Financial Aid Application (FFAA) by April 1 of senior year. Rule 6A-20.023, F.A.C.; s. 1009.72, F.S.",
   "src": "https://www.flsenate.gov/Laws/Statutes/2025/1009.72"
+ },
+ {
+  "date": "2027-04-01",
+  "title": "CSDDV scholarship: FFAA priority date (children/spouses of deceased or disabled veterans)",
+  "who": "Seniors",
+  "note": "Submit an error-free FFAA by Apr 1 for priority consideration; FDVA certifies eligibility.",
+  "src": "https://nova.edu/financialaid/undergraduate/grants/scholarships-for-children-and-spouses-of-deceased-or-disabled-veterans.html"
+ },
+ {
+  "date": "2027-04-01",
+  "title": "UNF final application deadline (fall 2027)",
+  "who": "Seniors",
+  "note": "",
+  "src": "https://www.unf.edu/admissions/freshman.html"
  },
  {
   "date": "2027-04-16",
