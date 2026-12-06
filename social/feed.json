@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-05T02:18Z",
+ "updated": "2026-12-06T02:18Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DgjGomBiGjd/",
+   "img": "social/img/DgjGomBiGjd.jpg",
+   "date": "20261205013047",
+   "label": "Dec 5",
+   "caption": "UCF Early Action decisions are rolling out today \ud83c\udf89",
+   "type": "FEED_IMAGE"
+  },
+  {
+   "url": "https://www.instagram.com/p/DghqaYMCPkv/",
+   "img": "social/img/DghqaYMCPkv.jpg",
+   "date": "20261204120510",
+   "label": "Dec 4",
+   "caption": "Beach campus or big campus: FAU or UCF? \ud83c\udf34\ud83c\udfeb",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/Dgcg8lHpUlA/",
    "img": "social/img/Dgcg8lHpUlA.jpg",
@@ -49,22 +65,6 @@
    "date": "20261120120502",
    "label": "Nov 20",
    "caption": "Bigger campus energy: UF or UCF? \ud83c\udfeb",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/Df4dvFHCI-F/",
-   "img": "social/img/Df4dvFHCI-F.jpg",
-   "date": "20261118120521",
-   "label": "Nov 18",
-   "caption": "10 activities. 150 characters each. Start the list now. \ud83d\udcdd",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/DfuKY-LCNq4/",
-   "img": "social/img/DfuKY-LCNq4.jpg",
-   "date": "20261114120408",
-   "label": "Nov 14",
-   "caption": "Black Florida seniors: a $40,000 scholarship, due Dec 1. \ud83c\udf93",
    "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
