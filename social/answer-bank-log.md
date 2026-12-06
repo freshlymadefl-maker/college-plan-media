@@ -1,5 +1,10 @@
 # Answer bank log (newest first)
 
+## 2026-12-06
+- My senior invited me to the FAFSA. Do I need my own account, and what if I skip my part?
+- Besides Bright Futures, is there Florida grant money for families with need?
+- Is it too late for the December ACT, and when is the next one?
+
 ## 2026-11-29
 - When do UF and FSU early decisions come out, and what does "deferred" mean?
 - When do December SAT scores come out?
