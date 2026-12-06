@@ -19,6 +19,10 @@
              yir:     {cards:[{t,k,big,small,bg,c,bigSize}]}  year-in-review cards
              math:    {lines:[{t,a,op,b,res,dr}]}  'parent math'
              zoom:    {photo,pos,capY,lines:[{t,text}],punch:{t,text,y,zoom,fx,fy},after:[{t,text,y}]}  zoom-in punch meme (Nov 29)
+             coexist: {tag,pairs:[{t,a,tb,b,ta}]}  'these can coexist btw' (Dec 6)
+             advent:  {doors:[{t,n,m,day,icon,text}]}  advent doors open (Dec 6)
+             tree:    {treeC,items:[{t,x,y,c,text}]}  'my kind of Christmas tree' ornaments (Dec 6)
+             unwrap:  {kicker,tagText,tearT,rows:[{t,text}]}  wrapping-paper reveal (Dec 6); look 'icy' = icy blue snow
              dump:    {pics:[{t,img,label,x,y,w,ar,rot,z,pos}]}  scrapbook photo dump, polaroids + tape (Nov 29) }  Generic UI only: no real app names/logos. -->
 <style>
 @font-face{font-family:'Caveat';src:url(../fonts/caveat-700.woff2);font-weight:400 800}
@@ -168,6 +172,46 @@ body.light .vm,body.pastel .vm{background:#fff;color:#1d2733;border-color:#E3E8E
 .pol .im{width:100%;background-size:cover;background-position:center}
 .pol .lab{font-family:'Caveat Brush','Caveat',cursive;font-size:50px;line-height:1.05;color:#1d2733;text-align:center;padding:14px 6px 18px}
 .pol:before{content:'';position:absolute;top:-22px;left:50%;margin-left:-90px;width:180px;height:48px;background:rgba(241,226,122,.78);transform:rotate(-4deg)}
+/* COEXIST (Dec 6 trend: "these can coexist btw") */
+.cx{position:absolute;left:60px;right:140px;top:470px;z-index:3}
+.cx .pn{position:relative;border-radius:36px;min-height:360px;padding:40px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Poppins';font-weight:700;font-size:56px;line-height:1.18;box-shadow:0 18px 44px rgba(0,0,0,.18)}
+.cx .pn.a{background:#fff;color:#0B2A4A}.cx .pn.b{background:#0B2A4A;color:#fff;margin-top:110px}
+.cx .tx{position:absolute;left:40px;right:40px;top:50%;transform:translateY(-50%)}
+.cx .amp{position:absolute;left:0;right:0;top:360px;height:110px;display:flex;align-items:center;justify-content:center;z-index:4}
+.cx .amp span{font-family:'Caveat Brush','Caveat',cursive;font-size:76px;color:#0B2A4A;background:#F1E27A;padding:0 36px;border-radius:999px;transform:rotate(-3deg);box-shadow:6px 6px 0 #0B2A4A;white-space:nowrap}
+/* ADVENT DOORS (Dec 6: advent / "day X" trend) */
+.av{position:absolute;left:60px;right:140px;top:470px;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:22px;perspective:1800px}
+.av .cell{position:relative;height:300px;border-radius:26px;background:#FFFDF6;box-shadow:inset 0 0 0 5px #E9C46A;overflow:hidden}
+.av .in{position:absolute;inset:0;padding:22px 22px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.av .in b{font-family:'Poppins';font-weight:800;font-size:30px;color:#B5332E;letter-spacing:1px}
+.av .in .ic{font-size:58px;line-height:1.1}
+.av .in p{font-family:'Poppins';font-weight:700;font-size:34px;line-height:1.15;color:#0B2A4A;margin-top:4px}
+.av .dr{position:absolute;inset:0;border-radius:26px;background:#B5332E;transform-origin:left center;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFF7E6;box-shadow:inset 0 0 0 6px #E9C46A;background-image:radial-gradient(rgba(255,255,255,.18) 2px,transparent 2.5px);background-size:26px 26px}
+.av .dr.g{background-color:#1E6B47}
+.av .dr .n{font-family:'Poppins';font-weight:800;font-size:120px;line-height:1}
+.av .dr .m{font-family:'Poppins';font-weight:700;font-size:30px;letter-spacing:4px}
+.av .dr i{position:absolute;right:26px;top:50%;width:18px;height:18px;border-radius:50%;background:#E9C46A}
+/* TREE (Dec 6 trend: "my kind of Christmas tree") */
+.trw{position:absolute;left:60px;right:140px;top:440px;height:760px;z-index:3}
+.trw svg{position:absolute;left:50%;margin-left:-280px;top:10px;width:560px;height:731px}
+.orn{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;z-index:4}
+.orn .ball{width:54px;height:54px;border-radius:50%;box-shadow:inset -8px -8px 0 rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.25)}
+.orn .lbl{margin-top:6px;font-family:'Poppins';font-weight:700;font-size:40px;line-height:1.12;background:#FFFDF6;color:#0B2A4A;padding:8px 16px;border-radius:14px;text-align:center;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+/* UNWRAP (Dec 6 trend: wrapping-paper reveal) */
+.uw{position:absolute;left:60px;right:140px;top:470px;height:760px;z-index:3}
+.uw .card{position:absolute;inset:0;background:#FFFDF6;border-radius:40px;box-shadow:0 26px 60px rgba(0,0,0,.25);padding:50px 44px;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#0B2A4A}
+.uw .card .k{font-family:'Inter';font-weight:800;font-size:34px;letter-spacing:4px;text-transform:uppercase;color:#B5332E}
+.uw .card .rw{margin-top:22px;font-family:'Poppins';font-weight:700;font-size:50px;line-height:1.15}
+.uw .card .rw b{display:block;font-weight:800;font-size:118px;line-height:1.05;color:#0B2A4A}
+.uw .pp{position:absolute;top:-10px;bottom:-10px;width:55%;border-radius:30px;background-color:#B5332E;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.0) 0 40px,rgba(255,255,255,.22) 40px 52px),radial-gradient(#F3E3B0 5px,transparent 6px);background-size:auto,60px 60px;box-shadow:0 20px 50px rgba(0,0,0,.3);z-index:5}
+.uw .pp.l{left:-10px;clip-path:polygon(0 0,100% 0,90% 8%,100% 16%,88% 25%,100% 34%,90% 42%,100% 51%,88% 60%,100% 69%,90% 78%,100% 87%,92% 94%,100% 100%,0 100%)}
+.uw .pp.r{right:-10px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,8% 94%,0 87%,10% 78%,0 69%,12% 60%,0 51%,10% 42%,0 34%,12% 25%,0 16%,10% 8%)}
+.uw .bow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;font-size:150px}
+.uw .rib{position:absolute;left:50%;margin-left:-26px;top:-10px;bottom:-10px;width:52px;background:#E9C46A;z-index:6}
+.uw .rib2{position:absolute;top:50%;margin-top:-26px;left:-10px;right:-10px;height:52px;background:#E9C46A;z-index:6}
+.uw .tag2{position:absolute;left:50%;top:62%;transform:translateX(-50%) rotate(-4deg);z-index:7;font-family:'Caveat Brush','Caveat',cursive;font-size:64px;background:#FFFDF6;color:#0B2A4A;padding:8px 34px;border-radius:14px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+body.icy{background:radial-gradient(rgba(255,255,255,.8) 3px,transparent 3.5px) 0 0/97px 113px,radial-gradient(rgba(255,255,255,.6) 2px,transparent 2.5px) 41px 57px/71px 83px,linear-gradient(175deg,#DDEEFB 0%,#BCD9F2 100%)}
+body.icy .hook span{background:#0B2A4A;color:#fff}
 /* SAFE ZONE (owner, Nov 30 2026: content near the edges was hidden under Instagram's buttons and caption).
    Instagram covers y<200 (header), x>940 for y 860-1600 (like/comment/share/save) and y>1500 (username + caption).
    safeLayout() below keeps every word inside x 60-940, y 210-1480. Check with scripts/safe_zone_check.py. */
@@ -239,6 +283,15 @@ if(M==='zoom'){const z=el('div','zm','<div class="ph"></div><div class="sh"></di
 if(M==='dump'){const dp=el('div','dp');C.pics.forEach(x=>{const d=el('div','pol','<div class="im"></div><div class="lab">'+x.label+'</div>',dp);
   Object.assign(d.style,{left:x.x+'px',top:x.y+'px',width:(x.w||520)+'px'});d.querySelector('.im').style.height=((x.w||520)-44)*(x.ar||1)+'px';d.querySelector('.im').style.backgroundImage='url('+x.img+')';if(x.pos)d.querySelector('.im').style.backgroundPosition=x.pos;
   d.dataset.rot=x.rot||0;d.style.zIndex=10+(x.z||0);E.push({d,t:x.t*1000,kind:'toss'});});}
+if(M==='coexist'){const x=el('div','cx');const A=el('div','pn a',null,x),B=el('div','pn b',null,x);const amp=el('div','amp','<span>'+(C.tag||'can coexist btw')+'</span>',x);
+  C.pairs.forEach((p,i)=>{const nx=C.pairs[i+1];const u=nx?nx.t*1000:null;E.push({d:el('div','tx',p.a,A),t:p.t*1000,until:u,kind:'pop'});E.push({d:el('div','tx',p.b,B),t:p.tb*1000,until:u,kind:'pop'});E.push({d:amp,t:p.ta*1000,until:u,kind:'stamp'});});}
+if(M==='advent'){const a=el('div','av');C.doors.forEach((x,i)=>{const c=el('div','cell','<div class="in"><b>'+x.day+'</b><div class="ic">'+(x.icon||'')+'</div><p>'+x.text+'</p></div><div class="dr'+(i%3===1?' g':'')+'"><div class="n">'+x.n+'</div><div class="m">'+(x.m||'DEC')+'</div><i></i></div>',a);
+  E.push({d:c.querySelector('.dr'),t:x.t*1000,kind:'door'});});}
+if(M==='tree'){const w=el('div','trw','<svg viewBox="0 0 720 940"><polygon points="360,40 600,330 520,330 690,600 590,600 720,860 0,860 130,600 30,600 200,330 120,330" fill="'+(C.treeC||'#1E6B47')+'"/><rect x="320" y="860" width="80" height="80" rx="8" fill="#7A4B2A"/><text x="360" y="95" font-size="110" text-anchor="middle">⭐</text></svg>');
+  C.items.forEach(x=>{const o=el('div','orn','<div class="ball" style="background:'+(x.c||'#B5332E')+'"></div><div class="lbl">'+x.text+'</div>',w);o.style.left=x.x+'px';o.style.top=x.y+'px';at(o,x.t,'drop');});}
+if(M==='unwrap'){const u=el('div','uw');const cd=el('div','card','<div class="k">'+(C.kicker||'')+'</div>',u);(C.rows||[]).forEach(x=>at(el('div','rw',x.text,cd),x.t));
+  const L=el('div','pp l',null,u),Rr=el('div','pp r',null,u),rb=el('div','rib',null,u),rb2=el('div','rib2',null,u),bw=el('div','bow','🎀',u),tg=el('div','tag2',C.tagText||'open me',u);
+  E.push({kind:'tear',t:C.tearT*1000,L,Rr,rb,rb2,bw,tg});}
 (C.doodles||[]).forEach(o=>{const d=el('img','dd');d.src='../doodles/'+o.n+'.svg';Object.assign(d.style,{left:o.x+'px',top:o.y+'px',width:o.w+'px'});d.dataset.rot=o.rot||0;E.push({d,t:(o.t||0)*1000,kind:'doodle'});});
 if(C.end){const e=el('div','endc','<span>'+C.end.text+'</span>'+(C.end.sub?'<small>'+C.end.sub+'</small>':''));if(C.end.y&&C.end.y<1100)e.style.top=C.end.y+'px';if(C.end.size)e.querySelector('span').style.fontSize=C.end.size+'px';if(C.end.c)e.style.color=C.end.c;E.push({d:e,t:C.end.t*1000,kind:'pop'});}
 window.setT=function(t){
@@ -257,6 +310,9 @@ window.setT=function(t){
     if(e.kind==='zoomph'){const pre=Math.min(t,e.t);let sc=1+0.06*pre/Math.max(1,e.t);let tx=0,ty=0;
       if(t>=e.t){const k=ease((t-e.t)/140);sc=sc+(C.punch.zoom||0.75)*k;if(t<e.t+450){tx=Math.sin((t-e.t)/22)*18*(1-(t-e.t)/450);ty=Math.cos((t-e.t)/17)*14*(1-(t-e.t)/450);}}
       e.d.style.transformOrigin=(C.punch.fx||50)+'% '+(C.punch.fy||45)+'%';e.d.style.transform='translate('+tx+'px,'+ty+'px) scale('+sc+')';return;}
+    if(e.kind==='door'){const k=ease((t-e.t)/380);e.d.style.transform=t<e.t?'':'rotateY('+(-110*k)+'deg)';e.d.style.opacity=t<e.t?1:1-k*.4;return;}
+    if(e.kind==='tear'){const k=ease((t-e.t)/450);const on=t>=e.t;e.L.style.transform=on?'translateX('+(-700*k)+'px) rotate('+(-14*k)+'deg)':'';e.Rr.style.transform=on?'translateX('+(700*k)+'px) rotate('+(14*k)+'deg)':'';
+      [e.rb,e.rb2,e.bw,e.tg].forEach(x=>{x.style.opacity=on?Math.max(0,1-k*2):1;});e.bw.style.transform='translate(-50%,-50%) scale('+(on?1+k:1)+') rotate('+(on?40*k:Math.sin(t/180)*6)+'deg)';return;}
     if(e.kind==='flash'){const d2=t-e.t;e.d.style.opacity=d2>=0&&d2<160?(1-d2/160)*.8:0;return;}
     if(e.kind==='stamp3'){e.d.style.opacity=t>=e.t?1:0;const k=ease((t-e.t)/150);e.d.style.transform='rotate(-4deg) scale('+(1.9-.9*k)+')';return;}
     if(e.kind==='toss'){e.d.style.display=t>=e.t?'':'none';const k=e.t<=0?1:ease((t-e.t)/220);const r=+e.d.dataset.rot;e.d.style.transform='translateY('+(-140*(1-k))+'px) rotate('+(r+12*(1-k))+'deg) scale('+(1.15-.15*k)+')';e.d.style.opacity=Math.min(1,k*1.6);return;}
@@ -286,7 +342,7 @@ function safeLayout(){
   let lim=SAFE.bottom;const en=document.querySelector('.endc');
   if(en){const o=show(en);en.style.opacity=1;lim=en.getBoundingClientRect().top-24;en.style.display=o;en.style.opacity=0;}
   window.setT(((C.end&&C.end.t)||C.dur||10)*1000-50);   // measure the fully built state
-  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp'}[M];
+  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp',coexist:'.cx',advent:'.av',tree:'.trw',unwrap:'.uw'}[M];
   if(M==='lock'){document.querySelector('.lk .tm').style.fontSize='160px';const lk=document.querySelector('.lk');const dt=lk.querySelector('.dt');const d=Math.max(0,y-dt.getBoundingClientRect().top);
     ['.dt','.tm','.stackn'].forEach(q=>{const e=lk.querySelector(q);e.style.top=(parseFloat(getComputedStyle(e).top)+d)+'px';});
     fit(lk.querySelector('.stackn'),lim);}

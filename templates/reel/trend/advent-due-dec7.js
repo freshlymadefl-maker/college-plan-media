@@ -1,0 +1,10 @@
+window.CFG={mode:'advent',look:'icy',dur:10,
+hook:{text:'Florida senior parent advent calendar: this week’s doors 🎄',size:50,y:150},
+doors:[{t:0.6,n:'8',day:'TUE DEC 8',icon:'📎',text:'FSU regular materials due'},
+ {t:1.5,n:'9',day:'WED DEC 9',icon:'🎉',text:'USF early action decisions'},
+ {t:2.4,n:'10',day:'THU DEC 10',icon:'🎉',text:'FIU early action decisions'},
+ {t:3.3,n:'11',day:'FRI DEC 11',icon:'📬',text:'UF Early Decision results'},
+ {t:4.2,n:'12',day:'SAT DEC 12',icon:'✏️',text:'ACT test day'},
+ {t:5.1,n:'16',day:'WED DEC 16',icon:'⏰',text:'USF, FIU + UNF deadlines'}],
+doodles:[{n:'star-gold',x:900,y:1440,w:70,rot:10,t:5.1}],
+end:{t:6.6,text:'Send to your carpool group chat 📌',c:'#0B2A4A'}};
