@@ -1,6 +1,0 @@
-voice: en-US-AvaNeural
-rate: +12%
-Number one: the money. Academic pays 100 percent of tuition and fees. Medallion pays 75.
-Number two: the G P A. 3.5 weighted for Academic, 3.0 for Medallion.
-Number three: the test, Class of 2028. A 1350 S A T or 29 A C T. For Medallion, 1200 or 25.
-Number four: the hours. 100 or 75. Paid work hours count too.
