@@ -1,0 +1,10 @@
+window.CFG={mode:'advent',look:'xmas',dur:10,
+hook:{text:'winter break with a senior: the advent calendar 🎄',size:54,y:150},
+doors:[{t:0.6,n:'1',day:'DAY 1',m:'DAY',icon:'🤐',text:'“no college talk, I promise”'},
+ {t:1.5,n:'2',day:'DAY 2',m:'DAY',icon:'☕',text:'“quick question about the essay…”'},
+ {t:2.4,n:'3',day:'DAY 3',m:'DAY',icon:'🤷',text:'“which apps are done?” “most”'},
+ {t:3.3,n:'4',day:'DAY 4',m:'DAY',icon:'😳',text:'“wait, what January 1 one?”'},
+ {t:4.2,n:'5',day:'DAY 5',m:'DAY',icon:'🔍',text:'found a deadline in the group chat'},
+ {t:5.1,n:'6',day:'DAY 6',m:'DAY',icon:'📋',text:'one tracker. zero questions.'}],
+doodles:[{n:'star-gold',x:900,y:1440,w:70,rot:10,t:5.1}],
+end:{t:6.6,text:'every app, every deadline, one sheet ✨',sub:'College Application Tracker: tap the link',c:'#FFF6D8'}};
