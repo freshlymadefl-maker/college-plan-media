@@ -1,0 +1,11 @@
+window.CFG={mode:'notes',look:'xmas',dur:10,lnSize:40,
+hook:{text:'me wrapping my senior’s Christmas gifts that are secretly move-in day prep 🤫🎁',size:50,y:150},
+title:'senior gifts (shhh)',date:'they think it’s just Christmas 🎄',
+lines:[{t:0.6,check:true,text:'handheld steamer <b>(dorm-closet wrinkles)</b>'},
+ {t:1.6,check:true,text:'mini toolkit <b>(wobbly dorm desk)</b>'},
+ {t:2.6,check:true,text:'shower caddy <b>(hall bathroom life)</b>'},
+ {t:3.6,check:true,text:'portable charger <b>(8am to 10pm on campus)</b>'},
+ {t:4.6,check:true,text:'bright luggage tags <b>(move-in day chaos)</b>'},
+ {t:5.6,check:true,text:'sturdy laundry bag <b>(you know why)</b>'}],
+doodles:[{n:'star-gold',x:880,y:1400,w:70,rot:10,t:5.6}],
+end:{t:7.0,text:'Shop my picks: link in bio 🛒',sub:'gifts for college-bound seniors',y:1500,c:'#fff'}};
