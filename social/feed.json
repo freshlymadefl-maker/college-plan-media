@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-06T02:18Z",
+ "updated": "2026-12-07T02:18Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DgkPFfLCG3B/",
+   "img": "social/img/DgkPFfLCG3B.jpg",
+   "date": "20261205120353",
+   "label": "Dec 5",
+   "caption": "National Merit + a Florida school = full cost covered \ud83c\udf93",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/DgjGomBiGjd/",
    "img": "social/img/DgjGomBiGjd.jpg",
@@ -57,14 +65,6 @@
    "date": "20261121120340",
    "label": "Nov 21",
    "caption": "$3,000 a year at 4 Florida HBCUs \ud83c\udf93",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/Df9nS5_iIs1/",
-   "img": "social/img/Df9nS5_iIs1.jpg",
-   "date": "20261120120502",
-   "label": "Nov 20",
-   "caption": "Bigger campus energy: UF or UCF? \ud83c\udfeb",
    "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
