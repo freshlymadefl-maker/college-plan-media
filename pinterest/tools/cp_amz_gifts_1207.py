@@ -53,7 +53,7 @@ PRODUCTS = []
 BASE = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1000px;height:1500px;overflow:hidden;position:relative;font-family:Inter,sans-serif;color:#2A3D54;
  background:linear-gradient(160deg,#F4F9FE 0%,#EAF3FB 45%,#D4E6F7 100%)}
-.top{position:absolute;left:0;right:0;top:64px;text-align:center;padding:0 50px}
+.top{position:absolute;left:0;right:0;top:150px;text-align:center;padding:0 50px}
 .pill{display:inline-block;background:#9B1C1C;color:#fff;font-family:Poppins;font-weight:600;font-size:24px;letter-spacing:.14em;padding:10px 26px;border-radius:999px}
 .h{font-family:Poppins;font-weight:700;color:#0B2A4A;line-height:1.02;letter-spacing:-.025em;white-space:nowrap;margin-top:22px}
 .ser{font-family:Lora,serif;font-style:italic;font-weight:500;color:#5B8DC9;line-height:1.05;white-space:nowrap}
