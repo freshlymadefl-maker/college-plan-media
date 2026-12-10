@@ -1,0 +1,10 @@
+window.CFG={mode:'tree',look:'xmas',dur:9.5,treeC:'#3FA66E',
+hook:{text:'my kind of Christmas tree: freshman home for break edition',size:50,y:150},
+items:[{t:0.7,x:420,y:170,c:'#E9C46A',text:'weighted sleep mask'},
+ {t:1.4,x:250,y:300,c:'#B5332E',text:'heated throw'},
+ {t:2.1,x:500,y:385,c:'#5B8DC9',text:'white noise<br>machine'},
+ {t:2.8,x:250,y:495,c:'#E9C46A',text:'wearable blanket'},
+ {t:3.5,x:500,y:575,c:'#B5332E',text:'hand warmers'},
+ {t:4.2,x:270,y:650,c:'#5B8DC9',text:'a big tumbler'}],
+doodles:[{n:'star-gold',x:860,y:330,w:60,rot:10,t:0}],
+end:{t:5.8,text:'Shop my picks: link in bio 🛒',sub:'gifts for the freshman home for break'}};
