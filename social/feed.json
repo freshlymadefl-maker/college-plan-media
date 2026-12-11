@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-10T02:17Z",
+ "updated": "2026-12-11T02:18Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/Dgv-nO8CIPh/",
+   "img": "social/img/Dgv-nO8CIPh.jpg",
+   "date": "20261210013049",
+   "label": "Dec 10",
+   "caption": "USF Early Action decision day \ud83c\udf89",
+   "type": "FEED_IMAGE"
+  },
+  {
+   "url": "https://www.instagram.com/p/DguidMlCJHt/",
+   "img": "social/img/DguidMlCJHt.jpg",
+   "date": "20261209120532",
+   "label": "Dec 9",
+   "caption": "Florida college prep, grade by grade. Most of it can wait. \ud83e\udde1",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/DgkPFfLCG3B/",
    "img": "social/img/DgkPFfLCG3B.jpg",
@@ -49,22 +65,6 @@
    "date": "20261127120424",
    "label": "Nov 27",
    "caption": "Honors college showdown: USF or FSU? \ud83c\udf93",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/DgKfSzTiP3n/",
-   "img": "social/img/DgKfSzTiP3n.jpg",
-   "date": "20261125120535",
-   "label": "Nov 25",
-   "caption": "Polk parents: college classes at $0, in high school \ud83c\udf93 Send this to a Polk parent in your group chat.",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/DgAL8F_jQ5W/",
-   "img": "social/img/DgAL8F_jQ5W.jpg",
-   "date": "20261121120340",
-   "label": "Nov 21",
-   "caption": "$3,000 a year at 4 Florida HBCUs \ud83c\udf93",
    "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
