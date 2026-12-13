@@ -1,0 +1,122 @@
+[
+ [
+  "cake_17",
+  "peach",
+  "$4.71 an Hour",
+  "for a $90 Cake?",
+  "See your real hourly pay, cake by cake<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/bake_03_party.png",
+  "Chocolate party cake<br>real hourly pay",
+  "$4.71"
+ ],
+ [
+  "order_17",
+  "lavender",
+  "Your Best Month,",
+  "Counted for You",
+  "Orders, sales + average order by month<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Totals add up for you</span>",
+  "pinterest/assets/win/crops/ord_04_avg.png",
+  "March<br>avg order",
+  "$56.00"
+ ],
+ [
+  "pl_17",
+  "sky",
+  "Refunds Come Off",
+  "Your Sales",
+  "Log a refund once, your profit updates<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/pl_05_refund.png",
+  "Refund to<br>customer",
+  "-$42.00"
+ ],
+ [
+  "fsa_18",
+  "blush",
+  "Estimated vs.",
+  "Actual FSA Costs",
+  "Plan it, then log what it really cost<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/fsa_04_actual.png",
+  "Dental cleaning<br>actual cost",
+  "$88.00"
+ ],
+ [
+  "sinking_18",
+  "sage",
+  "Took Money Out?",
+  "Log That Too",
+  "Deposits and withdrawals in one log<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Totals add up for you</span>",
+  "pinterest/assets/win/crops/psp_05_withdrawal.png",
+  "Emergency fund<br>withdrawal",
+  "$75.00"
+ ],
+ [
+  "cake_18",
+  "peach",
+  "$222 Party Cake?",
+  "That's $5.55 a Slice",
+  "Price per serving, figured for you<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/bake_05_slice.png",
+  "Chocolate party cake<br>per serving",
+  "$5.55"
+ ],
+ [
+  "candle_18",
+  "honey",
+  "Every Supply,",
+  "Cost Per Piece",
+  "Wicks, jars, tins + labels broken down<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/candle_04_lower.png",
+  "Amber jar 8 oz<br>cost each",
+  "$1.65"
+ ],
+ [
+  "order_18",
+  "lavender",
+  "Who Still Owes",
+  "on an Order?",
+  "Unpaid balances show up in the alerts<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; No digging through DMs</span>",
+  "pinterest/assets/win/crops/ord_02_unpaid.png",
+  "Order 1014<br>unpaid",
+  "$22.00"
+ ],
+ [
+  "sinking_19",
+  "sage",
+  "Save First,",
+  "Then Spend the Rest",
+  "See what's left of every paycheck<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/psp_02_takehome.png",
+  "Left after<br>saving",
+  "$1,451.43"
+ ],
+ [
+  "pl_18",
+  "sky",
+  "Big Purchase?",
+  "Log It Where It Goes",
+  "Every expense lands in its category<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; No accounting degree needed</span>",
+  "pinterest/assets/win/crops/pl_05_equipment.png",
+  "Big<br>equipment",
+  "$1,250.00"
+ ],
+ [
+  "fsa_19",
+  "blush",
+  "FSA Card or",
+  "Out of Pocket?",
+  "Know which claims still need sending<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Receipts tracked</span>",
+  "pinterest/assets/win/crops/fsa_05_paidwith.png",
+  "Coastal PT<br>not sent yet",
+  "$40.00"
+ ],
+ [
+  "candle_19",
+  "honey",
+  "Is Your Tin Candle",
+  "OK at Wholesale?",
+  "Profit at wholesale, product by product<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/candle_03_tin.png",
+  "4 oz tin<br>at wholesale",
+  "-$0.74"
+ ]
+]
