@@ -1,5 +1,10 @@
 # Answer bank log (newest first)
 
+## 2026-12-13
+- If my senior gets into FSU Early Decision on Dec 17, what do we have to do next?
+- When will my senior find out if they got Bright Futures, and where do we check?
+- Can my kid do Bright Futures service hours over winter break, and what counts?
+
 ## 2026-12-06
 - My senior invited me to the FAFSA. Do I need my own account, and what if I skip my part?
 - Besides Bright Futures, is there Florida grant money for families with need?
