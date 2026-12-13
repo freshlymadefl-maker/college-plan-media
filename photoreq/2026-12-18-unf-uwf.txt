@@ -1,0 +1,4 @@
+unf-lake | University of North Florida Lake Oneida | 6
+unf-trails | University of North Florida nature trail | 6
+uwf-pensacola | University of West Florida Pensacola campus | 8
+uwf-nature | Edward Ball Nature Trail University of West Florida | 6
