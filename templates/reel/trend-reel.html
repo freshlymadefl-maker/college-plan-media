@@ -23,6 +23,8 @@
              advent:  {doors:[{t,n,m,day,icon,text}]}  advent doors open (Dec 6)
              tree:    {treeC,items:[{t,x,y,c,text}]}  'my kind of Christmas tree' ornaments (Dec 6)
              unwrap:  {kicker,tagText,tearT,rows:[{t,text}]}  wrapping-paper reveal (Dec 6); look 'icy' = icy blue snow
+             cheat:   {title,keys:[{t,k}],unlockT,unlock,lines:[{t,text,sm}]}  'major cheat code' (Dec 13)
+             langs:   {q,rows:[{t,lvl,text,c}]}  'what languages do you speak' (Dec 13); yesbut also takes tagA/tagB ('BORN TO:'/'FORCED TO:', Dec 13)
              dump:    {pics:[{t,img,label,x,y,w,ar,rot,z,pos}]}  scrapbook photo dump, polaroids + tape (Nov 29) }  Generic UI only: no real app names/logos. -->
 <style>
 @font-face{font-family:'Caveat';src:url(../fonts/caveat-700.woff2);font-weight:400 800}
@@ -219,6 +221,20 @@ body.icy .hook span{background:#0B2A4A;color:#fff}
 .series{top:205px}
 .tl,.note,.stackn,.sr,.qz,.kb,.yb,.vm,.yr,.mh,.wx,.zcap{left:60px;right:140px}
 .zpunch{left:40px;right:120px}
+/* CHEAT CODE (Dec 13 trend: "major cheat code in life:") */
+.ch{position:absolute;left:60px;right:140px;top:470px;z-index:3;background:#11162A;border-radius:34px;padding:40px 40px 46px;box-shadow:0 0 0 8px #F1E27A,0 26px 60px rgba(0,0,0,.35);color:#fff;font-family:'Poppins'}
+.ch .ttl{font-weight:800;font-size:40px;letter-spacing:5px;color:#7BD389;text-align:center}
+.ch .keys{display:flex;justify-content:center;gap:16px;margin:26px 0 8px;min-height:96px}
+.ch .keys b{width:88px;height:88px;border-radius:50%;background:#2B3359;border:4px solid #5B8DC9;display:flex;align-items:center;justify-content:center;font-size:44px;color:#F1E27A}
+.ch .unl{text-align:center;margin:10px 0 18px}.ch .unl span{display:inline-block;font-weight:800;font-size:54px;letter-spacing:3px;background:#F05A28;color:#fff;padding:6px 30px;border-radius:14px}
+.ch .tip{font-weight:700;font-size:52px;line-height:1.22;text-align:center;margin-top:16px}
+.ch .tip.sm{font-family:'Inter';font-weight:600;font-size:38px;line-height:1.3;color:#DCE7F5}
+/* LANGUAGES (Dec 13 trend: "what languages do you speak?") */
+.lg{position:absolute;left:60px;right:140px;top:470px;z-index:3}
+.lg .q{font-family:'Poppins';font-weight:800;font-size:50px;line-height:1.15;text-align:center;margin-bottom:30px}
+.lg .row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:26px;padding:22px 26px;margin-bottom:20px;box-shadow:0 12px 30px rgba(0,0,0,.15);color:#0B2A4A}
+.lg .row .lv{flex:0 0 auto;font-family:'Inter';font-weight:800;font-size:24px;letter-spacing:2px;text-transform:uppercase;padding:10px 16px;border-radius:12px;color:#0B2A4A}
+.lg .row .nm{font-family:'Poppins';font-weight:700;font-size:44px;line-height:1.15}
 </style></head>
 <body>
 <div id="root"></div>
@@ -261,7 +277,7 @@ if(M==='kinetic'){const k=el('div','kb');C.beats.forEach((x,i)=>{const d=el('div
   const nx=C.beats[i+1];E.push({d,t:x.t*1000,until:nx?nx.t*1000:null,kind:'punch'});});}
 if(M==='tier'){const tl=el('div','tl');const rows={};C.tiers.forEach(x=>{const r=el('div','tr','<div class="lb" style="background:'+x.c+'">'+x.k+(x.label?'<small>'+x.label+'</small>':'')+'</div><div class="its"></div>',tl);rows[x.k]=r.querySelector('.its')});
   C.items.forEach(x=>at(el('div','chip',x.text,rows[x.tier]),x.t,'drop'));}
-if(M==='yesbut'){const y=el('div','yb');const Y=el('div','pn y','<span class="tag">YES…</span>',y),B=el('div','pn b','<span class="tag">BUT…</span>',y);
+if(M==='yesbut'){const y=el('div','yb');const Y=el('div','pn y','<span class="tag">'+(C.tagA||'YES…')+'</span>',y),B=el('div','pn b','<span class="tag">'+(C.tagB||'BUT…')+'</span>',y);
   C.pairs.forEach((x,i)=>{const nx=C.pairs[i+1];E.push({d:el('div','tx',x.yes,Y),t:x.t*1000,until:nx?nx.t*1000:null,kind:'pop'});E.push({d:el('div','tx',x.but,B),t:x.tb*1000,until:nx?nx.t*1000:null,kind:'pop'});});
   if(C.pairs[0].t>0){}}
 if(M==='flip'){const f=el('div','fl');const lab=el('div','lab',null,f);
@@ -292,6 +308,11 @@ if(M==='tree'){const w=el('div','trw','<svg viewBox="0 0 720 940"><polygon point
 if(M==='unwrap'){const u=el('div','uw');const cd=el('div','card','<div class="k">'+(C.kicker||'')+'</div>',u);(C.rows||[]).forEach(x=>at(el('div','rw',x.text,cd),x.t));
   const L=el('div','pp l',null,u),Rr=el('div','pp r',null,u),rb=el('div','rib',null,u),rb2=el('div','rib2',null,u),bw=el('div','bow','🎀',u),tg=el('div','tag2',C.tagText||'open me',u);
   E.push({kind:'tear',t:C.tearT*1000,L,Rr,rb,rb2,bw,tg});}
+if(M==='cheat'){const c=el('div','ch','<div class="ttl">'+(C.title||'MAJOR CHEAT CODE')+'</div><div class="keys"></div><div class="unl"><span>'+(C.unlock||'UNLOCKED ✓')+'</span></div>');
+  (C.keys||[]).forEach(k=>at(el('b','',k.k,c.querySelector('.keys')),k.t,'stamp'));E.push({d:c.querySelector('.unl'),t:C.unlockT*1000,kind:'stamp'});
+  (C.lines||[]).forEach(x=>at(el('div','tip'+(x.sm?' sm':''),x.text,c),x.t));}
+if(M==='langs'){const g=el('div','lg','<div class="q">'+(C.q||'')+'</div>');
+  C.rows.forEach(x=>at(el('div','row','<span class="lv" style="background:'+(x.c||'#F1E27A')+'">'+x.lvl+'</span><span class="nm">'+x.text+'</span>',g),x.t,'drop'));}
 (C.doodles||[]).forEach(o=>{const d=el('img','dd');d.src='../doodles/'+o.n+'.svg';Object.assign(d.style,{left:o.x+'px',top:o.y+'px',width:o.w+'px'});d.dataset.rot=o.rot||0;E.push({d,t:(o.t||0)*1000,kind:'doodle'});});
 if(C.end){const e=el('div','endc','<span>'+C.end.text+'</span>'+(C.end.sub?'<small>'+C.end.sub+'</small>':''));if(C.end.y&&C.end.y<1100)e.style.top=C.end.y+'px';if(C.end.size)e.querySelector('span').style.fontSize=C.end.size+'px';if(C.end.c)e.style.color=C.end.c;E.push({d:e,t:C.end.t*1000,kind:'pop'});}
 window.setT=function(t){
@@ -342,7 +363,7 @@ function safeLayout(){
   let lim=SAFE.bottom;const en=document.querySelector('.endc');
   if(en){const o=show(en);en.style.opacity=1;lim=en.getBoundingClientRect().top-24;en.style.display=o;en.style.opacity=0;}
   window.setT(((C.end&&C.end.t)||C.dur||10)*1000-50);   // measure the fully built state
-  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp',coexist:'.cx',advent:'.av',tree:'.trw',unwrap:'.uw'}[M];
+  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp',coexist:'.cx',advent:'.av',tree:'.trw',unwrap:'.uw',cheat:'.ch',langs:'.lg'}[M];
   if(M==='lock'){document.querySelector('.lk .tm').style.fontSize='160px';const lk=document.querySelector('.lk');const dt=lk.querySelector('.dt');const d=Math.max(0,y-dt.getBoundingClientRect().top);
     ['.dt','.tm','.stackn'].forEach(q=>{const e=lk.querySelector(q);e.style.top=(parseFloat(getComputedStyle(e).top)+d)+'px';});
     fit(lk.querySelector('.stackn'),lim);}

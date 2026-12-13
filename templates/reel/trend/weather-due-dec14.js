@@ -1,0 +1,10 @@
+window.CFG={mode:'weather',look:'xmas',dur:9.5,
+hook:{text:'Florida senior parents: due THIS week 📅',size:56,y:150},
+title:'Senior parent forecast ⛅',sub:'Dec 14–18 · Florida',
+days:[{t:0.5,d:'MON',icon:'☀️',note:'Calm. Enjoy it.'},
+ {t:1.5,d:'TUE',icon:'🌤️',note:'Burger King Scholars app closes',pct:'Dec 15 · 11:59pm CT'},
+ {t:2.7,d:'WED',icon:'⛈️',note:'USF regular · FIU · UNF standard deadlines',pct:'Dec 16'},
+ {t:3.9,d:'THU',icon:'🌩️',note:'FSU early decisions + early action results',pct:'Dec 17'},
+ {t:5.1,d:'FRI',icon:'🌈',note:'Break-ish. Hot cocoa.'}],
+doodles:[{n:'star-gold',x:900,y:300,w:70,rot:10,t:0},{n:'burst-gold',x:80,y:1400,w:90,rot:0,t:5.1}],
+end:{t:6.8,text:'Send to your senior parent group chat ⛈️'}};

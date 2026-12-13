@@ -1,0 +1,10 @@
+window.CFG={mode:'notes',look:'scrap',dur:10,series:'9th & 10th grade parents',
+hook:{text:'2027 resolutions for a 9th grade parent 📝',size:56,y:150},
+title:'2027 resolutions 🎉',date:'9th grade parent edition',
+lines:[{t:0.5,check:true,text:'ask “best part of today?” 🙂'},
+ {t:1.7,check:true,text:'one folder for awards + hours'},
+ {t:2.9,check:true,text:'learn which classes count for Bright Futures'},
+ {t:4.1,check:true,text:'keep ONE activity they love'},
+ {t:5.3,check:true,text:'“proud of you” before “grades?”'}],
+doodles:[{n:'star-orange',x:920,y:1430,w:70,rot:10,t:5.3},{n:'heart-coral',x:80,y:1440,w:70,rot:-8,t:5.3}],
+end:{t:7.2,text:'Save this + send to a 9th grade parent 📝'}};
