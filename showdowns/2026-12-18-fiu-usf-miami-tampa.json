@@ -1,0 +1,57 @@
+{
+ "folder": "2026-12-18-showdown-fiu-usf",
+ "pill": "Florida school showdown",
+ "question": "Miami or Tampa: FIU or USF?",
+ "vote_q": "Big-city campus: which one wins?",
+ "vote_note": "Both had a Dec 16 deadline this week. FIU decisions: Jan 21. USF regular decisions: Feb 10. 💙",
+ "not_affiliated": "FIU or USF",
+ "a": {
+  "label": "FIU",
+  "sub": "Miami",
+  "cover": "photos/commons/fiu-campus/1.jpg",
+  "name": "Florida International University",
+  "short": "FIU",
+  "place": "Miami",
+  "color": "#081E3F",
+  "photo": "photos/commons/fiu-campus/5.jpg",
+  "big": "1250–1380",
+  "bigsmall": "SAT, middle 50%",
+  "bullets": [
+   "Fall admits, weighted GPA middle 50%: 4.1–4.7",
+   "Apply through the Common App",
+   "Dec 16 applicants hear by Jan 21"
+  ],
+  "source": "admissions.fiu.edu",
+  "vote": "PANTHERS"
+ },
+ "b": {
+  "label": "USF",
+  "sub": "Tampa",
+  "cover": "photos/commons/usf-campus/1.jpg",
+  "name": "University of South Florida",
+  "short": "USF",
+  "place": "Tampa",
+  "color": "#006747",
+  "photo": "photos/commons/usf-campus/1.jpg",
+  "big": "1290–1420",
+  "bigsmall": "SAT, middle 50%",
+  "bullets": [
+   "Fall 2026 admits, GPA middle 50%: 4.13–4.58",
+   "No essay; grades go in STARS",
+   "Regular decisions: Feb 10"
+  ],
+  "source": "usf.edu/admissions",
+  "vote": "BULLS"
+ },
+ "second": {
+  "photo": "photos/commons/fiu-campus/2.jpg",
+  "pill": "Two big-city campuses",
+  "title": "Palm trees, city life + a Dec 16 deadline 🌴",
+  "lead": "Here's what each school says about who gets in. Then vote for the city your senior would pick."
+ },
+ "credits": [
+  "\"Florida International University, Deuxieme Maison\" by unknown author (CC BY 3.0)",
+  "\"FIU wow\" and \"FIU ChemistryPhysics\" by Comayagua99 (CC BY-SA 3.0)",
+  "\"USF Marshall Center Running of the Bulls\" by Rick DeBow (public domain)"
+ ]
+}

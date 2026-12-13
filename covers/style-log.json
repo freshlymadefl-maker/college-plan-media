@@ -146,5 +146,65 @@
  {
   "name": "freshman-tree-reel",
   "style": "photo"
+ },
+ {
+  "name": "langs-senior",
+  "style": "card"
+ },
+ {
+  "name": "pn-tier-spring",
+  "style": "split"
+ },
+ {
+  "name": "weather-due-dec14",
+  "style": "scrapbook"
+ },
+ {
+  "name": "bornto-break",
+  "style": "sticky"
+ },
+ {
+  "name": "pn-cheat-folder",
+  "style": "bigtype"
+ },
+ {
+  "name": "cheat-deferred",
+  "style": "card"
+ },
+ {
+  "name": "pn-havent-done",
+  "style": "split"
+ },
+ {
+  "name": "pn-notes-resolutions",
+  "style": "scrapbook"
+ },
+ {
+  "name": "pn-myth6-quiz",
+  "style": "bigtype"
+ },
+ {
+  "name": "texting-fsu-day",
+  "style": "sticky"
+ },
+ {
+  "name": "pn-sideways",
+  "style": "photo"
+ },
+ {
+  "name": "zoom-last-app",
+  "style": "bigtype"
+ },
+ {
+  "name": "pn-kinetic-remember",
+  "style": "scrapbook"
+ },
+ {
+  "name": "meme-uf-stars",
+  "style": "sticky"
+ },
+ {
+  "name": "voiceover-junior-test-dates",
+  "style": "card"
  }
 ]
