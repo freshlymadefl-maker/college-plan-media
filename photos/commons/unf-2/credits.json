@@ -1,0 +1,25 @@
+{
+ "query": "University of North Florida campus Jacksonville",
+ "photos": [
+  {
+   "file": "1.jpg",
+   "title": "File:Georgia Tech Steel Bridge Club Competition.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Georgia_Tech_Steel_Bridge_Club_Competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgia_Tech_Steel_Bridge_Club_Competition.jpg",
+   "artist": "Yuvrajdhadwal",
+   "license": "CC BY 4.0",
+   "width": 1536,
+   "height": 1152
+  },
+  {
+   "file": "2.jpg",
+   "title": "File:Junction of U.S. Route 59 and Interstate 10, Houston, Texas.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Junction_of_U.S._Route_59_and_Interstate_10%2C_Houston%2C_Texas.jpg/1920px-Junction_of_U.S._Route_59_and_Interstate_10%2C_Houston%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Junction_of_U.S._Route_59_and_Interstate_10,_Houston,_Texas.jpg",
+   "artist": "Ken Lund",
+   "license": "CC BY-SA 2.0",
+   "width": 4000,
+   "height": 3000
+  }
+ ]
+}
