@@ -476,6 +476,13 @@
   "src": "https://www.usf.edu/admissions/freshmen/admission-information/dates-deadlines.aspx"
  },
  {
+  "date": "2027-01-15",
+  "title": "FSU Early Decision enrollment deposit due",
+  "who": "Seniors (FSU ED admits)",
+  "note": "ED admits withdraw other applications and deposit by Jan 15. Early Action admits: May 1.",
+  "src": "https://admissions.fsu.edu/deadlines"
+ },
+ {
   "date": "2027-01-21",
   "title": "FIU regular decisions released (Dec 16 applicants)",
   "who": "Seniors",
@@ -609,6 +616,13 @@
   "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
  },
  {
+  "date": "2027-04-20",
+  "title": "SAT late registration deadline (May 1 test)",
+  "who": "Juniors",
+  "note": "Late fee applies. 11:59pm ET.",
+  "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+ },
+ {
   "date": "2027-05-01",
   "title": "UCF Regular Decision application & materials due",
   "who": "Seniors",
@@ -634,6 +648,13 @@
   "title": "Register for the June 5 SAT",
   "who": "Juniors",
   "note": "Late registration until May 25.",
+  "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+ },
+ {
+  "date": "2027-05-25",
+  "title": "SAT late registration deadline (June 5 test)",
+  "who": "Juniors",
+  "note": "Late fee applies. 11:59pm ET.",
   "src": "https://satsuite.collegeboard.org/sat/dates-deadlines"
  },
  {
