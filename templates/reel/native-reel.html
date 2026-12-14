@@ -20,6 +20,9 @@ body { font-family:'Inter',sans-serif; background:#0B2A4A; color:#0B2A4A; positi
 .bgi { position:absolute; inset:-2%; background-size:cover; background-position:center; opacity:0; will-change:transform; }
 .dim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,31,56,.55) 0%, rgba(8,31,56,.15) 35%, rgba(8,31,56,.2) 65%, rgba(8,31,56,.65) 100%); }
 body.sky { background:linear-gradient(165deg,#F4F9FE 0%,#EAF3FB 50%,#D4E6F7 100%); }
+body.xmas { background:radial-gradient(rgba(255,255,255,.55) 3px,transparent 3.5px) 0 0/97px 113px,radial-gradient(rgba(255,255,255,.35) 2px,transparent 2.5px) 41px 57px/71px 83px,radial-gradient(circle at 50% 28%,#1E6B47 0%,#0C3626 75%);color:#fff}  /* Dec 14: December look (same as trend-reel 'xmas') */
+body.xmas .k-white span { color:#9B1C1C; }
+body.xmas .k-gold span { background:#E9C46A; color:#0C3626; }
 body.navy { background:linear-gradient(165deg,#0E3359 0%,#0B2A4A 55%,#081F38 100%); }
 html.clear, body.clear { background:transparent !important; }  /* bg:'clear' = render text only, over a stock video (scripts/render_over_video.py) */
 .st { position:absolute; left:70px; right:70px; text-align:center; transform-origin:center; }

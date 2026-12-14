@@ -206,5 +206,13 @@
  {
   "name": "voiceover-junior-test-dates",
   "style": "card"
+ },
+ {
+  "name": "wishlist-texting-reel",
+  "style": "split"
+ },
+ {
+  "name": "last-minute-langs-reel",
+  "style": "photo"
  }
 ]
