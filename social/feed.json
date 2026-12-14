@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-13T02:18Z",
+ "updated": "2026-12-14T02:18Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/Dg2QiwuFQq5/",
+   "img": "social/img/Dg2QiwuFQq5.jpg",
+   "date": "20261212120254",
+   "label": "Dec 12",
+   "caption": "Disabled veteran parent? Florida may cover tuition. \ud83c\uddfa\ud83c\uddf8",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/Dg1IMfrCGmH/",
    "img": "social/img/Dg1IMfrCGmH.jpg",
@@ -57,14 +65,6 @@
    "date": "20261204120510",
    "label": "Dec 4",
    "caption": "Beach campus or big campus: FAU or UCF? \ud83c\udf34\ud83c\udfeb",
-   "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/Dgcg8lHpUlA/",
-   "img": "social/img/Dgcg8lHpUlA.jpg",
-   "date": "20261202120615",
-   "label": "Dec 2",
-   "caption": "Visiting a campus over winter break? Save these 7 questions \ud83d\udccc",
    "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
