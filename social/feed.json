@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-17T02:20Z",
+ "updated": "2026-12-18T02:20Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DhAkIwUiPXq/",
+   "img": "social/img/DhAkIwUiPXq.jpg",
+   "date": "20261216120648",
+   "label": "Dec 16",
+   "caption": "UF wants an essay. USF doesn't. Here's what 4 Florida schools actually ask for \ud83d\udc49",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/Dg2QiwuFQq5/",
    "img": "social/img/Dg2QiwuFQq5.jpg",
@@ -58,14 +66,6 @@
    "label": "Dec 5",
    "caption": "UCF Early Action decisions are rolling out today \ud83c\udf89",
    "type": "FEED_IMAGE"
-  },
-  {
-   "url": "https://www.instagram.com/p/DghqaYMCPkv/",
-   "img": "social/img/DghqaYMCPkv.jpg",
-   "date": "20261204120510",
-   "label": "Dec 4",
-   "caption": "Beach campus or big campus: FAU or UCF? \ud83c\udf34\ud83c\udfeb",
-   "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
 }
