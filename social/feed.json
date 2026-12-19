@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-18T02:20Z",
+ "updated": "2026-12-19T02:20Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DhEk_LziPiU/",
+   "img": "social/img/DhEk_LziPiU.jpg",
+   "date": "20261218013106",
+   "label": "Dec 18",
+   "caption": "FSU Early Decision and Early Action decisions are here \ud83c\udf89",
+   "type": "FEED_IMAGE"
+  },
   {
    "url": "https://www.instagram.com/p/DhAkIwUiPXq/",
    "img": "social/img/DhAkIwUiPXq.jpg",
@@ -58,14 +66,6 @@
    "label": "Dec 5",
    "caption": "National Merit + a Florida school = full cost covered \ud83c\udf93",
    "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/DgjGomBiGjd/",
-   "img": "social/img/DgjGomBiGjd.jpg",
-   "date": "20261205013047",
-   "label": "Dec 5",
-   "caption": "UCF Early Action decisions are rolling out today \ud83c\udf89",
-   "type": "FEED_IMAGE"
   }
  ]
 }
