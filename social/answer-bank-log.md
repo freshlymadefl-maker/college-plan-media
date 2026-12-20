@@ -1,5 +1,10 @@
 # Answer bank log (newest first)
 
+## 2026-12-20
+- We missed USF's Dec 16 deadline. Can my senior still apply for fall?
+- When should my junior take the SAT this spring, and what are the dates?
+- My kid wants a trade or career program, not a university. Is there Bright Futures for that?
+
 ## 2026-12-13
 - If my senior gets into FSU Early Decision on Dec 17, what do we have to do next?
 - When will my senior find out if they got Bright Futures, and where do we check?
