@@ -1,0 +1,24 @@
+{
+ "name": "fgcu-admission-stats-gpa-sat-act-clt-2026",
+ "title": "FGCU Admission Stats: GPA, SAT, ACT and CLT (and What FGCU Asks For)",
+ "subtitle": "FGCU's freshman admissions averages, the GPA it uses, what to submit and the Fall 2027 deadlines",
+ "slug": "fgcu-admission-stats-gpa-sat-act-clt-2026",
+ "seo_title": "FGCU Admission Stats: GPA, SAT, ACT, CLT + Deadlines",
+ "seo_description": "FGCU freshman averages: 4.16 weighted GPA, 1140 SAT, 23 ACT, 76 CLT. FGCU app or Common App, $30. Early action Nov 1, regular decision March 1.",
+ "tags": [
+  "FGCU",
+  "Guides"
+ ],
+ "recipients": {
+  "web": {
+   "tier_ids": [
+    "free"
+   ]
+  },
+  "email": {
+   "tier_ids": [
+    "premium"
+   ]
+  }
+ }
+}
