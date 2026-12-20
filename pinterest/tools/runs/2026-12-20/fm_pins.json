@@ -1,0 +1,122 @@
+[
+ [
+  "cake_19",
+  "peach",
+  "Eggs, Milk, Vanilla:",
+  "Cost Per Unit",
+  "Every ingredient, priced down to the unit<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/bake_04_eggs.png",
+  "Vanilla extract<br>per fl oz",
+  "$3.4950"
+ ],
+ [
+  "sinking_20",
+  "sage",
+  "Emergency Fund:",
+  "How Much Is Left?",
+  "Every goal shows what's still needed<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/psp_03_emergency.png",
+  "Emergency fund<br>still needed",
+  "$2,375.00"
+ ],
+ [
+  "order_19",
+  "lavender",
+  "Every Due Date,",
+  "Counting Down",
+  "Overdue, due today + due soon alerts<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Alerts update for you</span>",
+  "pinterest/assets/win/crops/ord_03_duedates.png",
+  "Kim D.'s order<br>due in",
+  "3 days"
+ ],
+ [
+  "pl_19",
+  "sky",
+  "What's Your",
+  "Profit Margin?",
+  "Income, costs + margin for the year<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/pl_02_margin.png",
+  "Profit<br>margin",
+  "51%"
+ ],
+ [
+  "fsa_20",
+  "blush",
+  "Track FSA Costs",
+  "for the Whole Family",
+  "Who it's for, what it costs, what's planned<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/fsa_04_family.png",
+  "First aid kit<br>restock",
+  "$60.00"
+ ],
+ [
+  "cake_20",
+  "peach",
+  "Cups to Grams,",
+  "Already Built In",
+  "Grams per cup for flour, sugar + butter<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/bake_04_grams.png",
+  "Butter<br>grams per cup",
+  "227"
+ ],
+ [
+  "sinking_21",
+  "sage",
+  "Already Saved?",
+  "It Counts Too",
+  "Start each goal with what you've set aside<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/psp_03_already.png",
+  "Emergency fund<br>progress",
+  "21%"
+ ],
+ [
+  "fsa_21",
+  "blush",
+  "Your FSA Plan",
+  "in One Sentence",
+  "Know what to spend each week to use it all<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Does the math for you</span>",
+  "pinterest/assets/win/crops/fsa_02_sentence.png",
+  "Still without<br>a plan",
+  "$167.00"
+ ],
+ [
+  "pl_20",
+  "sky",
+  "A Month in the Red?",
+  "You'll See It",
+  "Net profit, month by month<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/pl_02_redmonth.png",
+  "May<br>net profit",
+  "-$1,250.00"
+ ],
+ [
+  "candle_20",
+  "honey",
+  "Fragrance Oil Cost",
+  "Per Ounce",
+  "Every supply broken down to cost per unit<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/candle_04_fragrance.png",
+  "Lavender oil<br>per oz",
+  "$1.5312"
+ ],
+ [
+  "order_20",
+  "lavender",
+  "Every Product + Price",
+  "in One List",
+  "Prices, categories + sales by product<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Totals add up for you</span>",
+  "pinterest/assets/win/crops/ord_05_category.png",
+  "Name sign<br>price",
+  "$45.00"
+ ],
+ [
+  "candle_21",
+  "honey",
+  "What Does Each Jar",
+  "Really Cost?",
+  "Jars, tins + labels, cost per piece<br><span style='display:inline-block;margin-top:14px;font-size:30px;font-weight:700;background:rgba(255,255,255,.75);padding:6px 18px;border-radius:30px'>&#10003; Math tested</span>",
+  "pinterest/assets/win/crops/candle_04_jars.png",
+  "Amber jar 8 oz<br>per each",
+  "$1.6500"
+ ]
+]

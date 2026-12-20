@@ -1,0 +1,11 @@
+window.CFG={mode:'notes',look:'light',dur:10,logo:false,logoText:'FRESHLYMADEFL',logoColor:'#4A3420',
+bg:'linear-gradient(170deg,#FFF8E8 0%,#FBEBC8 60%,#F5DCA8 100%)',
+hook:{text:'things I’m leaving behind in 2026 🕯️ (candle maker edition)',size:56,y:150},
+lnSize:46,title:'leaving in 2026 🕯️',date:'candle maker edition',
+lines:[{t:0.5,text:'❌ pricing like the booth next to me'},
+ {t:1.7,text:'❌ “it’s just a little wax”'},
+ {t:2.9,text:'❌ forgetting jars + wicks cost money'},
+ {t:4.1,text:'❌ wholesale that lost money per jar'},
+ {t:5.4,text:'✅ 2027: I know one costs $11.87 to make'}],
+doodles:[{n:'star-orange',x:920,y:1430,w:70,rot:10,t:5.4},{n:'heart-coral',x:80,y:1440,w:70,rot:-8,t:5.4}],
+end:{t:7.2,text:'2027 me: candle prices that pay me too 🕯️',sub:'Candle Pricing Calculator: tap the link',c:'#4A3420'}};
