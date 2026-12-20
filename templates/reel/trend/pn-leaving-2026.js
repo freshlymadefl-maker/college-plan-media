@@ -1,0 +1,10 @@
+window.CFG={mode:'notes',look:'scrap',dur:10,series:'9th & 10th grade parents',
+hook:{text:'things I’m leaving behind in 2026 ✌️ (9th grade parent edition)',size:54,y:150},
+title:'leaving in 2026 ✌️',date:'9th grade parent edition',
+lines:[{t:0.5,text:'❌ checking the grade portal 6× a day'},
+ {t:1.7,text:'❌ doing the science project at 10pm (it was me)'},
+ {t:2.9,text:'❌ thinking 9th grade “doesn’t count”'},
+ {t:4.1,text:'❌ comparing my kid to the group chat kids'},
+ {t:5.4,text:'✅ taking into 2027: “proud of you” first 💛'}],
+doodles:[{n:'star-orange',x:920,y:1430,w:70,rot:10,t:5.4},{n:'heart-coral',x:80,y:1440,w:70,rot:-8,t:5.4}],
+end:{t:7.2,text:'Send to a 9th grade parent starting fresh in January 💛'}};

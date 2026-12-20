@@ -1,0 +1,10 @@
+window.CFG={mode:'kinetic',look:'xmas',dur:8.5,
+hook:{text:'“what do you want for Christmas?” 🎁',size:58,y:170},
+beats:[{t:0,text:'me, a senior parent:',size:96,c:'#fff'},
+ {t:1.3,text:'every app',size:150,c:'#E9C46A'},
+ {t:2.2,text:'SUBMITTED',size:150,c:'#fff',bg:'#B5332E'},
+ {t:3.3,text:'STARS: done ✅',size:120,c:'#fff'},
+ {t:4.4,text:'and one nap.',size:140,c:'#E9C46A'},
+ {t:5.4,text:'😴🎄',size:220,c:'#fff'}],
+doodles:[{n:'star-gold',x:900,y:1380,w:80,rot:10,t:1.3},{n:'plus-mist',x:90,y:1400,w:70,rot:0,t:3.3}],
+end:{t:6.4,text:'Send to the senior parent who wants the same thing 🎄'}};

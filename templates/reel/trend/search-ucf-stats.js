@@ -1,0 +1,10 @@
+window.CFG={mode:'search',look:'light',dur:9.5,
+hook:{text:'what does it actually take to get into UCF? 🔍',size:58,y:160},
+query:'what GPA do you need for UCF',typeFrom:-0.6,typeTo:0.9,
+sugg:[{t:1.2,text:'UCF middle 50% GPA: <b>4.11–4.57</b> (recalculated core)'},
+ {t:2.0,text:'UCF middle 50% SAT: <b>1310–1420</b>'},
+ {t:2.8,text:'UCF middle 50% ACT: <b>28–32</b>'},
+ {t:3.6,text:'UCF middle 50% CLT: <b>91–101</b>'},
+ {t:4.7,text:'“recalculated core” = UCF’s own math, <b>not the transcript GPA</b>',hl:true}],
+doodles:[{n:'star-orange',x:900,y:1360,w:80,rot:10,t:4.7},{n:'dots-coral',x:90,y:1380,w:90,rot:0}],
+end:{t:6.4,text:'Send to a parent with a UCF fan at home 🔍',sub:'source: ucf.edu, fall entering class',y:1490,c:'#0B2A4A'}};

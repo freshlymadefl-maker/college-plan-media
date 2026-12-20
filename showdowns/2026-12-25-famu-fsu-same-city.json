@@ -1,0 +1,56 @@
+{
+ "folder": "2026-12-25-showdown-famu-fsu",
+ "pill": "Florida school showdown",
+ "question": "Same city: FAMU or FSU?",
+ "vote_q": "Which Tallahassee campus would your teen tour first?",
+ "vote_note": "Both in Tallahassee. Merry Christmas from College Plan 🎄",
+ "not_affiliated": "FAMU or FSU",
+ "a": {
+  "label": "FAMU",
+  "sub": "Tallahassee",
+  "cover": "photos/commons/famu-campus2/1.jpg",
+  "name": "Florida A&M University",
+  "short": "FAMU",
+  "place": "Tallahassee",
+  "color": "#F47920",
+  "photo": "photos/commons/famu-campus2/2.jpg",
+  "big": "1887",
+  "bigsmall": "founded October 3, 1887",
+  "bullets": [
+   "Nearly 10,000 students from 70+ countries",
+   "54 bachelor's degree programs",
+   "2025–26 admitted freshmen: 3.83 GPA / 22 ACT"
+  ],
+  "source": "famu.edu",
+  "vote": "RATTLERS"
+ },
+ "b": {
+  "label": "FSU",
+  "sub": "Tallahassee",
+  "cover": "photos/commons/fsu-campus/3.jpg",
+  "name": "Florida State University",
+  "short": "FSU",
+  "place": "Tallahassee",
+  "color": "#782F40",
+  "photo": "photos/commons/fsu-campus/5.jpg",
+  "big": "1851",
+  "bigsmall": "founded",
+  "bullets": [
+   "Oldest continuous site of higher ed in Florida",
+   "46,184 students",
+   "487.6-acre main campus"
+  ],
+  "source": "fsu.edu/about",
+  "vote": "NOLES"
+ },
+ "second": {
+  "photo": "photos/commons/famu-campus2/4.jpg",
+  "pill": "One city, two very different campuses",
+  "title": "Smaller + historic, or huge + historic? 🏛️",
+  "lead": "Here's what each school says about itself. Then vote for the campus your teen would tour first."
+ },
+ "credits": [
+  "\"Tallahassee FL FAMU Lee Hall\" 01, 02, 03 by Ebyabe (CC BY-SA 4.0)",
+  "\"Legacy Fountain\" and \"Landis Green of Florida State University\" by Looking for an A (CC BY-SA 4.0)"
+ ]
+}

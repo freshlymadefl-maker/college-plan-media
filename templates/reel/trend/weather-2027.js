@@ -1,0 +1,12 @@
+window.CFG={mode:'weather',look:'colorblock',dur:10,
+hook:{text:'2027 forecast for a Florida senior parent 🌦️',size:58,y:160},
+title:'Senior parent forecast: 2027',sub:'chance of happy tears: 100%',
+days:[{t:0.6,d:'JAN',icon:'⛈️',note:'deadline storm',pct:'UF regular decision Jan 15 + STARS Jan 22'},
+ {t:1.5,d:'FEB',icon:'🌫️',note:'waiting…',pct:'refresh. refresh. refresh.'},
+ {t:2.4,d:'MAR',icon:'🌪️',note:'decisions roll in',pct:'UF regular decision: Mar 19'},
+ {t:3.3,d:'APR',icon:'🌤️',note:'comparing aid offers',pct:'spreadsheet weather'},
+ {t:4.2,d:'MAY',icon:'☀️',note:'pick one 🎓',pct:'many deposits due May 1'},
+ {t:5.1,d:'JUN',icon:'🌈',note:'graduation',pct:'bring tissues'},
+ {t:6.0,d:'AUG',icon:'💧',note:'move-in day',pct:'bring MORE tissues'}],
+doodles:[{n:'star-gold',x:900,y:1700,w:80,rot:10,t:6}],
+end:{t:7.4,text:'Send to a senior parent: we’ve got this, 2027 💙',y:1500,c:'#0B2A4A'}};
