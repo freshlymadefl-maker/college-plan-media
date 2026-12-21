@@ -1,0 +1,10 @@
+window.CFG={mode:'voicemail',look:'xmas',dur:10,vmDur:7.2,len:'0:38',lenS:38,
+hook:{text:'the voicemail I got from my college kid 3 days before Christmas 📞🎄',size:50,y:130},
+caller:'my college kid 🎓',icon:'🎓',meta:'Voicemail · last night, 11:48 PM',
+lines:[{t:0,text:'“hey it’s me. I don’t need ANYTHING for Christmas. but…”'},
+ {t:1.6,text:'“studying in bed is wrecking my back”'},
+ {t:3.0,text:'“my roommate snores like a leaf blower”'},
+ {t:4.4,text:'“my laptop keeps sliding off my knees”'},
+ {t:5.8,text:'“and it’s SO cold in here. ok love you bye”'}],
+doodles:[{n:'star-gold',x:900,y:1440,w:70,rot:10,t:5.8},{n:'heart-coral',x:80,y:1460,w:80,rot:-8,t:5.8}],
+end:{t:7.3,text:'Shop my picks: link in bio 🛒',sub:'translation: back pillow, white noise machine,<br>lap desk + a wearable blanket',y:1500,c:'#fff'}};
