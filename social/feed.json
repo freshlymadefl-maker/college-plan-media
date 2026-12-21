@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-20T02:20Z",
+ "updated": "2026-12-21T02:20Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DhISFgIFIAe/",
+   "img": "social/img/DhISFgIFIAe.jpg",
+   "date": "20261219120243",
+   "label": "Dec 19",
+   "caption": "Neither parent finished college? Florida has a grant for that \ud83d\udc9b",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/DhFteOKlLZy/",
    "img": "social/img/DhFteOKlLZy.jpg",
@@ -58,14 +66,6 @@
    "label": "Dec 10",
    "caption": "USF Early Action decision day \ud83c\udf89",
    "type": "FEED_IMAGE"
-  },
-  {
-   "url": "https://www.instagram.com/p/DguidMlCJHt/",
-   "img": "social/img/DguidMlCJHt.jpg",
-   "date": "20261209120532",
-   "label": "Dec 9",
-   "caption": "Florida college prep, grade by grade. Most of it can wait. \ud83e\udde1",
-   "type": "FEED_CAROUSEL_ALBUM"
   }
  ]
 }
