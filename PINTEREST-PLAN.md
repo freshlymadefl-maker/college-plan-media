@@ -1,5 +1,7 @@
 # Pinterest plan (FreshlyMadeFL Etsy shop + College Plan)
 
+> **STOP - NO PINTEREST PINS (owner, Dec 23 2026: "i dont want anything from college plan posting to pinterst right now until i say otherwise").** Do NOT make or schedule any Pinterest pin from this brand (Metricool blogId 5183464), including College Plan pins, Amazon pick pins and spreadsheet pins. This overrides every Pinterest step in this file and in any task prompt. Instagram, Facebook, TikTok, Stories and Amazon lists continue as normal. Only the owner can lift this.
+
 Owner (Oct 15): "share frequently to Pinterest, no one is following us so we can just spew content. College Plan and also our Etsy listings." Also: "make pop culture funny videos/trends for our Etsy listings too, to share on all socials including Pinterest. I like the ones with music."
 
 ## DATA + CHANGE Nov 1 (read first)

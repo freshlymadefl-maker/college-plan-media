@@ -1,5 +1,7 @@
 # College Plan — content plan (daily posting)
 
+> **STOP - NO PINTEREST PINS (owner, Dec 23 2026: "i dont want anything from college plan posting to pinterst right now until i say otherwise").** Do NOT make or schedule any Pinterest pin from this brand (Metricool blogId 5183464), including College Plan pins, Amazon pick pins and spreadsheet pins. This overrides every Pinterest step in this file and in any task prompt. Instagram, Facebook, TikTok, Stories and Amazon lists continue as normal. Only the owner can lift this.
+
 Goal right now: **followers**. Instagram's strongest signals for reaching new people are **sends (DM shares)**, **saves**, and **Reel watch time**. Every post should be something a parent would send to another parent or save for later. Florida-specific, verified, original, no athletics.
 
 ## HOLIDAY AMAZON PUSH Nov 12 - Dec 21 (owner, Nov 11) — see AMAZON-PLAN.md "HOLIDAY PUSH"

@@ -1,5 +1,7 @@
 # Amazon picks: weekly list + cover + socials
 
+> **STOP - NO PINTEREST PINS (owner, Dec 23 2026: "i dont want anything from college plan posting to pinterst right now until i say otherwise").** Do NOT make or schedule any Pinterest pin from this brand (Metricool blogId 5183464), including College Plan pins, Amazon pick pins and spreadsheet pins. This overrides every Pinterest step in this file and in any task prompt. Instagram, Facebook, TikTok, Stories and Amazon lists continue as normal. Only the owner can lift this.
+
 Owner (Nov 2): "auto create new ones consistently: create the list, make the cover (spread the images out a little better), share on socials including Pinterest. 1 a week for now. Keep in mind the holidays too."
 
 - Storefront: https://www.amazon.com/shop/partyvibesdiy (Amazon Influencer storefront, tracking ID laurenfreshly-20). The owner is signed in to Amazon in her Chrome; we work through Claude in Chrome.
