@@ -26,6 +26,8 @@
              cheat:   {title,keys:[{t,k}],unlockT,unlock,lines:[{t,text,sm}]}  'major cheat code' (Dec 13)
              langs:   {q,rows:[{t,lvl,text,c}]}  'what languages do you speak' (Dec 13); yesbut also takes tagA/tagB ('BORN TO:'/'FORCED TO:', Dec 13)
              cake:    {cakeC,icing,items:[{t,text}]}  'our 2026 accomplishment cake' candles (Dec 20)
+             ooo:     {from,to,subject,pairs:[{t,polite,tb,honest}],sig,sigT}  'honest out-of-office reply' (Dec 27)
+             grid:    {items:[{t,i(0-11),m,icon,text,hold}]}  'the year in a photo grid' 12 slots fill (Dec 27)
              dump:    {pics:[{t,img,label,x,y,w,ar,rot,z,pos}]}  scrapbook photo dump, polaroids + tape (Nov 29) }  Generic UI only: no real app names/logos. -->
 <style>
 @font-face{font-family:'Caveat';src:url(../fonts/caveat-700.woff2);font-weight:400 800}
@@ -202,6 +204,25 @@ body.light .vm,body.pastel .vm{background:#fff;color:#1d2733;border-color:#E3E8E
 .ck .cake{position:absolute;left:50%;margin-left:-200px;bottom:0;width:400px;height:254px}
 .ck .cand{position:absolute;bottom:192px;width:20px;height:70px;border-radius:6px;background:repeating-linear-gradient(45deg,#fff 0 10px,#F2A3A3 10px 20px);box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .ck .cand:after{content:'';position:absolute;left:50%;top:-38px;margin-left:-11px;width:22px;height:34px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#FFF3B0 0 30%,#F7B733 60%,#F05A28 100%);box-shadow:0 0 30px 10px rgba(247,183,51,.55)}
+/* OOO (Dec 27 trend: "honest out-of-office replies") */
+.oo{position:absolute;left:60px;right:140px;top:470px;z-index:3;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(11,42,74,.18);overflow:hidden;color:#1d2733}
+.oo .ob{background:#EEF2F7;padding:26px 34px;font-family:'Inter';font-size:27px;color:#5E7186;line-height:1.5}
+.oo .ob b{color:#1d2733}
+.oo .os{font-family:'Poppins';font-weight:700;font-size:38px;color:#0B2A4A;padding:24px 34px 6px}
+.oo .obd{padding:6px 34px 30px}
+.oo .pl{font-size:35px;line-height:1.32;margin-top:20px;position:relative}
+.oo .pl.st{color:#9AA6B2}
+.oo .pl.st:after{content:'';position:absolute;left:-4px;right:-4px;top:50%;height:5px;background:#D7263D;border-radius:3px;transform:scaleX(var(--k,1));transform-origin:left}
+.oo .hn{font-family:'Caveat Brush','Caveat',sans-serif;font-size:56px;line-height:1.05;color:#D7263D;margin-top:6px}
+.oo .sig{font-size:28px;color:#5E7186;margin-top:24px}
+/* GRID (Dec 27 trend: "the year in a photo grid") */
+.gd{position:absolute;left:60px;width:880px;top:470px;height:808px;z-index:3}
+.gd .sl{position:absolute;width:280px;height:190px;border-radius:22px;border:3px dashed rgba(11,42,74,.22)}
+.gd .sl i{position:absolute;left:16px;top:10px;font-style:normal;font-family:'Poppins';font-weight:700;font-size:24px;color:rgba(11,42,74,.35)}
+.gd .tl2{position:absolute;width:280px;height:190px;border-radius:22px;background:#fff;box-shadow:0 10px 26px rgba(11,42,74,.16);padding:12px 16px;text-align:center;transform-origin:center}
+.gd .tl2 .m{font-family:'Poppins';font-weight:800;font-size:24px;color:#F05A28;text-align:left}
+.gd .tl2 .ic{font-size:60px;line-height:1.05}
+.gd .tl2 .tx{font-family:'Poppins';font-weight:700;font-size:25px;line-height:1.15;color:#0B2A4A;margin-top:4px}
 /* TREE (Dec 6 trend: "my kind of Christmas tree") */
 .trw{position:absolute;left:60px;right:140px;top:440px;height:760px;z-index:3}
 .trw svg{position:absolute;left:50%;margin-left:-280px;top:10px;width:560px;height:731px}
@@ -324,6 +345,13 @@ if(M==='langs'){const g=el('div','lg','<div class="q">'+(C.q||'')+'</div>');
   C.rows.forEach(x=>at(el('div','row','<span class="lv" style="background:'+(x.c||'#F1E27A')+'">'+x.lvl+'</span><span class="nm">'+x.text+'</span>',g),x.t,'drop'));}
 if(M==='cake'){const k=el('div','ck','<div class="ckl"></div><svg class="cake" viewBox="0 0 520 330"><rect x="40" y="110" width="440" height="200" rx="26" fill="'+(C.cakeC||'#F7D9C4')+'"/><rect x="40" y="110" width="440" height="60" rx="26" fill="'+(C.icing||'#FFFFFF')+'"/><path d="M40 160 q30 40 55 0 q27 40 55 0 q27 40 55 0 q27 40 55 0 q27 40 55 0 q27 40 55 0 q27 40 55 0 q27 40 55 0" fill="'+(C.icing||'#FFFFFF')+'"/><rect x="10" y="300" width="500" height="22" rx="11" fill="#D9DEE5"/><circle cx="110" cy="230" r="10" fill="#B5332E"/><circle cx="260" cy="250" r="10" fill="#1E6B47"/><circle cx="410" cy="230" r="10" fill="#E9C46A"/></svg>');
   const L=k.querySelector('.ckl');const n=C.items.length;C.items.forEach((x,i)=>{at(el('div','',x.text,L),x.t,'drop');const c=el('div','cand',null,k);c.style.left=(k.clientWidth/2-150+(n>1?i*(300/(n-1)):150)-10)+'px';at(c,x.t+0.15,'drop');});}
+if(M==='ooo'){const o=el('div','oo','<div class="ob"><b>'+(C.from||'Me')+'</b><br>to: '+(C.to||'everyone')+'</div><div class="os">'+(C.subject||'Automatic reply')+'</div><div class="obd"></div>');const bd=o.querySelector('.obd');
+  C.pairs.forEach(x=>{const pl=el('div','pl',x.polite,bd);at(pl,x.t,'pop');E.push({kind:'strike',d:pl,t:x.tb*1000});const hn=el('div','hn',x.honest,bd);at(hn,x.tb+0.25,'drop');});
+  if(C.sig){at(el('div','sig',C.sig,bd),C.sigT||0,'pop');}}
+if(M==='grid'){const g=el('div','gd');const W=280,H=190,G=20,GV=16;
+  for(let i=0;i<12;i++){const s2=el('div','sl','<i>'+(C.months?C.months[i]:['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][i])+'</i>',g);s2.style.left=(i%3)*(W+G)+'px';s2.style.top=Math.floor(i/3)*(H+GV)+'px';}
+  C.items.forEach(x=>{const i=x.i;const d=el('div','tl2','<div class="m">'+(x.m||'')+'</div><div class="ic">'+(x.icon||'')+'</div><div class="tx">'+x.text+'</div>',g);const L=(i%3)*(W+G),T=Math.floor(i/3)*(H+GV);d.style.left=L+'px';d.style.top=T+'px';
+    E.push({kind:'grow',d,t:x.t*1000,dx:440-(L+W/2),dy:404-(T+H/2),hold:(x.hold||0.35)*1000});});}
 (C.doodles||[]).forEach(o=>{const d=el('img','dd');d.src='../doodles/'+o.n+'.svg';Object.assign(d.style,{left:o.x+'px',top:o.y+'px',width:o.w+'px'});d.dataset.rot=o.rot||0;E.push({d,t:(o.t||0)*1000,kind:'doodle'});});
 if(C.end){const e=el('div','endc','<span>'+C.end.text+'</span>'+(C.end.sub?'<small>'+C.end.sub+'</small>':''));if(C.end.y&&C.end.y<1100)e.style.top=C.end.y+'px';if(C.end.size)e.querySelector('span').style.fontSize=C.end.size+'px';if(C.end.c)e.style.color=C.end.c;E.push({d:e,t:C.end.t*1000,kind:'pop'});}
 window.setT=function(t){
@@ -345,6 +373,9 @@ window.setT=function(t){
     if(e.kind==='door'){const k=ease((t-e.t)/380);e.d.style.transform=t<e.t?'':'rotateY('+(-110*k)+'deg)';e.d.style.opacity=t<e.t?1:1-k*.4;return;}
     if(e.kind==='tear'){const k=ease((t-e.t)/450);const on=t>=e.t;e.L.style.transform=on?'translateX('+(-700*k)+'px) rotate('+(-14*k)+'deg)':'';e.Rr.style.transform=on?'translateX('+(700*k)+'px) rotate('+(14*k)+'deg)':'';
       [e.rb,e.rb2,e.bw,e.tg].forEach(x=>{x.style.opacity=on?Math.max(0,1-k*2):1;});e.bw.style.transform='translate(-50%,-50%) scale('+(on?1+k:1)+') rotate('+(on?40*k:Math.sin(t/180)*6)+'deg)';return;}
+    if(e.kind==='strike'){const on=t>=e.t;e.d.classList.toggle('st',on);if(on)e.d.style.setProperty('--k',ease((t-e.t)/200));return;}
+    if(e.kind==='grow'){if(t<e.t){e.d.style.display='none';return;}e.d.style.display='';const a=t-e.t;let s3,x3,y3;if(a<e.hold){const k=ease(a/140);s3=1.9*k+0.3*(1-k);x3=e.dx;y3=e.dy;}else{const k=ease((a-e.hold)/260);s3=1.9-0.9*k;x3=e.dx*(1-k);y3=e.dy*(1-k);}
+      e.d.style.transform='translate('+x3+'px,'+y3+'px) scale('+s3+')';e.d.style.zIndex=a<e.hold+260?50:5;e.d.style.opacity=1;return;}
     if(e.kind==='flash'){const d2=t-e.t;e.d.style.opacity=d2>=0&&d2<160?(1-d2/160)*.8:0;return;}
     if(e.kind==='stamp3'){e.d.style.opacity=t>=e.t?1:0;const k=ease((t-e.t)/150);e.d.style.transform='rotate(-4deg) scale('+(1.9-.9*k)+')';return;}
     if(e.kind==='toss'){e.d.style.display=t>=e.t?'':'none';const k=e.t<=0?1:ease((t-e.t)/220);const r=+e.d.dataset.rot;e.d.style.transform='translateY('+(-140*(1-k))+'px) rotate('+(r+12*(1-k))+'deg) scale('+(1.15-.15*k)+')';e.d.style.opacity=Math.min(1,k*1.6);return;}
@@ -374,7 +405,7 @@ function safeLayout(){
   let lim=SAFE.bottom;const en=document.querySelector('.endc');
   if(en){const o=show(en);en.style.opacity=1;lim=en.getBoundingClientRect().top-24;en.style.display=o;en.style.opacity=0;}
   window.setT(((C.end&&C.end.t)||C.dur||10)*1000-50);   // measure the fully built state
-  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp',coexist:'.cx',advent:'.av',tree:'.trw',unwrap:'.uw',cheat:'.ch',langs:'.lg',cake:'.ck'}[M];
+  const sel={weather:'.wx',notes:'.note',search:'.sr',quiz:'.qz',kinetic:'.kb',tier:'.tl',yesbut:'.yb',flip:'.fl',voicemail:'.vm',yir:'.yr',math:'.mh',dump:'.dp',coexist:'.cx',advent:'.av',tree:'.trw',unwrap:'.uw',cheat:'.ch',langs:'.lg',cake:'.ck',ooo:'.oo',grid:'.gd'}[M];
   if(M==='lock'){document.querySelector('.lk .tm').style.fontSize='160px';const lk=document.querySelector('.lk');const dt=lk.querySelector('.dt');const d=Math.max(0,y-dt.getBoundingClientRect().top);
     ['.dt','.tm','.stackn'].forEach(q=>{const e=lk.querySelector(q);e.style.top=(parseFloat(getComputedStyle(e).top)+d)+'px';});
     fit(lk.querySelector('.stackn'),lim);}
