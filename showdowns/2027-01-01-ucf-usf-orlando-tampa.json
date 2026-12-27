@@ -1,0 +1,56 @@
+{
+ "folder": "2027-01-01-showdown-ucf-usf",
+ "pill": "Florida school showdown",
+ "question": "New year, new city: UCF or USF?",
+ "vote_q": "Orlando or Tampa Bay: which wins?",
+ "vote_note": "Still applying? USF's rolling application deadline is Mar 1 (usf.edu). 💙",
+ "not_affiliated": "UCF or USF",
+ "a": {
+  "label": "UCF",
+  "sub": "Orlando",
+  "cover": "photos/commons/ucf-student-union/4.jpg",
+  "name": "University of Central Florida",
+  "short": "UCF",
+  "place": "Orlando",
+  "color": "#B08D2E",
+  "photo": "photos/commons/ucf-student-union/1.jpg",
+  "big": "70,674",
+  "bigsmall": "students, Fall 2025",
+  "bullets": [
+   "112 bachelor's degree programs",
+   "1,420-acre main campus",
+   "13 miles east of downtown Orlando"
+  ],
+  "source": "ucf.edu/about-ucf/facts",
+  "vote": "KNIGHTS"
+ },
+ "b": {
+  "label": "USF",
+  "sub": "Tampa Bay",
+  "cover": "photos/commons/usf-campus/1.jpg",
+  "name": "University of South Florida",
+  "short": "USF",
+  "place": "Tampa Bay",
+  "color": "#006747",
+  "photo": "photos/commons/usf-campus/1.jpg",
+  "big": "~50,000",
+  "bigsmall": "students",
+  "bullets": [
+   "Across campuses in Tampa and St. Petersburg",
+   "A member of the AAU",
+   "Rolling application deadline: Mar 1"
+  ],
+  "source": "usf.edu",
+  "vote": "BULLS"
+ },
+ "second": {
+  "photo": "photos/commons/ucf-student-union/2.jpg",
+  "pill": "Two big campuses, one fun debate",
+  "title": "Theme-park town or the bay? 🌴",
+  "lead": "Here's what each school says about itself. Then vote for the city your senior would pick for 2027."
+ },
+ "credits": [
+  "\"UCF Student Union\" (3 photos) by elisfkc from Orlando, FL (CC BY-SA 2.0)",
+  "\"USF Marshall Center Running of the Bulls\" by Rick DeBow (public domain)"
+ ]
+}
