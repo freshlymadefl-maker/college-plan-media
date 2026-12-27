@@ -1,6 +1,0 @@
-voice: en-US-AvaNeural
-rate: +6%
-Number one: the G P A. Bright Futures counts sixteen core classes, starting in ninth grade, and honors, A P and dual enrollment classes add half a point.
-Number two: the hours. Academic Scholars need one hundred volunteer or paid work hours.
-Number three: the test. Today's juniors need a thirteen fifty S A T or a twenty nine A C T. Ninth grade numbers aren't out yet.
-So start logging hours now.
