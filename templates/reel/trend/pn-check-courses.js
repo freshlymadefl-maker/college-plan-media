@@ -1,0 +1,10 @@
+window.CFG={mode:'notes',look:'pastel',dur:10,series:'9th & 10th grade parents',
+hook:{text:'before 10th grade course requests, check these ✅',size:56,y:150},
+title:'course request prep ✅',date:'9th grade parent edition',
+lines:[{t:0.5,check:true,text:'ask the counselor when requests are due'},
+ {t:1.6,check:true,text:'which classes are Honors, AP, AICE or dual enrollment?'},
+ {t:2.8,check:true,text:'pick ONE challenge that fits (not five)'},
+ {t:3.9,check:true,text:'2nd year of the SAME world language?'},
+ {t:5.0,check:true,text:'ask your teen which class made time fly'}],
+doodles:[{n:'star-orange',x:920,y:1430,w:70,rot:10,t:5.0},{n:'heart-coral',x:80,y:1440,w:70,rot:-8,t:5.0}],
+end:{t:7.2,text:'Save this + send to a 9th grade parent 📝'}};

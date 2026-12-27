@@ -1,0 +1,10 @@
+window.CFG={mode:'lock',look:'dark',dur:10,
+hook:{text:'a Florida senior parent’s lock screen on New Year’s Eve 🎆',size:52,y:110},
+time:'11:59',date:'Thursday, December 31',
+notifs:[{t:0.5,app:'Messages',icon:'🥂',title:'Family group chat (88)',text:'Uncle Ray: so is she going to UF or what'},
+ {t:1.6,app:'Calendar',icon:'📅',title:'Fri, Jan 15',text:'UF regular decision application due'},
+ {t:2.7,app:'Reminders',icon:'📝',title:'2027 resolution',text:'stop refreshing the portal (lol)'},
+ {t:3.8,app:'Messages',icon:'🎓',title:'My senior',text:'happy new year!! also I submitted one 😎'},
+ {t:5.0,app:'Clock',icon:'🎆',title:'Midnight',text:'you made it through 2026 💙'}],
+doodles:[{n:'star-gold',x:930,y:250,w:70,rot:12,t:0}],
+end:{t:6.6,text:'Send to the senior parent ringing in 2027 tired + proud 🎆',y:1560,size:44}};

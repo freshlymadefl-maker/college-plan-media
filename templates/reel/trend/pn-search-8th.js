@@ -1,0 +1,10 @@
+window.CFG={mode:'search',look:'light',dur:9.5,series:'8th grade parents',
+hook:{text:'8th grade parents: ask this before picking high school classes 🔍',size:52,y:150},
+query:'what to ask about high school classes',typeFrom:-0.6,typeTo:0.9,
+sugg:[{t:1.2,text:'which classes are <b>Honors, AP, AICE, IB or dual enrollment</b>?'},
+ {t:2.1,text:'for Bright Futures, those add <b>.5</b> to the grade'},
+ {t:3.0,text:'when are <b>9th grade course requests</b> due?'},
+ {t:3.9,text:'does any 8th grade class earn <b>high school credit</b>?'},
+ {t:4.9,text:'and ask your kid: <b>what do you want to try?</b>',hl:true}],
+doodles:[{n:'star-orange',x:900,y:1360,w:80,rot:10,t:4.9},{n:'dots-coral',x:90,y:1380,w:90,rot:0}],
+end:{t:6.4,text:'Send to an 8th grade parent before course requests 🔍',y:1490,c:'#0B2A4A'}};
