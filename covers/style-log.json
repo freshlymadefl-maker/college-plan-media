@@ -350,5 +350,9 @@
  {
   "name": "pn-myth8-quiz",
   "style": "bigtype"
+ },
+ {
+  "name": "pn-tier-nye",
+  "style": "split"
  }
 ]
