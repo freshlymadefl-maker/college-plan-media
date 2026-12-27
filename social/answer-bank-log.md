@@ -1,5 +1,10 @@
 # Answer bank log (newest first)
 
+## 2026-12-27
+- What's due Jan 15 for Florida schools? Is it too late to apply to UF?
+- We made a mistake on the FAFSA. How do we fix it?
+- My 9th grader is picking next year's classes. Which ones count for Bright Futures?
+
 ## 2026-12-20
 - We missed USF's Dec 16 deadline. Can my senior still apply for fall?
 - When should my junior take the SAT this spring, and what are the dates?
