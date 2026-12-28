@@ -1,0 +1,11 @@
+window.CFG={mode:'notes',look:'icy',dur:10,lnSize:40,
+hook:{text:'things that will mysteriously<br>leave my house when my college<br>kid goes back 🕵️‍♀️ (notes app)',size:48,y:150},
+title:'missing after winter break',date:'spring semester edition',
+lines:[{t:0.8,text:'my sound machine → <b>their own white noise machine</b>'},
+ {t:1.8,text:'the good blanket → <b>wearable blanket hoodie</b>'},
+ {t:2.8,text:'the couch backrest pillow → <b>XL reading pillow</b>'},
+ {t:3.8,text:'my laptop tray → <b>lap desk</b>'},
+ {t:4.8,text:'the nightstand basket → <b>bedside caddy</b>'},
+ {t:5.8,text:'phone on the dorm floor → <b>bunk bed shelf</b>'}],
+doodles:[{n:'star-gold',x:110,y:1250,w:70,rot:10,t:5.8}],
+end:{t:7.0,text:'Shop my picks: link in bio 🛒',sub:'dorm upgrades for spring semester<br>(check your housing rules first)',y:1500,c:'#16324F'}};
