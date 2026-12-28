@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-27T02:20Z",
+ "updated": "2026-12-28T02:20Z",
  "instagram": "https://www.instagram.com/college.plan/",
  "facebook": "https://www.facebook.com/1362425533621807",
  "posts": [
+  {
+   "url": "https://www.instagram.com/p/DhaTvFWJXvm/",
+   "img": "social/img/DhaTvFWJXvm.jpg",
+   "date": "20261226120344",
+   "label": "Dec 26",
+   "caption": "Hispanic heritage? Florida has a $2,000-a-year scholarship most families never hear about. \ud83d\udc9b",
+   "type": "FEED_CAROUSEL_ALBUM"
+  },
   {
    "url": "https://www.instagram.com/p/DhXu5PyJaTH/",
    "img": "social/img/DhXu5PyJaTH.jpg",
@@ -58,14 +66,6 @@
    "label": "Dec 12",
    "caption": "Disabled veteran parent? Florida may cover tuition. \ud83c\uddfa\ud83c\uddf8",
    "type": "FEED_CAROUSEL_ALBUM"
-  },
-  {
-   "url": "https://www.instagram.com/p/Dg1IMfrCGmH/",
-   "img": "social/img/Dg1IMfrCGmH.jpg",
-   "date": "20261212013101",
-   "label": "Dec 12",
-   "caption": "UF Early Decision results are out \ud83c\udf89",
-   "type": "FEED_IMAGE"
   }
  ]
 }
