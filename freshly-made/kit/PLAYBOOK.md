@@ -53,3 +53,13 @@ instagram.com/metricool (Lauren asked): new posts about what is working, trends,
 ## Every cover has to make sense on its own (Lauren, Dec 30)
 The first Reel (fries + "Posted our hours") looked like a random restaurant ad on her grid. Before scheduling, look at each Reel cover cropped to 3:4 next to her other posts: a stranger should know in one second that this page is about running or marketing a small business. Food and drink clips only when the headline itself says business, shop, posting or Instagram. Pick a cover moment that shows the joke, not just the setup.
 Reel titles start at y 270 or lower: the grid crops everything above y 240.
+
+## Also check every week: instagram.com/theboutiquehub (Lauren, Dec 30)
+111K, retail/boutique owners, so the same people we want. Borrow formats and topics, never their wording, and stay in our look. If Instagram is not reachable from the run, use the notes below plus web search and say so.
+Seen Dec 30 (likes / comments):
+- "If I was a [owner] who [specific pain], here's where I'd start" carousel, boxed text over a photo: 189/93 and 73/30, their best recent posts. Many comments are the keyword BYY for a free training, so the comments are partly the giveaway, not only the hook.
+- Plain one-line statement or quote card about small business: 78/2 and 60/4. Relatable movie-still jokes: 78 and 37 (we do not use movie stills or faces; do the joke with our own photos).
+- "Content ideas of the week" with a theme, 4 ideas: 44 likes. A repeatable weekly series.
+- "Which level are you?" pyramid: 11/8, low likes but people answer.
+- Event countdown promos: 2/0. Do not do countdowns.
+Our versions to make: (1) "If I had to start my shop's Instagram over" carousel for Sat Jan 30, one real step per slide; (2) "What to post this week" monthly at first, 4 fill-in ideas tied to the actual week; (3) one-line supportive card for shop owners; (4) "Which small business owner are you today?" pick-a-number.
