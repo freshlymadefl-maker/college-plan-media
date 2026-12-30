@@ -8,3 +8,8 @@
 - She asked for an occasional meme, "like from The Office or something". Don't use TV or movie stills, characters or quotes; make original memes in our look: classic meme setup, one flash or textured photo with no faces, clean words on top.
 - One obvious joke, instantly readable, something you'd send to a friend who owns a business. Client rules and posting-joke framing still apply.
 - Good slots: open Sundays (Jan 10 and 24 first). If Lauren picks a show meme herself, she posts it from her phone.
+
+## Goals for the page (Lauren, Dec 30 2026)
+- Give the good stuff away; the busy people hire her. Grow first, then services. She'd take ONE new client.
+- Never put a price on the page, in captions or in comments: her current clients follow her. Pricing goes in DMs that she sends.
+- Show how she thinks with made-up shops only (label them made-up). Nothing that sells her services is scheduled until she has seen it.
