@@ -10,6 +10,7 @@ The main look stays: her color scheme, disco balls, sparkles, iridescent, party 
 - Never joke at a client's or customer's expense: no "pay me", late invoices, "per my last email", needy clients, rush requests, scope creep.
 - Never say or hint anything about HER prices, deposits, invoices, policies, workload or availability. It reads as an announcement to her clients.
 - Every joke needs an obvious point for the viewer. Before scheduling, read it as one of her clients would, and as a stranger would ("what is this about?").
+- "Never posting" jokes are welcome, framed one of two ways only: (1) Lauren and her OWN Freshly Made page (say "my own page" in the caption), or (2) everybody else who says they'll post and never does, which quietly shows why people hire a social media manager. NEVER let it sound like she doesn't post for her clients: no "a post was due", "I forgot to post", "client work" jokes.
 - Safe targets: Instagram itself, our own overthinking, running a shop, getting ready, girls' night.
 
 ## Her vibe (Lauren, Dec 30 2026)
