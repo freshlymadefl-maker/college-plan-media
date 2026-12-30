@@ -16,7 +16,7 @@ Hooks: curiosity, recognition ("oh no, that's me"), a useful promise. NEVER fear
 
 ## Kit (bash freshly-made/kit/setup.sh, then work in /home/claude/fm)
 - `reels2.py look "Name"` preview -> reel/look_Name.jpg; `reels2.py "Name"` -> send/Reel Name.mp4. Add a Reel as R['Name']=dict(sc=[(clip id, start, seconds, eq, extra filter, overlay html, balloons)], mus=(bpm, roots)) above the line `sp=iu.spec_from`. Helpers: TT(y,rows) boxed two-font title (use this one), BX box, CM comment bubbles, bal balloons, SG/LG logo. Day Off, So Glamorous, Comment Section, Less and More are good patterns. Render one at a time, never two at once.
-- Clips: `cd vid && bash get.sh sheet ID ID` downloads Pexels videos by id. Files named me09xx are Lauren's own clips and are not in this public repo; use stock unless she sends new ones.
+- Clips: `cd vid && bash get.sh sheet ID ID` downloads Pexels videos by id. Files vid/me09xx.mp4 are Lauren's own home clips (she said they can be public): 0927 walking, 0928 feet on rug, 0929 bag, 0937 blankets, 0938 fruit, 0940 junk drawer (already cropped so no mail shows; when re-rendering an old Reel use start 0 and no extra crop), 0941 bed, 0947 plant, 0948 pillow, 0959 couch. Use them often, mixed with stock. For any NEW clip she sends: strip location data and check for faces, mail, addresses and screens before pushing.
 - Photo posts: add a photo with a flash(...) line in grade2.py (source ph/ID.jpg from https://images.pexels.com/photos/ID/pexels-photo-ID.jpeg), a deck in gen2.py (add/T/P/R/G helpers), then python3 gen2.py && python3 render.py Deck -> out/Deck-n.png. Textured cutout carousels: face.py (cov, sl, pg).
 - Look at every slide and at Reel frames (first, middle, last) before scheduling. Convert slides to JPG quality 93.
 - Media goes to freshly-made/<yyyy-mm>/ and freshly-made/reels/ in this repo with NEW file names, push, and schedule with raw.githubusercontent.com URLs after checking they load.
@@ -41,4 +41,11 @@ Format ideas Lauren liked; always our own artwork, words and photos, never anoth
 3. Swipe to reveal: pixelated to clear. First idea: "My 2027 marketing strategy" slowly turns out to be a plate of fries.
 4. Swipe to zoom in: each slide zooms into the same photo until tiny words are readable. First idea: "You are this close to..." / "posting the thing you've had in drafts since March."
 5. Traveling object: a cutout rolls along a dotted path through the words. First idea: a cart on a "one thing from Target" trip with a lot of loops.
+Built with play.py (python3 play.py Snack | "One Thing" | Motivation | Strategy | Close). All five first ideas are DONE and scheduled on January Saturdays; make new ideas in these formats, not repeats.
 Skip: walk-through slides with a person in them, and fake client messages or anything staged as a real conversation with a real customer.
+
+## Trial Reels (Lauren wants one for every Reel)
+Every Reel also gets a trial Reel, Instagram only, instagramData type TRIAL_REEL, 7:00 PM the same day. NEVER upload the same video twice: Instagram can detect repeats and limit reach. Make a different version of the idea: different clip, different first line, different lines, different audio, new caption. Use TR(...) in reels2.py ("T Name"). One trial per idea. Compare trials with other trials (IG shows them to non-followers first), and when a trial's idea or opening clearly beats the others, use that style in upcoming main Reels. If trials fail with a permissions error, stop scheduling them and tell Lauren once.
+
+## Check every week
+instagram.com/metricool (Lauren asked): new posts about what is working, trends, new features and format changes. Use what helps shop owners and moms; ignore product promos.

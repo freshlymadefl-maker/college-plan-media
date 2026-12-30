@@ -136,6 +136,28 @@ Y=E1.format(.03,1.12,1.02);a=('I gave myself the day off.',C);b_=('I was denied.
 R['Day Off']=dict(sc=[('38502131',2,1.9,Y,'',ro(),[]),('38502131',3.9,2.0,Y,'',ro(a),[]),('38502131',5.9,3.4,Y,'',ro(a,b_),[])],mus=(114,[48,45,41,43]))
 def gl(x): return TB(880,104,'Owning a business|is so glamorous.')+(BX(1190,92,'my mother thinks',N,'Cas',400)+BX(1294,92,'I’m between jobs.',N,'Cas',400) if x else '')+LG(56,1410,360,I)
 R['So Glamorous']=dict(sc=[('5379726',.3,2.5,Y,'setpts=1.7*PTS',gl(0),[]),('5379726',1.77,4.6,Y,'setpts=1.7*PTS',gl(1),[])],mus=(118,[45,41,48,43]))
+# Trial versions: same idea as the main Reel, but a different clip and different words
+def TR(name,clip,ss,rows,lines,y0=560,gap=132,sz=92,eq=(.02,1.12,1.02),slow=1.,first=1.7,last=2.8,bub=None,mus=(116,[45,41,48,43]),crop=''):
+    sc=[];t=ss;n=len(bub or lines)
+    for i in range(n+1):
+        body=CM(y0,bub[:i]) if bub else ''.join(BX(y0+j*gap,sz,l,N if j==len(lines)-1 else C,'Cas',400) for j,l in enumerate(lines[:i]))
+        w=len(((bub[i-1][1] if bub else lines[i-1]) if i else ' '.join(x[2] for x in rows)).split());d=first if i==0 else max(1.15,.65+.24*w)
+        if i==n: d=max(last,d+1.2)
+        sc.append((clip,round(t,2),round(d,2),E1.format(*eq),','.join(z for z in (crop,f'setpts={slow}*PTS' if slow!=1 else '') if z),TT(226,rows)+body+SG(),[]));t+=d/slow
+    R['T '+name]=dict(sc=sc,mus=mus);R['T '+name]['len']=(clip,round(t,2))
+b_=lambda t,z=112:('b',z,t); s_=lambda t,z=112:('s',z,t)
+TR('Hours','39195449',.2,[b_('Customers love',108),s_('to read.',124)],0,y0=530,bub=[('My shop','We’re open 9 to 5!',3),('Dana','are you open',0),('My shop','yes! 9 to 5!',3),('Dana','like today?',0),('Greg','what time do you close',1)])
+TR('Numbers','31647305',.2,[b_('2026, reviewed',108),s_('by me, the staff',108)],['business plans made: 14','business plans followed: 0','naps: classified'])
+TR('Heres','36775800',.1,[s_('this year',124),b_('we are:',130)],['charging what it’s worth.','eating lunch sitting down.','posting the blurry one.'],y0=600)
+TR('Bio','25798542',.1,[b_('Your bio has',118),s_('three jobs.',124)],['say what you sell.','say who it’s for.','say how to get it.','“vibes” is not a product.'],y0=890,gap=118,sz=84,slow=1.7)
+TR('Schedule','32543608',.2,[s_('the best time to post,',100),b_('according to me',104)],['Mon: after coffee','Tue: after lunch','Wed: after this show','Thu: after bedtime','Fri: next week'],y0=560,gap=122,sz=88)
+TR('No Face','18007710',.2,[b_('Hate being',124),s_('on camera?',128)],['film your hands.','film the mess.','film the finished thing.','go eat a taco.'],y0=880,gap=118,sz=88)
+TR('Instead','me0941',.2,[b_('My house is',124),s_('spotless.',134)],['because I had','a post due.'],y0=1080)
+TR('Less','40047437',.2,[s_('instead of',110),b_('“Happy Friday!”',112)],['post what sold out first.','post what almost got tossed.','post what you’d order.'],y0=560,slow=1.3)
+TR('Team','6485653',.2,[b_('Staff meeting',114),s_('went great.',124)],['who came: me','snacks: yes','decisions: none'],y0=1010)
+TR('Comments','31605029',.2,[b_('My mom is my',112),s_('whole algorithm.',116)],0,y0=510,bub=[('Mom','Beautiful!!!',0),('Mom','Which one is the heart',0),('Mom','I told Carol',0),('Carol','Who is this',1)],slow=1.5)
+TR('Day Off','37368912',.2,[b_('I asked my boss',108),s_('for the day off.',118)],['she said no.','she is me.'],y0=560,slow=1.15)
+TR('Glamorous','6586070',.2,[b_('My family thinks',104),s_('I’m on my phone all day',96)],['I am.','it’s how I take orders, Susan.'],y0=1010,sz=88)
 sp=iu.spec_from_file_location('m','/home/claude/college-plan-media/scripts/make_music.py');m=iu.module_from_spec(sp);sp.loader.exec_module(m);SR=m.SR
 def music(fn,dur,bpm,roots):
     bt=60/bpm;x=np.zeros(int(dur*SR));qn=int(math.ceil(dur/bt))
