@@ -1,0 +1,44 @@
+# Freshly Made (@freshlymadefl) weekly playbook
+Owner: Lauren. Goal: GROW this page (followers, sends, saves) and build her name. Audience: small business owners anywhere (bakeries, boutiques, salons, makers) and moms running a business. Not marketers, not "make money online" people.
+Metricool brandId/blogId **9447947** only, America/New_York, Instagram + Facebook, 11:00 AM.
+
+## Voice
+Funny friend who knows social media. Short, specific, self-aware. Jokes must be truly funny (a specific, true, slightly painful detail; punchline last). Useful posts must be usable today. "No camera needed" ideas are a signature. No client stories, no bragging, no invented results or income claims, no AI-tool talk as a theme.
+Hooks: curiosity, recognition ("oh no, that's me"), a useful promise. NEVER fear, ego, urgency, shame or money-claim hooks. Never copy another account's wording, artwork or video.
+
+## Look (approved, keep it)
+- Fat tight grotesque (Inter Tight 900) + skinny slanted serif (Libre Caslon Condensed 600 italic; Instrument Serif italic for soft lines). Abril Fatface is fine for big retro headlines. NOT Dosis, Boogaloo or Reenie Beanie.
+- Colors: ink #2B2A3A, cream #FFF8EA, neon #E6FF5C, orchid #DD93E6, dusty blue #9AB8C2, blush #E3D3CA, mint #D8E6E5, coral #FF5C4D. Cream and orchid are her favorite covers. No hot pink backgrounds.
+- Text in cream/neon/orchid boxes, wavy @FRESHLYMADEFL logo, squiggle/burst/smiley doodles, white-edge cutout stickers, soft plush texture. Flash-photo party look plus tacos, coffee, fries, jeans, workouts. Keep the grid bright and fun; dark only sometimes. Crop some stock photos in tight.
+- No people's faces. No other shops' logos. No AI-made photos.
+- Reels: full-screen video, no heavy fade over the top, one simple bright clip + one joke is her favorite. Mylar balloon letters occasionally, letters touching. 7-15s, enough time to read (about 0.4s a word on screen). Text inside x 60-940, y 210-1490, clear of x>=940 at y 860-1600 (run scripts/safe_zone_check.py).
+- Series posts end each slide with a reason to swipe; cover = one bold promise readable in a second.
+
+## Kit (bash freshly-made/kit/setup.sh, then work in /home/claude/fm)
+- `reels2.py look "Name"` preview -> reel/look_Name.jpg; `reels2.py "Name"` -> send/Reel Name.mp4. Add a Reel as R['Name']=dict(sc=[(clip id, start, seconds, eq, extra filter, overlay html, balloons)], mus=(bpm, roots)) above the line `sp=iu.spec_from`. Helpers: TT(y,rows) boxed two-font title (use this one), BX box, CM comment bubbles, bal balloons, SG/LG logo. Day Off, So Glamorous, Comment Section, Less and More are good patterns. Render one at a time, never two at once.
+- Clips: `cd vid && bash get.sh sheet ID ID` downloads Pexels videos by id. Files named me09xx are Lauren's own clips and are not in this public repo; use stock unless she sends new ones.
+- Photo posts: add a photo with a flash(...) line in grade2.py (source ph/ID.jpg from https://images.pexels.com/photos/ID/pexels-photo-ID.jpeg), a deck in gen2.py (add/T/P/R/G helpers), then python3 gen2.py && python3 render.py Deck -> out/Deck-n.png. Textured cutout carousels: face.py (cov, sl, pg).
+- Look at every slide and at Reel frames (first, middle, last) before scheduling. Convert slides to JPG quality 93.
+- Media goes to freshly-made/<yyyy-mm>/ and freshly-made/reels/ in this repo with NEW file names, push, and schedule with raw.githubusercontent.com URLs after checking they load.
+
+## Music
+Attach real Instagram audio through instagramData.audioConfiguration {"audioId":"<id>","audioVolume":100,"videoVolume":0}. Chart songs are not in the catalog. What works: (1) trending creator "original audio" (weekly list: chatfuel.com/blog/instagram-reels-trends) - only sounds the named creator made, not a random re-upload or mashup of a released song, and not speech that would clash with our text; (2) catalog songs of type "music" with many Reels (search by title through an update call; the error lists candidates; instagram.com/reels/audio/<id>/ shows the Reel count).
+Used so far: 28094617313549582 money chimes (12K Reels, 8.1s), 1048526387234935 justtrip.it (1.9M), 546771675662388 Catch Vibes (485K), 327957136420065 Pink Desire (158K), 803010915159738 Fantasy (137K), 667290109003199 Bring It On (53K).
+
+## Captions
+First line carries the search words when useful ("what to post when..."). 2-4 short lines, one joke, one question or "send this to...". At most 4 hashtags such as #smallbusinessowner #momsinbusiness #smallbusinesstips #smallbusinesshumor.
+
+## Parked by Lauren, do not make
+Comment-to-get freebie calendar. AI photos or videos of her. The "3 things I'd let AI do" post (idea only, she has not said yes).
+
+## Weekly mix (Mon-Fri, one a day)
+2 Reels (Tue, Thu), 1 useful carousel, 1 funny single-photo post, 1 "play with it" carousel. At least 2 of the 5 truly useful, at least 2 truly funny, at least 1 no-camera idea.
+
+## "Play with it" carousels (one a week, rotate, never the same type two weeks running)
+Format ideas Lauren liked; always our own artwork, words and photos, never another account's template. Build slides as ONE wide strip (slides x 1080 by 1350) and cut it so lines and objects match exactly at the seams.
+1. Follow the line: pick an item (iced coffee, fries, disco ball, star), trace its line across slides, land on your answer. First idea: "Pick a snack. Find out what to post today." Every answer is a no-camera post idea.
+2. Hold the dots and slide: 8-10 near-identical slides that animate when you drag. First idea: "Hold the dots to watch my motivation this week" as an iced coffee empties.
+3. Swipe to reveal: pixelated to clear. First idea: "My 2027 marketing strategy" slowly turns out to be a plate of fries.
+4. Swipe to zoom in: each slide zooms into the same photo until tiny words are readable. First idea: "You are this close to..." / "posting the thing you've had in drafts since March."
+5. Traveling object: a cutout rolls along a dotted path through the words. First idea: a cart on a "one thing from Target" trip with a lot of loops.
+Skip: walk-through slides with a person in them, and fake client messages or anything staged as a real conversation with a real customer.
