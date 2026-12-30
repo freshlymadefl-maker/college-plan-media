@@ -89,3 +89,8 @@ If a trial Reel is ever the exact same video as the feed Reel, the trial has to 
 Two things to look for: (1) advice we should follow ourselves on this page, (2) ideas worth making our own version of for shop owners. Never copy her wording, layouts or templates; skip Canva-expert and marketer-only topics unless a shop owner could use it. Our look and voice stay ours.
 Seen Dec 30: big plain statement posts on a flat color ("let's normalize ..." format); plans simple enough to print ("one-page Instagram plan"); "a posting plan you can actually keep"; font matching guides (Instagram fonts matched in Canva); list Reels over a quiet home clip; "score yourself out of 7" nostalgia lists for women in their late 30s and 40s; the content you keep avoiding.
 Our versions to try, one at a time and mixed with the usual: a flat-color statement card for shop owners; "a posting plan for people who hate plans" (3 posts a week, fill in the blank); a "score yourself" list for small business owners; one early-2000s nostalgia post tied to running a shop.
+
+## Trial Reels, from Instagram itself (Lauren sent these Dec 30: mosseri + creators)
+- Judge a trial only against other trials, never against normal Reels. Trials don't get the follower boost, so lower numbers are normal.
+- Use trials for ideas that are new or a stretch for the page (edgier jokes, new formats, new topics), not only second versions of safe posts.
+- When a trial clearly beats her other trials, tell Lauren which one so she can tap "Share to everyone" in the app, or make a different feed version. Never re-upload the same video.
