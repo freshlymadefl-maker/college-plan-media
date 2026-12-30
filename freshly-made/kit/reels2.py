@@ -6,7 +6,7 @@ import importlib.util as iu
 from balloon import letter
 src=open('render.py').read();css=re.search(r'css=f"""(.*?)"""',src,re.S)[1].replace('{F}','file:///home/claude/fm/fonts/').replace('{{','{').replace('}}','}')
 s=open('gen2.py').read();ns={'INK':'#2B2A3A'};a=s.index('from logo import');exec(s[a:s.index('def foot(',a)],ns);LG,G=ns['LG'],ns['G']
-C,N,I,O,B,K='#FFF8EA','#E6FF5C','#2B2A3A','#DD93E6','#9AB8C2','#FF5C4D'
+C,N,I,O,B,K='#FFF8EA','#E6FF5C','#2B2A3A','#DCC8F5','#9AB8C2','#FF5C4D'
 css+="@font-face{font-family:Dos;src:url(file:///home/claude/fm/fonts/dosis800.woff2)}"
 S="/home/claude/fm/fonts/scr/"
 css+="@font-face{font-family:Cas;src:url(file://"+S+"fontsource-libre-caslon-condensed/package/files/libre-caslon-condensed-latin-600-italic.woff2)}@font-face{font-family:Ins;src:url(file://"+S+"fontsource-instrument-serif/package/files/instrument-serif-latin-400-italic.woff2)}"
@@ -109,7 +109,7 @@ R['Less and More']=dict(sc=[('40047540',.1,2.4,E1.format(.03,1.2,1.03),'setpts=1
 KEEP={k:R[k] for k in ('No Face Needed','Less and More','Heres to 2027')}
 R=dict(KEEP);R['Instead of Posting']=IOP;R['My Posting Schedule']=MPS
 def CM(y,rows):
-    o='';cols=['#DD93E6','#FF7A6B','#9AB8C2','#E6FF5C']
+    o='';cols=['#DCC8F5','#FF7A6B','#9AB8C2','#E6FF5C']
     for n,(who,t,c) in enumerate(rows):
         o+=f'<div style="display:flex;gap:22px;align-items:flex-start;margin-bottom:26px"><div style="flex:none;width:84px;height:84px;border-radius:50%;background:{cols[c]};color:{I};font:900 44px/84px \'Inter Tight\';text-align:center">{who[0]}</div><div style="background:#fffdf8;border-radius:26px;padding:14px 28px 20px;color:{I};box-shadow:0 6px 24px rgba(40,10,30,.16)"><div style="font:800 34px/1.2 \'Inter Tight\'">{who}</div><div style="font:500 50px/1.18 \'Inter Tight\';letter-spacing:-1px">{t}</div></div></div>'
     return f'<div style="position:absolute;left:56px;top:{y}px;width:840px">{o}</div>'
@@ -159,6 +159,8 @@ TR('Comments','31605029',.2,[b_('My mom is my',112),s_('whole algorithm.',116)],
 TR('Day Off','37368912',.2,[b_('I asked my boss',108),s_('for the day off.',118)],['she said no.','she is me.'],y0=560,slow=1.15)
 TR('Glamorous','6586070',.2,[b_('My family thinks',104),s_('I’m on my phone all day',96)],['I am.','it’s how I take orders, Susan.'],y0=1010,sz=88)
 TR('Shop','7308229',.05,[b_('Running a shop',112),s_('is mostly this:',116)],0,y0=530,first=1.5,last=2.4,bub=[('Me','We’re open 9 to 5!',3),('Dana','are you open',0),('Me','yes! 9 to 5!',3),('Dana','like today?',0),('Greg','what time do you close',1)])
+TR('Prices','3403283',.2,[b_('My prices',128),s_('went up.',134)],['so did the heels.','so did my standards.','the invoice is in your inbox.'],y0=1010,gap=122,sz=88)
+TR('Translated','31421662',.1,[b_('Small business owner,',88),s_('translated:',124)],['“no rush!” (rush)','“just checking in!” (pay me)','“happy to help!” (for a fee)','“off today!” (no she isn’t)'],y0=520,gap=126,sz=88,eq=(.05,1.15,1.03),slow=4.34)
 sp=iu.spec_from_file_location('m','/home/claude/college-plan-media/scripts/make_music.py');m=iu.module_from_spec(sp);sp.loader.exec_module(m);SR=m.SR
 def music(fn,dur,bpm,roots):
     bt=60/bpm;x=np.zeros(int(dur*SR));qn=int(math.ceil(dur/bt))
