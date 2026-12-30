@@ -14,3 +14,4 @@ Trials 7 PM: Dec 30 Hours/"Customers love to read" | Dec 31 "2026, reviewed by m
 
 Changes Dec 30: 10 minutes moved to Dec 30 4:50 PM; 5 posts no face moved to Dec 30 8:15 PM; Jan 11 is now 12 first lines (Hooks); One thing (cart) moved from Jan 30 to Wed Jan 27, Jan 30 = "If I had to start my shop's Instagram over" carousel (TO MAKE); tonight's trial is "Running a shop is mostly this" instead of the fries one.
 Dec 30 later: took kid/mom jokes out of every scheduled post (New here, MIA slide 2, Real quick, Meet the Team intern, trial Schedule Thu) and swapped #momsinbusiness for #womeninbusiness.
+Dec 30 6:15 PM: 3 things your content needs in 2027 (carousel, new color board look, three.py). Replaces her Nov 2025 '2026' post, which she is deleting. Use three.py as the pattern: plain color on top, edgy photo on the bottom half.
