@@ -18,6 +18,11 @@ She's a mom and so are many followers, but on this page she wants to feel like h
 Funny friend who knows social media. Short, specific, self-aware. Jokes must be truly funny (a specific, true, slightly painful detail; punchline last). Useful posts must be usable today. "No camera needed" ideas are a signature. No client stories, no bragging, no invented results or income claims, no AI-tool talk as a theme.
 Hooks: curiosity, recognition ("oh no, that's me"), a useful promise. NEVER fear, ego, urgency, shame or money-claim hooks. Never copy another account's wording, artwork or video.
 
+## Color + feel, tuned by Lauren Dec 30 2026 (use for everything new; don't redo posts she already approved)
+The model is "Your Instagram should flirt a little": clean words, clean plain background, and the PHOTO is the cool, edgy, textured part. Clean look, messy-fun content. Bright, never too dark.
+- Lighter trendy purple #DCC8F5 instead of the strong orchid. Citron highlighter yellow #E6FF5C (loves it). Dusty blue #A9C6D2 (don't forget it). Very light taupe #EDE6DC for plain backgrounds. Black for words. Blood orange #E8401C as a small accent, sometimes.
+- Don't let the page drift to all purple and pink. Mix the colors across the week.
+
 ## Look (approved, keep it)
 - Fat tight grotesque (Inter Tight 900) + skinny slanted serif (Libre Caslon Condensed 600 italic; Instrument Serif italic for soft lines). Abril Fatface is fine for big retro headlines. NOT Dosis, Boogaloo or Reenie Beanie.
 - Colors: ink #2B2A3A, cream #FFF8EA, neon #E6FF5C, orchid #DD93E6, dusty blue #9AB8C2, blush #E3D3CA, mint #D8E6E5, coral #FF5C4D. Cream and orchid are her favorite covers. No hot pink backgrounds.
