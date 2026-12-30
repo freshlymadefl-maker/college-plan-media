@@ -158,6 +158,7 @@ TR('Team','6485653',.2,[b_('Staff meeting',114),s_('went great.',124)],['who cam
 TR('Comments','31605029',.2,[b_('My mom is my',112),s_('whole algorithm.',116)],0,y0=510,bub=[('Mom','Beautiful!!!',0),('Mom','Which one is the heart',0),('Mom','I told Carol',0),('Carol','Who is this',1)],slow=1.5)
 TR('Day Off','37368912',.2,[b_('I asked my boss',108),s_('for the day off.',118)],['she said no.','she is me.'],y0=560,slow=1.15)
 TR('Glamorous','6586070',.2,[b_('My family thinks',104),s_('I’m on my phone all day',96)],['I am.','it’s how I take orders, Susan.'],y0=1010,sz=88)
+TR('Shop','7308229',.05,[b_('Running a shop',112),s_('is mostly this:',116)],0,y0=530,first=1.5,last=2.4,bub=[('Me','We’re open 9 to 5!',3),('Dana','are you open',0),('Me','yes! 9 to 5!',3),('Dana','like today?',0),('Greg','what time do you close',1)])
 sp=iu.spec_from_file_location('m','/home/claude/college-plan-media/scripts/make_music.py');m=iu.module_from_spec(sp);sp.loader.exec_module(m);SR=m.SR
 def music(fn,dur,bpm,roots):
     bt=60/bpm;x=np.zeros(int(dur*SR));qn=int(math.ceil(dur/bt))
