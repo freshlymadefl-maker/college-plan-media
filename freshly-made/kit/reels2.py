@@ -159,8 +159,8 @@ TR('Comments','31605029',.2,[b_('My mom is my',112),s_('whole algorithm.',116)],
 TR('Day Off','37368912',.2,[b_('I asked my boss',108),s_('for the day off.',118)],['she said no.','she is me.'],y0=560,slow=1.15)
 TR('Glamorous','6586070',.2,[b_('My family thinks',104),s_('I’m on my phone all day',96)],['I am.','it’s how I take orders, Susan.'],y0=1010,sz=88)
 TR('Shop','7308229',.05,[b_('Running a shop',112),s_('is mostly this:',116)],0,y0=530,first=1.5,last=2.4,bub=[('Me','We’re open 9 to 5!',3),('Dana','are you open',0),('Me','yes! 9 to 5!',3),('Dana','like today?',0),('Greg','what time do you close',1)])
-TR('Prices','3403283',.2,[b_('My prices',128),s_('went up.',134)],['so did the heels.','so did my standards.','the invoice is in your inbox.'],y0=1010,gap=122,sz=88)
-TR('Translated','31421662',.1,[b_('Small business owner,',88),s_('translated:',124)],['“no rush!” (rush)','“just checking in!” (pay me)','“happy to help!” (for a fee)','“off today!” (no she isn’t)'],y0=520,gap=126,sz=88,eq=(.05,1.15,1.03),slow=4.34)
+TR('Comeback','3403283',.2,[b_('How to come back',108),s_('to Instagram:',124)],['no apology.','no big announcement.','great shoes.'],y0=1010,gap=122,sz=92)
+TR('Translated','31421662',.1,[b_('Small business owner,',88),s_('translated:',124)],['“day off” (cuter chair)','“quick errand” (supply run)','“one last thing” (there are nine)','“almost done” (no she isn’t)'],y0=520,gap=126,sz=88,eq=(.05,1.15,1.03),slow=4.34)
 sp=iu.spec_from_file_location('m','/home/claude/college-plan-media/scripts/make_music.py');m=iu.module_from_spec(sp);sp.loader.exec_module(m);SR=m.SR
 def music(fn,dur,bpm,roots):
     bt=60/bpm;x=np.zeros(int(dur*SR));qn=int(math.ceil(dur/bt))

@@ -6,10 +6,16 @@ Metricool brandId/blogId **9447947** only, America/New_York, Instagram + Faceboo
 A new suggestion gets ADDED TO THE MIX. It never replaces what we already have. Don't swing the whole page toward the newest idea or make every new post about it. When she says "use X", that means now and then.
 The main look stays: her color scheme, disco balls, sparkles, iridescent, party flash photos, food, coffee, funny shop-owner jokes.
 
+## Her clients follow this page (Lauren, Dec 30 2026. Hard rule)
+- Never joke at a client's or customer's expense: no "pay me", late invoices, "per my last email", needy clients, rush requests, scope creep.
+- Never say or hint anything about HER prices, deposits, invoices, policies, workload or availability. It reads as an announcement to her clients.
+- Every joke needs an obvious point for the viewer. Before scheduling, read it as one of her clients would, and as a stranger would ("what is this about?").
+- Safe targets: Instagram itself, our own overthinking, running a shop, getting ready, girls' night.
+
 ## Her vibe (Lauren, Dec 30 2026)
 She's a mom and so are many followers, but on this page she wants to feel like her old pre-kid self: trendy, out with her friends, more mature, sophisticated and confident. Fun, edgy, slightly scandalous, never inappropriate.
 - Don't talk to them as moms: no kids, whining, bedtime, carpool or tired-mom jokes, no mom hashtags. (A joke about her own mother commenting is fine.)
-- Edgy lines ("Your Instagram should flirt a little", "Yes, I require a deposit"): about 1 post a week. The rest is useful tips, play-with-it carousels and shop-owner jokes, as before.
+- Edgy lines ("Your Instagram should flirt a little", "Overdressed is a marketing plan"): about 1 post a week. The rest is useful tips, play-with-it carousels and shop-owner jokes, as before.
 - Occasional extras, at most 1 post in 8 to 10 each: cheetah print, tortoiseshell. Martinis, heels and truffle fries are part of the mix, not the theme.
 - Bright. No plain black backgrounds. Nothing crude, no lingerie.
 - Still always about running or marketing a small business.
@@ -94,3 +100,5 @@ Our versions to try, one at a time and mixed with the usual: a flat-color statem
 - Judge a trial only against other trials, never against normal Reels. Trials don't get the follower boost, so lower numbers are normal.
 - Use trials for ideas that are new or a stretch for the page (edgier jokes, new formats, new topics), not only second versions of safe posts.
 - When a trial clearly beats her other trials, tell Lauren which one so she can tap "Share to everyone" in the app, or make a different feed version. Never re-upload the same video.
+
+Trial look she called perfect (Dec 30): full-screen stock clip with texture and movement, cream + light purple title boxes, cream script lines appearing one at a time, last line in citron. TR('Comeback') and TR('Translated') in reels2.py are the pattern.
