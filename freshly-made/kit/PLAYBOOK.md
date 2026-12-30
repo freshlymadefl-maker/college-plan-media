@@ -1,6 +1,13 @@
 # Freshly Made (@freshlymadefl) weekly playbook
-Owner: Lauren. Goal: GROW this page (followers, sends, saves) and build her name. Audience: small business owners anywhere (bakeries, boutiques, salons, makers) and moms running a business. Not marketers, not "make money online" people.
+Owner: Lauren. Goal: GROW this page (followers, sends, saves) and build her name. Audience: small business owners anywhere (bakeries, boutiques, salons, makers), mostly women, many of them moms, but NEVER talk to them as moms (see The girl below). Not marketers, not "make money online" people.
 Metricool brandId/blogId **9447947** only, America/New_York, Instagram + Facebook, 11:00 AM.
+
+## The girl (Lauren, Dec 30 2026. This beats anything older)
+Lots of followers are moms. Don't talk to them as moms. On this page she feels like her old pre-kid self again: the trendy 25-year-old out with her friends, only more mature, sophisticated and confident. Slay all day, cheetah print, disco balls, extra dirty martini, truffle fries. Edgy. Slightly scandalous, never inappropriate.
+- NO kids, whining, bedtime, carpool, laundry, snacks for kids, tired-mom or mental-load jokes. No mom hashtags. (A joke about her own mother commenting is fine.)
+- YES: girls' night, group chat, heels, leopard, martinis, flirting, deposits, being a little hard to get, good restaurants, confidence. Wink, don't shock: nothing crude, no lingerie, no hangover jokes.
+- Still has to be about running or marketing a small business. Best mix = edgy line + a real tip ("Your Instagram should flirt a little", "Yes, I require a deposit").
+- Mix it up so it isn't cocktails every day.
 
 ## Voice
 Funny friend who knows social media. Short, specific, self-aware. Jokes must be truly funny (a specific, true, slightly painful detail; punchline last). Useful posts must be usable today. "No camera needed" ideas are a signature. No client stories, no bragging, no invented results or income claims, no AI-tool talk as a theme.
@@ -26,7 +33,7 @@ Attach real Instagram audio through instagramData.audioConfiguration {"audioId":
 Used so far: 28094617313549582 money chimes (12K Reels, 8.1s), 1048526387234935 justtrip.it (1.9M), 546771675662388 Catch Vibes (485K), 327957136420065 Pink Desire (158K), 803010915159738 Fantasy (137K), 667290109003199 Bring It On (53K).
 
 ## Captions
-First line carries the search words when useful ("what to post when..."). 2-4 short lines, one joke, one question or "send this to...". At most 4 hashtags such as #smallbusinessowner #momsinbusiness #smallbusinesstips #smallbusinesshumor.
+First line carries the search words when useful ("what to post when..."). 2-4 short lines, one joke, one question or "send this to...". At most 4 hashtags such as #smallbusinessowner #womeninbusiness #smallbusinesstips #smallbusinesshumor.
 
 ## Parked by Lauren, do not make
 Comment-to-get freebie calendar. AI photos or videos of her. The "3 things I'd let AI do" post (idea only, she has not said yes).
@@ -48,7 +55,7 @@ Skip: walk-through slides with a person in them, and fake client messages or any
 Every Reel also gets a trial Reel, Instagram only, instagramData type TRIAL_REEL, 7:00 PM the same day. NEVER upload the same video twice: Instagram can detect repeats and limit reach. Make a different version of the idea: different clip, different first line, different lines, different audio, new caption. Use TR(...) in reels2.py ("T Name"). One trial per idea. Compare trials with other trials (IG shows them to non-followers first), and when a trial's idea or opening clearly beats the others, use that style in upcoming main Reels. If trials fail with a permissions error, stop scheduling them and tell Lauren once.
 
 ## Check every week
-instagram.com/metricool (Lauren asked): new posts about what is working, trends, new features and format changes. Use what helps shop owners and moms; ignore product promos.
+instagram.com/metricool (Lauren asked): new posts about what is working, trends, new features and format changes. Use what helps shop owners; ignore product promos.
 
 ## Every cover has to make sense on its own (Lauren, Dec 30)
 The first Reel (fries + "Posted our hours") looked like a random restaurant ad on her grid. Before scheduling, look at each Reel cover cropped to 3:4 next to her other posts: a stranger should know in one second that this page is about running or marketing a small business. Food and drink clips only when the headline itself says business, shop, posting or Instagram. Pick a cover moment that shows the joke, not just the setup.
@@ -63,3 +70,6 @@ Seen Dec 30 (likes / comments):
 - "Which level are you?" pyramid: 11/8, low likes but people answer.
 - Event countdown promos: 2/0. Do not do countdowns.
 Our versions to make: (1) "If I had to start my shop's Instagram over" carousel for Sat Jan 30, one real step per slide; (2) "What to post this week" monthly at first, 4 fill-in ideas tied to the actual week; (3) one-line supportive card for shop owners; (4) "Which small business owner are you today?" pick-a-number.
+
+## Trial Reels order (Lauren, Dec 30)
+If a trial Reel is ever the exact same video as the feed Reel, the trial has to go out FIRST or it gets marked as a duplicate. Our normal rule stays: the trial is a different clip with different words.

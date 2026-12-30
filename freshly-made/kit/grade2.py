@@ -2,8 +2,6 @@ from PIL import Image,ImageEnhance,ImageFilter
 import numpy as np
 rng=np.random.default_rng(5)
 def flash(i,n,cx=.5,cy=.5,z=1.,dark=1.,sat=1.1,vig=.5,vx=.5,vy=.45,w=1080,h=1350,duo=False):
-    import os
-    if not os.path.exists(f'ph/{i}.jpg'): return
     im=Image.open(f'ph/{i}.jpg').convert('RGB');W,H=im.size
     s=min(W/w,H/h)/z;cw,ch=w*s,h*s;x=min(max(cx*W-cw/2,0),W-cw);y=min(max(cy*H-ch/2,0),H-ch)
     im=im.crop((int(x),int(y),int(x+cw),int(y+ch))).resize((w,h),Image.LANCZOS)
@@ -46,3 +44,9 @@ flash(3946097,'i_caf',.55,.62,1.3,1.35,**I)
 flash(5717649,'i_conf',.55,.5,1.2,1.15,**I)
 flash(10477226,'i_candy',.35,.62,1.1,1.0,**I)
 flash(31148886,'i_bao',.45,.55,1.25,1.05,**I)
+
+flash(40904690,'v_leo',.5,.5,1.0,1.12,vig=.1)
+flash(5922471,'v_cash',.52,.55,1.0,1.02,vig=.25)
+flash(5922471,'i_leo',.74,.24,2.6,1.05,w=1080,h=812,vig=.2)
+flash(39954365,'i_mart',.5,.40,1.7,1.05,w=1080,h=812,vig=.3)
+flash(9502104,'i_fries',.55,.62,1.25,1.05,w=1080,h=812,vig=.3)

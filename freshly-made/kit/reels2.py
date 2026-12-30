@@ -123,7 +123,7 @@ W=E1.format(.03,1.15,1.03)
 R['Comment Section']=dict(sc=[('37210928',.2+0*1,1.7,W,'setpts=2*PTS',h2+CM(520,M1),[]),('37210928',1.05,1.7,W,'setpts=2*PTS',h2+CM(520,M2),[]),('37210928',1.9,1.6,W,'setpts=2*PTS',h2+CM(520,M3),[]),('37210928',2.7,2.0,W,'setpts=2*PTS',h2+CM(520,M4),[]),('37210928',3.7,2.6,W,'setpts=2*PTS',h2+CM(520,M5)+LG(56,1400,360,I),[])],mus=(120,[45,41,48,43]))
 def mt(role,l,x=''): return TT(226,[('b',150,'Meet'),('s',146,'the team')])+BX(1030,96,role,N)+BX(1160,x or 92,l,C,'Cas',400)+SG()
 R['Meet the Team']=dict(sc=[('7806870',4,2.1,E1.format(.0,1.12,1.03),'',mt('Marketing','me.'),[]),('7308229',1.5,2.1,E1.format(.05,1.15,1.04),'',mt('Shipping','me, but with tape.'),[]),('me0940',4.2,2.2,NB,'crop=iw*0.54:ih*0.54:iw*0.32:ih*0.12',mt('Accounting','it’s in here somewhere.'),[]),
- ('me0948',2.4,2.3,NB,'',mt('HR','I’ve been written up. by me.'),[]),('me0938',.6,2.4,NB,'',mt('Intern','my kid. paid in snacks.'),[]),('me0959',0,2.4,NB,'setpts=1.6*PTS',mt('CEO','currently in a meeting.'),[])],mus=(120,[45,41,48,43]))
+ ('me0948',2.4,2.3,NB,'',mt('HR','I’ve been written up. by me.'),[]),('me0938',.6,2.4,NB,'',mt('Intern','also me. paid in martinis.'),[]),('me0959',0,2.4,NB,'setpts=1.6*PTS',mt('CEO','currently in a meeting.'),[])],mus=(120,[45,41,48,43]))
 def rc(L): return D(236,96,'My business,<br>by the numbers',c=I,w=860,ls=-2)+''.join(f'<div style="position:absolute;left:60px;top:{800+i*112}px;padding:4px 24px 14px;background:{"#fffdf8" if i%2 else N};color:{I};font:800 56px/1.35 \'Inter Tight\';letter-spacing:-1.6px;white-space:nowrap">{t}</div>' for i,t in enumerate(L))+LG(56,1400,360,I)
 RL=['Posts planned: 365','Posts posted: 11','“Quick” trips to Target: 94','Times I got “one thing”: 0','Iced coffees: don’t.']
 bb=bal('2026',60,520,620,'pink',.0,7,.06)
@@ -150,7 +150,7 @@ TR('Hours','39195449',.2,[b_('Customers love',108),s_('to read.',124)],0,y0=530,
 TR('Numbers','31647305',.2,[b_('2026, reviewed',108),s_('by me, the staff',108)],['business plans made: 14','business plans followed: 0','naps: classified'])
 TR('Heres','36775800',.1,[s_('this year',124),b_('we are:',130)],['charging what it’s worth.','eating lunch sitting down.','posting the blurry one.'],y0=600)
 TR('Bio','25798542',.1,[b_('Your bio has',118),s_('three jobs.',124)],['say what you sell.','say who it’s for.','say how to get it.','“vibes” is not a product.'],y0=890,gap=118,sz=84,slow=1.7)
-TR('Schedule','32543608',.2,[s_('the best time to post,',100),b_('according to me',104)],['Mon: after coffee','Tue: after lunch','Wed: after this show','Thu: after bedtime','Fri: next week'],y0=560,gap=122,sz=88)
+TR('Schedule','32543608',.2,[s_('the best time to post,',100),b_('according to me',104)],['Mon: after coffee','Tue: after lunch','Wed: after this show','Thu: after martinis','Fri: next week'],y0=560,gap=122,sz=88)
 TR('No Face','18007710',.2,[b_('Hate being',124),s_('on camera?',128)],['film your hands.','film the mess.','film the finished thing.','go eat a taco.'],y0=880,gap=118,sz=88)
 TR('Instead','me0941',.2,[b_('My house is',124),s_('spotless.',134)],['because I had','a post due.'],y0=1080)
 TR('Less','40047437',.2,[s_('instead of',110),b_('“Happy Friday!”',112)],['post what sold out first.','post what almost got tossed.','post what you’d order.'],y0=560,slow=1.3)
