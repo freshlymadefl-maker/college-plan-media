@@ -2,13 +2,17 @@
 Owner: Lauren. Goal: GROW this page (followers, sends, saves) and build her name. Audience: small business owners anywhere (bakeries, boutiques, salons, makers), mostly women, many of them moms, but NEVER talk to them as moms (see The girl below). Not marketers, not "make money online" people.
 Metricool brandId/blogId **9447947** only, America/New_York, Instagram + Facebook, 11:00 AM.
 
-## The girl (Lauren, Dec 30 2026. This beats anything older)
-Lots of followers are moms. Don't talk to them as moms. On this page she feels like her old pre-kid self again: the trendy 25-year-old out with her friends, only more mature, sophisticated and confident. Slay all day, cheetah print, disco balls, extra dirty martini, truffle fries. Edgy. Slightly scandalous, never inappropriate.
-- NO kids, whining, bedtime, carpool, laundry, snacks for kids, tired-mom or mental-load jokes. No mom hashtags. (A joke about her own mother commenting is fine.)
-- YES: girls' night, group chat, heels, leopard, martinis, flirting, deposits, being a little hard to get, good restaurants, confidence. Wink, don't shock: nothing crude, no lingerie, no hangover jokes.
-- Still has to be about running or marketing a small business. Best mix = edgy line + a real tip ("Your Instagram should flirt a little", "Yes, I require a deposit").
-- BRIGHT. Leopard, heels and glam go on pink, orchid, cream or neon. She rejected a leopard heel on solid black (Dec 30). No plain black backgrounds.
-- Mix it up so it isn't cocktails every day.
+## How to take her suggestions (Lauren, Dec 30 2026. Read this first)
+A new suggestion gets ADDED TO THE MIX. It never replaces what we already have. Don't swing the whole page toward the newest idea or make every new post about it. When she says "use X", that means now and then.
+The main look stays: her color scheme, disco balls, sparkles, iridescent, party flash photos, food, coffee, funny shop-owner jokes.
+
+## Her vibe (Lauren, Dec 30 2026)
+She's a mom and so are many followers, but on this page she wants to feel like her old pre-kid self: trendy, out with her friends, more mature, sophisticated and confident. Fun, edgy, slightly scandalous, never inappropriate.
+- Don't talk to them as moms: no kids, whining, bedtime, carpool or tired-mom jokes, no mom hashtags. (A joke about her own mother commenting is fine.)
+- Edgy lines ("Your Instagram should flirt a little", "Yes, I require a deposit"): about 1 post a week. The rest is useful tips, play-with-it carousels and shop-owner jokes, as before.
+- Occasional extras, at most 1 post in 8 to 10 each: cheetah print, tortoiseshell. Martinis, heels and truffle fries are part of the mix, not the theme.
+- Bright. No plain black backgrounds. Nothing crude, no lingerie.
+- Still always about running or marketing a small business.
 
 ## Voice
 Funny friend who knows social media. Short, specific, self-aware. Jokes must be truly funny (a specific, true, slightly painful detail; punchline last). Useful posts must be usable today. "No camera needed" ideas are a signature. No client stories, no bragging, no invented results or income claims, no AI-tool talk as a theme.
