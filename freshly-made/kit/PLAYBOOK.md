@@ -21,6 +21,7 @@ Hooks: curiosity, recognition ("oh no, that's me"), a useful promise. NEVER fear
 ## Color + feel, tuned by Lauren Dec 30 2026 (use for everything new; don't redo posts she already approved)
 The model is "Your Instagram should flirt a little": clean words, clean plain background, and the PHOTO is the cool, edgy, textured part. Clean look, messy-fun content. Bright, never too dark.
 - Lighter trendy purple #DCC8F5 instead of the strong orchid. Citron highlighter yellow #E6FF5C (loves it). Dusty blue #A9C6D2 (don't forget it). Very light taupe #EDE6DC for plain backgrounds. Black for words. Blood orange #E8401C as a small accent, sometimes.
+- LOCKED: Lauren approved these exact shades on the Highlight covers. See kit/color-board.png and match it. Rough mix: white 24, taupe 18, citron 18, light purple 16, blue 12, black 8, blood orange 4. Pink comes from photos, not backgrounds or boxes.
 - Don't let the page drift to all purple and pink. Mix the colors across the week.
 
 ## Look (approved, keep it)
