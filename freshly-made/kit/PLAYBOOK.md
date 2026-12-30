@@ -52,3 +52,4 @@ instagram.com/metricool (Lauren asked): new posts about what is working, trends,
 
 ## Every cover has to make sense on its own (Lauren, Dec 30)
 The first Reel (fries + "Posted our hours") looked like a random restaurant ad on her grid. Before scheduling, look at each Reel cover cropped to 3:4 next to her other posts: a stranger should know in one second that this page is about running or marketing a small business. Food and drink clips only when the headline itself says business, shop, posting or Instagram. Pick a cover moment that shows the joke, not just the setup.
+Reel titles start at y 270 or lower: the grid crops everything above y 240.
