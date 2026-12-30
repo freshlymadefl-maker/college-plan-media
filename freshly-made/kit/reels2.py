@@ -75,11 +75,11 @@ def SG(x=60,y=1400,c=C,w=360): return f'<div style="position:absolute;filter:dro
 def TB(y,sz,t,bg='#FFF8EA',x=60): return ''.join(f'<div style="position:absolute;left:{x}px;top:{y+i*int(sz*1.27)}px;padding:0 20px {int(sz*.12)}px;background:{bg};color:{I};font:400 {sz}px/1.15 \'Abril Fatface\';letter-spacing:{-sz*.02:.1f}px;white-space:nowrap">{l}</div>' for i,l in enumerate(t.split('|')))
 NB=E1.format(-.01,1.12,1.08)
 R={}
-def me(l,y=1130): return TB(250,92,'Everything I did|instead of posting')+BX(y,112,l,N,'Ins',400)+SG()
+def me(l,y=1130): return TB(292,92,'Everything I did|instead of posting')+BX(y,112,l,N,'Ins',400)+SG()
 R['Instead of Posting']=dict(sc=[('me0927',.5,2.0,NB,'',me('“okay. going to post.”'),[]),('me0937',2.2,2.0,NB,'',me('fluffed the blankets.'),[]),('me0938',.6,2.0,NB,'',me('styled the fruit.'),[]),
  ('me0940',4.2,2.0,NB,'crop=iw*0.54:ih*0.54:iw*0.32:ih*0.12',me('did the junk drawer.'),[]),('me0948',2.4,2.0,NB,'',me('pillow chop. (crucial.)'),[]),('me0947',1.0,2.0,NB,'',me('checked on a plant.'),[]),('me0959',0,2.2,NB,'setpts=1.6*PTS',me('posting is so tiring.'),[])],mus=(120,[45,41,48,43]))
 IOP=R['Instead of Posting']
-def ps(t,l,bg): return D(240,140,'My posting<br>schedule',c=C,ex=SH,ls=-3)+BX(1020,118,t,N)+BX(1165,112,l,bg,'Cas',400)+SG()
+def ps(t,l,bg): return D(284,140,'My posting<br>schedule',c=C,ex=SH,ls=-3)+BX(1020,118,t,N)+BX(1165,112,l,bg,'Cas',400)+SG()
 R['My Posting Schedule']=dict(sc=[('13737095',4,2.0,E1.format(.0,1.2,1.05),'',ps('9:02 AM','today I’m posting.',C),[]),('me0929',0,2.0,NB,'',ps('10:30 AM','errands first.',O),[]),('7613582',2.6,2.0,E1.format(.05,1.15,1.04),'',ps('12:15 PM','okay, after lunch.',O),[]),
  ('3403283',2,2.0,E1.format(.06,1.15,1.05),'',ps('6:40 PM','right after this.','#FF7A6B'),[]),('me0941',5.4,2.0,NB,'',ps('11:58 PM','tomorrow.',O),[])],mus=(120,[45,41,48,43]))
 R['Recap']=dict(sc=[('13736698',2.4,7.5,E1.format(.03,1.2,1.03),'',D(240,112,'My 2026<br>business recap:',c=C,ex=SH)+BX(1270,92,'that’s it. that’s the recap.',N,'Cas',400)+SG(),bal('ICED',60,500,470,'pink',.0)+bal('COFFEE',60,725,800,'pink',.35,40))],mus=(118,[45,41,48,43]))
@@ -95,7 +95,7 @@ R={}
 R['Love Language']=dict(sc=[('35576553',.2,7.6,E1.format(.03,1.2,1.03),'setpts=1.55*PTS',D(250,92,'“What’s your<br>love language?”',c=K,x=40,w=920,ex=CT,ls=-2)+''.join(D(590+i*118,72,t,'Abril Fatface',c=C,x=40,w=920,ex=CT+SH,ls=-1) for i,t in enumerate(['a viral post','a double shot of espresso','a package I forgot about','a repeat customer','nobody needing a snack']))+SG(320,1395),[])],mus=(112,[41,43,45,48]))
 R['Heres to 2027']=dict(sc=[('8958038',.3,6.5,E1.format(.04,1.15,1.03),'',''.join(X(292+i*106,118,t,c='#FFF3A8',x=30,w=1020,ex=CT+SF) for i,t in enumerate(['HERE’S TO','A 2027 FULL OF','LONG LUNCHES','GOOD GOSSIP','& VIRAL POSTS']))+ST(130,205,80,'#FFF3A8',-10)+ST(830,235,58,'#FFF3A8',12)+ST(110,850,58,'#FFF3A8',8)+ST(790,870,88,'#FFF3A8',-8)+SG(360,1395),[])],mus=(120,[45,41,48,43]))
 R['Fries and a Plan']=dict(sc=[('4676469',22.3,6.5,E1.format(.03,1.12,1.03),'',D(270,122,'you don’t need<br>a 5 AM routine.',c=I,x=40,w=860,ls=-3)+D(545,122,'you need fries<br>and a plan.',c=C,x=40,w=900,ls=-3,ex=SF)+LG(56,1395,360,I),[])],mus=(114,[48,45,41,43]))
-def nf(n,l): return TB(250,96,'5 Reels to make|with no face')+BX(1010,120,n,N)+BX(1158,92,l,C,'Cas',400)+SG()
+def nf(n,l): return TB(292,96,'5 Reels to make|with no face')+BX(1010,120,n,N)+BX(1158,92,l,C,'Cas',400)+SG()
 R['No Face Needed']=dict(sc=[('7308229',1.0,2.2,E1.format(.06,1.15,1.04),'',nf('1','the tiny finishing touch'),[]),('7233781',5.5,2.2,E1.format(.0,1.15,1.05),'crop=iw*0.56:ih*0.56:iw*0.36:ih*0.44',nf('2','your hands, packing it up'),[]),('me0940',4.2,2.2,NB,'crop=iw*0.54:ih*0.54:iw*0.32:ih*0.12',nf('3','the mess behind it'),[]),
  ('13737095',4,2.2,E1.format(.03,1.2,1.05),'',nf('4','one slow, satisfying pour'),[]),('me0927',.3,2.2,NB,'',nf('5','your feet, walking in'),[])],mus=(118,[45,41,48,43]))
 def lm(l,m): 
@@ -117,21 +117,21 @@ Q=E1.format(.03,1.12,1.03)
 hd=TT(228,[('b',108,'Posted our hours'),('s',108,'on Instagram')])
 C1=[('Dana','what are your hours?',0)];C2=C1+[('My shop','9 to 5! 💛'.replace(' 💛',''),3)];C3=C2+[('Dana','so are you open at 9',0)];C4=C3+[('My shop','yes',3)];C5=C4+[('Greg','what are your hours',1)]
 R['What Are Your Hours']=dict(sc=[('4676469',18.5,1.9,Q,'',hd+CM(520,C1),[]),('4676469',20.4,1.7,Q,'',hd+CM(520,C2),[]),('4676469',22.1,1.9,Q,'',hd+CM(520,C3),[]),('4676469',24.0,1.3,Q,'',hd+CM(520,C4),[]),('4676469',25.3,2.6,Q,'',hd+CM(520,C5)+LG(56,1395,360,I),[])],mus=(114,[48,45,41,43]))
-h2=TT(228,[('b',108,'Small business'),('s',108,'comment section:')])
+h2=TT(274,[('b',108,'Small business'),('s',108,'comment section:')])
 M1=[('Mom','So proud of you!!!!',0)];M2=M1+[('Mom','How do I share this',0)];M3=M2+[('Mom','SHARE',0)];M4=M3+[('Aunt Linda','Happy birthday Kevin',1)];M5=M4+[('Mom','Linda call me',0)]
 W=E1.format(.03,1.15,1.03)
 R['Comment Section']=dict(sc=[('37210928',.2+0*1,1.7,W,'setpts=2*PTS',h2+CM(520,M1),[]),('37210928',1.05,1.7,W,'setpts=2*PTS',h2+CM(520,M2),[]),('37210928',1.9,1.6,W,'setpts=2*PTS',h2+CM(520,M3),[]),('37210928',2.7,2.0,W,'setpts=2*PTS',h2+CM(520,M4),[]),('37210928',3.7,2.6,W,'setpts=2*PTS',h2+CM(520,M5)+LG(56,1400,360,I),[])],mus=(120,[45,41,48,43]))
-def mt(role,l,x=''): return TT(226,[('b',150,'Meet'),('s',146,'the team')])+BX(1030,96,role,N)+BX(1160,x or 92,l,C,'Cas',400)+SG()
+def mt(role,l,x=''): return TT(274,[('b',150,'Meet'),('s',146,'the team')])+BX(1030,96,role,N)+BX(1160,x or 92,l,C,'Cas',400)+SG()
 R['Meet the Team']=dict(sc=[('7806870',4,2.1,E1.format(.0,1.12,1.03),'',mt('Marketing','me.'),[]),('7308229',1.5,2.1,E1.format(.05,1.15,1.04),'',mt('Shipping','me, but with tape.'),[]),('me0940',4.2,2.2,NB,'crop=iw*0.54:ih*0.54:iw*0.32:ih*0.12',mt('Accounting','it’s in here somewhere.'),[]),
  ('me0948',2.4,2.3,NB,'',mt('HR','I’ve been written up. by me.'),[]),('me0938',.6,2.4,NB,'',mt('Intern','also me. paid in martinis.'),[]),('me0959',0,2.4,NB,'setpts=1.6*PTS',mt('CEO','currently in a meeting.'),[])],mus=(120,[45,41,48,43]))
-def rc(L): return D(236,96,'My business,<br>by the numbers',c=I,w=860,ls=-2)+''.join(f'<div style="position:absolute;left:60px;top:{800+i*112}px;padding:4px 24px 14px;background:{"#fffdf8" if i%2 else N};color:{I};font:800 56px/1.35 \'Inter Tight\';letter-spacing:-1.6px;white-space:nowrap">{t}</div>' for i,t in enumerate(L))+LG(56,1400,360,I)
+def rc(L): return D(282,96,'My business,<br>by the numbers',c=I,w=860,ls=-2)+''.join(f'<div style="position:absolute;left:60px;top:{800+i*112}px;padding:4px 24px 14px;background:{"#fffdf8" if i%2 else N};color:{I};font:800 56px/1.35 \'Inter Tight\';letter-spacing:-1.6px;white-space:nowrap">{t}</div>' for i,t in enumerate(L))+LG(56,1400,360,I)
 RL=['Posts planned: 365','Posts posted: 11','“Quick” trips to Target: 94','Times I got “one thing”: 0','Iced coffees: don’t.']
 bb=bal('2026',60,520,620,'pink',.0,7,.06)
 R['By the Numbers']=dict(sc=[('35576553',.1,1.6,E1.format(.03,1.2,1.03),'setpts=2*PTS',rc(RL[:1]),bb)]+[('35576553',.15+.75*n,1.5 if n<4 else 2.8,E1.format(.03,1.2,1.03),'setpts=2*PTS',rc(RL[:n+1]),[(f,x,y,-9,j) for f,x,y,_,j in bb]) for n in range(1,5)],mus=(118,[45,41,48,43]))
-def bi(lab,bg,L,foot): return TB(236,96,'Fix your bio|in 60 seconds')+BX(560,80,lab,bg)+f'<div style="position:absolute;left:60px;top:672px;width:810px;padding:36px 40px 42px;background:#fffdf8;color:{I};font:600 56px/1.32 \'Inter Tight\';letter-spacing:-1.4px;box-shadow:0 8px 30px rgba(40,10,30,.18)">'+'<br>'.join(L)+'</div>'+(BX(1080,96,foot,N,'Cas',400) if foot else '')+LG(590,1285,340,I)
+def bi(lab,bg,L,foot): return TB(280,96,'Fix your bio|in 60 seconds')+BX(560,80,lab,bg)+f'<div style="position:absolute;left:60px;top:672px;width:810px;padding:36px 40px 42px;background:#fffdf8;color:{I};font:600 56px/1.32 \'Inter Tight\';letter-spacing:-1.4px;box-shadow:0 8px 30px rgba(40,10,30,.18)">'+'<br>'.join(L)+'</div>'+(BX(1080,96,foot,N,'Cas',400) if foot else '')+LG(590,1285,340,I)
 Z=E1.format(.0,1.15,1.03);m1=lambda t:f'<span style="background:{N}">{t}</span>'
 R['Fix Your Bio']=dict(sc=[('13172912',.3,2.8,Z,'',bi('Before','#FF7A6B',['Dreamer. Doer. Dog mom.','Living my best life','DM for inquiries'],'okay but what do you sell'),[]),('13172912',3.1,2.3,Z,'',bi('After',O,[m1('Custom cakes in Tampa')],'1. what + where'),[]),('13172912',5.4,2.3,Z,'',bi('After',O,['Custom cakes in Tampa',m1('Birthdays, weddings, Tuesdays')],'2. who it’s for'),[]),('13172912',7.2,3.2,Z,'',bi('After',O,['Custom cakes in Tampa','Birthdays, weddings, Tuesdays',m1('Order 2 weeks ahead. Tap below')],'3. how to buy it'),[])],mus=(108,[48,45,41,43]))
-def ro(*L): return TT(226,[('s',106,'the reality of owning'),('b',112,'a small business')])+''.join(BX(600+n*134,100,t,b,'Cas',400) for n,(t,b) in enumerate(L))+SG()
+def ro(*L): return TT(274,[('s',106,'the reality of owning'),('b',112,'a small business')])+''.join(BX(600+n*134,100,t,b,'Cas',400) for n,(t,b) in enumerate(L))+SG()
 Y=E1.format(.03,1.12,1.02);a=('I gave myself the day off.',C);b_=('I was denied.',N)
 R['Day Off']=dict(sc=[('38502131',2,1.9,Y,'',ro(),[]),('38502131',3.9,2.0,Y,'',ro(a),[]),('38502131',5.9,3.4,Y,'',ro(a,b_),[])],mus=(114,[48,45,41,43]))
 def gl(x): return TB(880,104,'Owning a business|is so glamorous.')+(BX(1190,92,'my mother thinks',N,'Cas',400)+BX(1294,92,'I’m between jobs.',N,'Cas',400) if x else '')+LG(56,1410,360,I)

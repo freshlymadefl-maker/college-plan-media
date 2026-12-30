@@ -74,5 +74,6 @@ with sync_playwright() as p:
     for k in want:
         n,h=W[k];g=b.new_page(viewport={'width':n*1080,'height':1350});open('tmp.html','w').write(f'<meta charset=utf-8><style>{css}body{{margin:0}}</style><div style="position:relative;width:{n*1080}px;height:1350px;overflow:hidden">{h}</div>')
         g.goto('file:///home/claude/fm/tmp.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(400)
+        __import__('safe').fix(g,range(n) if k in ('Strategy','Motivation') else (0,))
         for i in range(n): g.screenshot(path=f'out/{k.replace(" ","")}-{i+1}.png',clip=dict(x=i*1080,y=0,width=1080,height=1350))
         g.close()

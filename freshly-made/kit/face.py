@@ -42,4 +42,4 @@ D[0]=D[0][:-6]+ar()+'</div>' if False else D[0]
 with sync_playwright() as p:
     b=p.chromium.launch()
     for n,h,(w,hh) in [(f'Faceless-{i+1}',h,(1080,1350)) for i,h in enumerate(D)]:
-        g=b.new_page(viewport={'width':w,'height':hh});open('tmp.html','w').write(f'<meta charset=utf-8><style>{css}body{{margin:0}}</style>{h}');g.goto('file:///home/claude/fm/tmp.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(700);g.screenshot(path=f'out/{n}.png')
+        g=b.new_page(viewport={'width':w,'height':hh});open('tmp.html','w').write(f'<meta charset=utf-8><style>{css}body{{margin:0}}</style>{h}');g.goto('file:///home/claude/fm/tmp.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(700);__import__('safe').fix(g) if n.endswith('-1') else None;g.screenshot(path=f'out/{n}.png')

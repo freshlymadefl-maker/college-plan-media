@@ -1,4 +1,4 @@
-import json,re,sys,os
+import json,re,sys,os,safe
 from playwright.sync_api import sync_playwright
 from PIL import Image
 B={v:k for k,v in json.load(open('blobs.json')).items()};D=json.load(open('decks.json'))
@@ -18,6 +18,7 @@ with sync_playwright() as p:
             s=re.sub(r'/_blob/(\w+)',lambda m:f'file:///home/claude/fm/img/{B[m[1]]}.jpg',s)
             open('tmp.html','w').write(f'<meta charset=utf-8><style>{css}</style>{s}')
             g.goto('file:///home/claude/fm/tmp.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(250)
+            if i==0: safe.fix(g)
             n=f'out/{d}-{i+1}.png';g.screenshot(path=n);ims.append(Image.open(n).convert('RGB'))
         c=min(4,len(ims));r=-(-len(ims)//c);W,H=480,600
         sh=Image.new('RGB',(c*(W+10),r*(H+10)),'#888')
