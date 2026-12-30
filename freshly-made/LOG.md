@@ -1,0 +1,1 @@
+- 2026-12-30: nudged words off the grid edges on 16 scheduled photo covers (`2027-01-v4/`) and 8 Reels (`reels/*-v4.mp4`), same captions, times and audio. Heres to 2027, Less and More and So Glamorous were already clear. The live "3 things" and "10 minutes" posts can't be changed.
