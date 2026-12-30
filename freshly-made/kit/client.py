@@ -40,7 +40,7 @@ D={'Makeover':[
 'OneClient':[
 (LV,im('ph/33776446.jpg',0,0,1080,1350,'center 70%')+bx(92,90,112,'I have room for',W)+bx(92,220,138,'one new client.',N,'s')+LG(92,1236,340,W)+arw),
 (TP,bx(92,80,104,'What I’d take',W)+bx(92,200,112,'off your plate',LV,'s')+''.join(tick(410+k*146,a) for k,a in enumerate(['the ideas','the designs','the captions','the scheduling','the 11 PM panic']))+LG(92,1236,340,I)+ar),
-(N,bx(92,80,112,'It might be you if',W)+t2(92,290,900,60,'You own a small business.',900)+t2(92,400,880,60,'You’re great at it.',900)+t2(92,510,960,56,'Your last post says “Happy Fall.”',900,1.15)+sc(92,740,900,100,'DM me the word “seat.”')+t2(92,880,860,50,'I’ll ask you a few questions and tell you how it works. No sales pitch, no weird funnel.')+LG(92,1236,340,I))]}
+(N,bx(92,80,112,'It might be you if',W)+t2(92,290,900,60,'You own a small business.',900)+t2(92,400,880,60,'You’re great at it.',900)+t2(92,510,960,56,'Your last post says “Happy Fall.”',900,1.15)+sc(92,730,960,120,'DM me “martini.”')+t2(92,880,860,50,'I’ll ask you a few questions and tell you how it works. No sales pitch, no weird funnel.')+LG(92,1236,340,I))]}
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page(viewport={'width':1080,'height':1350})
     for d,L in D.items():
