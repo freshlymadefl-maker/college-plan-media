@@ -7,6 +7,7 @@ Lots of followers are moms. Don't talk to them as moms. On this page she feels l
 - NO kids, whining, bedtime, carpool, laundry, snacks for kids, tired-mom or mental-load jokes. No mom hashtags. (A joke about her own mother commenting is fine.)
 - YES: girls' night, group chat, heels, leopard, martinis, flirting, deposits, being a little hard to get, good restaurants, confidence. Wink, don't shock: nothing crude, no lingerie, no hangover jokes.
 - Still has to be about running or marketing a small business. Best mix = edgy line + a real tip ("Your Instagram should flirt a little", "Yes, I require a deposit").
+- BRIGHT. Leopard, heels and glam go on pink, orchid, cream or neon. She rejected a leopard heel on solid black (Dec 30). No plain black backgrounds.
 - Mix it up so it isn't cocktails every day.
 
 ## Voice
