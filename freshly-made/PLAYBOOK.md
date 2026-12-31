@@ -37,3 +37,6 @@
 ## The caption has to pay off the hook (Lauren, Dec 30 2026)
 - She loved the comeback trial but said if she opened the caption after that hook and found nothing informative, she'd be mad. If the hook promises help ("how to", "what to post", "5 ways"), the caption gives real steps, examples or fill-in-the-blank lines she could use today. Trials too. Funny posts can keep short funny captions.
 - Before scheduling, ask: if somebody only read the caption, did they learn something they can do?
+
+## Posting times (Lauren, Dec 30 2026)
+- Don't wait until 11 for the first post. For Dec 31 she asked for a morning, an afternoon and an evening post of whatever type: 8 AM, 1 PM, 6 PM. Asked her whether she wants this every day; until she says, other days keep their schedule.
