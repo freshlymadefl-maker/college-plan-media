@@ -175,18 +175,22 @@ def music(fn,dur,bpm,roots):
                 n=int(.3*SR);m.add(x,m.tone(m.note(r+iv+12),n)*m.env(n,d=.18)*.16,t+bt/2)
     x=np.tanh(x*.9);x*=.7/np.abs(x).max();f=int(.12*SR);x[-f:]*=np.linspace(1,0,f)
     w=wave.open(fn,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype('<i2').tobytes());w.close()
+# keep words off the top and left edge: everything moves in and down and shrinks a touch (full-width fades stay put)
+SF0=(50,90,.93);SF={'Heres to 2027':(34,40,.93)}
+SAFE="""([dx,dy,k])=>{for(const e of document.body.lastElementChild.children){const r=e.getBoundingClientRect();if(r.width>=1070)continue;const t=getComputedStyle(e).transform;const L=parseFloat(getComputedStyle(e).left)||0,T=parseFloat(getComputedStyle(e).top)||0;e.style.transformOrigin='0 0';e.style.transform=`translate(${56+dx+(L-56)*k-L}px,${226+dy+(T-226)*k-T}px) scale(${k})`+(t=='none'?'':' '+t)}}"""
 look='look' in sys.argv;want=[a for a in sys.argv[1:] if a!='look'] or list(R)
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page(viewport={'width':1080,'height':1920})
     for r in want:
         for i,x in enumerate(R[r]['sc']):
             open('reel/t.html','w').write(f'<meta charset=utf-8><style>{css}body{{background:transparent}}</style><div style="position:relative;width:1080px;height:1920px;overflow:hidden">{x[5]}</div>')
-            g.goto('file:///home/claude/fm/reel/t.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(250);g.screenshot(path=f'reel/{r}{i}.png',omit_background=True)
+            g.goto('file:///home/claude/fm/reel/t.html');g.evaluate('document.fonts.ready');g.wait_for_timeout(250);g.evaluate(SAFE,list(SF.get(r,SF0)));g.screenshot(path=f'reel/{r}{i}.png',omit_background=True)
 for r in want:
     sc=R[r]['sc'];fr=[]
     for i,(c,ss,d,eq,cr,_,bl) in enumerate(sc):
         f=f"[0:v]{cr+',' if cr else ''}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,{eq},noise=alls=4:allf=t,setpts=PTS-STARTPTS[v];[v][1:v]overlay=0:0[o0]";inp=[]
         for k,(fn,bx,by,t0,j) in enumerate(bl):
+            dx,dy,K=SF.get(r,SF0);w0,h0=Image.open(fn).size;im2=Image.open(fn).convert('RGBA').resize((int(w0*K),int(h0*K)));fn=f'reel/bl{k}.png';im2.save(fn);bx=int(56+dx+(bx-56)*K);by=int(226+dy+(by-226)*K)
             inp+=['-i',fn]
             f+=f";[o{k}][{k+2}:v]overlay=x={bx}:y='{by}+5*sin(2.0*t+{j*.5:.1f})+if(lt(t,{t0+.28:.2f}),1500*pow(max(0,({t0+.28:.2f}-t))/.28,2),0)':eval=frame[o{k+1}]"
         f+=f";[o{len(bl)}]format=yuv420p[z]"
