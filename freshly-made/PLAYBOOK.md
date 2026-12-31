@@ -32,3 +32,4 @@
 - APPROVED: about 2-3 a week, every Story needs a purpose, and assume nobody will reply. Three kinds: (1) quick fix worth a screenshot, saved to Tips; (2) before-and-after from a made-up shop, saved to Services; (3) funny ones that make somebody laugh or pass it on. Funny ones don't have to be saved to a Highlight. "New post" Stories that point to a new carousel are fine.
 - Don't write personal claims about Lauren into captions (she didn't know what "I'm a 5" meant). Keep captions easy to follow.
 - Never use the word "martini" in a Story prompt while the "martini" DM auto reply is on.
+- Lauren loves the workout / 10-second fix / Same salad Stories and said they could be posts too: a strong Story gets a feed version about a month later (new captions). "10-second fix" and "Same ___. Better caption." are now repeating series.

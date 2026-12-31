@@ -5,3 +5,4 @@
 - 2026-12-30: Lauren approved the "one new client" carousel: scheduled Sat Jan 30, 11 AM, IG + FB (makes the earlier "NOT scheduled" note out of date). Old "custom orders" FAQ auto reply turned OFF at her request; "martini" reply stays ON. If she signs a client before Jan 30, swap this post out.
 - 2026-12-30: all 24 upcoming Reels/trials re-rendered with words further in and down (`reels/*-v5*.mp4`); captions, times, audio unchanged. "Not calling you out" mirror carousel set for Sun Jan 3. First trial published 7 PM, trials work.
 - 2026-12-30: Stories set for Sat Jan 2 (workout, funny), Tue Jan 5 (name field fix, Tips), Thu Jan 7 (Caesar caption, Services), all 1 PM IG + FB.
+- 2026-12-30: feed versions of the three Stories (`2027-02/`) set for Wed Feb 3, Sat Feb 6, Tue Feb 9 at 11 AM IG + FB.
