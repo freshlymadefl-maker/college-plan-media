@@ -35,7 +35,7 @@ tick=lambda y,a:f'<div style="position:absolute;left:92px;top:{y}px;width:84px;h
 big=lambda y,sz,t:f'<div style="position:absolute;left:92px;top:{y}px;width:896px;font:900 {sz}px/1.12 \'Inter Tight\';letter-spacing:{-sz*.042:.1f}px;color:{I}">{t}</div>'
 hl=lambda t,c:f'<span style="display:inline-block;white-space:nowrap;margin-top:14px;font:italic 600 1.12em/1.05 \'Libre Caslon Condensed\';letter-spacing:-.018em;background:{c};padding:0 18px 8px 14px;margin-left:-14px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{t}</span>'
 D={'Mirror':[
-(TP,im('img/m_phone.jpg',0,0,1080,1350,'center')+bx(92,86,78,'I’m not calling you out,',W)+bx(92,1040,150,'but',N,'s')+LG(660,1240,330,I)),
+(TP,im('img/m_phone.jpg',0,0,1080,1350,'center')+f'<div style="position:absolute;left:262px;top:569px;width:140px;height:140px;border-radius:50%;background:{W};box-shadow:inset 0 0 14px rgba(90,60,20,.35)"><svg viewBox="0 0 100 100" width="140" height="140" fill="none" stroke="{I}" stroke-width="6" stroke-linecap="round"><path d="M36 34v12M64 34v12M28 60c10 16 34 16 44 0"/></svg></div>'+bx(92,86,78,'I’m not calling you out,',W)+bx(92,1040,150,'but',N,'s')+LG(660,1240,330,I)),
 (N,big(90,96,'You’ve been “getting back into posting”<br>'+hl('since Labor Day.',W))+im('img/v_disco.jpg',0,700,1080,650,'center 86%')+arw),
 (LV,big(90,96,'You rewrote the caption six times<br>'+hl('and posted version 1.',N))+im('ph/32459232.jpg',0,700,1080,650,'center 24%')+ar),
 (TP,big(90,88,'You’ll spend 40 minutes on a customer’s bow<br>'+hl('and 40 seconds telling<br>anyone you sell it.',LV))+im('img/m_pack.jpg',0,700,1080,650,'center')+ar),

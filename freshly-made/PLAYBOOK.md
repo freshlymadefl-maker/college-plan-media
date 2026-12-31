@@ -39,4 +39,11 @@
 - Before scheduling, ask: if somebody only read the caption, did they learn something they can do?
 
 ## Posting times (Lauren, Dec 30 2026)
-- Don't wait until 11 for the first post. For Dec 31 she asked for a morning, an afternoon and an evening post of whatever type: 8 AM, 1 PM, 6 PM. Asked her whether she wants this every day; until she says, other days keep their schedule.
+- She always posts early so a post has the most time to be seen. Main post at 8 AM ET every day.
+- If a day has more than one post, spread them out: morning, afternoon, evening (8 AM, 1 PM, 6 PM). She is NOT asking for three a day.
+- Trials 7 PM, Stories 1 PM.
+
+## Pins and her photo (Lauren, Dec 30 2026)
+- Replacing the three old pins: "Hi, I'm Lauren" (Jan 1), "What does a social media manager actually do?" (Jan 6), "3 things your content needs in 2027" (live).
+- Her face is fine on the intro post. Use ONLY the headshot from her Instagram (kit img m_lauren.jpg, `pins-2027/hilauren-1.jpg`). Never search her Canva by her name or open personal files there (license, W-9, resume, invoices).
+- Cover brand names in stock photos before scheduling.
