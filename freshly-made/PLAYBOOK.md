@@ -26,3 +26,8 @@
 ## Don't repeat photos (Lauren, Dec 30 2026)
 - Same stock photo or clip only once in about 30 days, covers and inside slides, feed, Reels, trials and Stories. Before making anything, look at what's scheduled and what went out in the last month. Get new photos when the folder runs thin.
 - Used a lot already, rest these: french fries table, iced coffee from above with sunglasses, disco ball hands, pink iced drink pour, gold heels, purple tinsel martini, pink coupes, silver heels and confetti.
+
+## Stories need a reason (Lauren, Dec 30 2026)
+- She loved how the martini vs. espresso martini Story looked but called it useless: nobody will reply. No more cute polls or "reply with your order" Stories.
+- PROPOSED purpose (waiting for her yes): every Story shows a visitor what she can do, and gets saved into a Highlight. If it isn't worth keeping in a Highlight, don't post it. No Story should need a reply to work. "New post" Stories that point to a new carousel are fine.
+- Never use the word "martini" in a Story prompt while the "martini" DM auto reply is on.
