@@ -11,3 +11,6 @@
 - 2026-12-30: all main posts Jan 1 to Feb 9 moved from 11 AM to 8 AM. New: Hi I'm Lauren (Jan 1, 1 PM), What does a SMM do (Jan 6, 8 AM); "New here?" fries carousel moved from Jan 6 to Feb 1. Phone logo covered on the Jan 3 cover.
 - 2026-12-30: "Hi, I'm Lauren" (Jan 1, 1 PM) and "What does a SMM do" (Jan 6, 8 AM) are DRAFTS until Lauren says yes. If she says no to the second one, Jan 6 needs a post.
 - 2026-12-30: Lauren OK'd "What does a SMM do" (Jan 6, 8 AM), now scheduled. "Hi, I'm Lauren" cover redone (hilauren-1b): no "I post for a living"; photo cropped above the arms because they are NOT her arms. Never show the arms in that photo. Still a DRAFT until she sees the new cover.
+- 2026-12-30: Lauren approved the new "Hi, I'm Lauren" cover; SCHEDULED Jan 1, 1 PM.
+- 2026-12-30: "What does a SMM do" v1 was too obvious ("people know this much"). Rebuilt as whatsmm-b1..b9 from her own Jan 2025 pinned post: form + call, plan, 90% done-for-you content, approval by comment, page management + auto replies, monthly check-in; each slide says what I do / what you do. No prices. DRAFT for Jan 6, 8 AM until she says yes.
+- RULE: posts about her services must show how it really works (steps, who does what), so someone who has no idea what she offers gets it. Use her own words and process, not general facts.
