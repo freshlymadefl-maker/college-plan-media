@@ -6,3 +6,4 @@
 - 2026-12-30: all 24 upcoming Reels/trials re-rendered with words further in and down (`reels/*-v5*.mp4`); captions, times, audio unchanged. "Not calling you out" mirror carousel set for Sun Jan 3. First trial published 7 PM, trials work.
 - 2026-12-30: Stories set for Sat Jan 2 (workout, funny), Tue Jan 5 (name field fix, Tips), Thu Jan 7 (Caesar caption, Services), all 1 PM IG + FB.
 - 2026-12-30: feed versions of the three Stories (`2027-02/`) set for Wed Feb 3, Sat Feb 6, Tue Feb 9 at 11 AM IG + FB.
+- 2026-12-30: rewrote captions with real advice: live comeback trial (edited on Instagram), trials Jan 5 bio, Jan 12 no face, Jan 19 Friday, and Reel Jan 12 no face.

@@ -33,3 +33,7 @@
 - Don't write personal claims about Lauren into captions (she didn't know what "I'm a 5" meant). Keep captions easy to follow.
 - Never use the word "martini" in a Story prompt while the "martini" DM auto reply is on.
 - Lauren loves the workout / 10-second fix / Same salad Stories and said they could be posts too: a strong Story gets a feed version about a month later (new captions). "10-second fix" and "Same ___. Better caption." are now repeating series.
+
+## The caption has to pay off the hook (Lauren, Dec 30 2026)
+- She loved the comeback trial but said if she opened the caption after that hook and found nothing informative, she'd be mad. If the hook promises help ("how to", "what to post", "5 ways"), the caption gives real steps, examples or fill-in-the-blank lines she could use today. Trials too. Funny posts can keep short funny captions.
+- Before scheduling, ask: if somebody only read the caption, did they learn something they can do?
