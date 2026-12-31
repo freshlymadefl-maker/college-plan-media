@@ -16,3 +16,8 @@
 - RULE: posts about her services must show how it really works (steps, who does what), so someone who has no idea what she offers gets it. Use her own words and process, not general facts.
 - 2026-12-30: SMM explainer slides 3-8 redone (whatsmm-c3..c8): taller photos, nothing chopped. Lesson: check that the subject of every inset photo is whole; no skinny photo strips. Still a DRAFT.
 - 2026-12-30: Lauren approved the SMM explainer; SCHEDULED Jan 6, 8 AM. After it posts she swaps the pins herself.
+- 2026-12-30: FREEBIE = "Let me roast your Instagram" (Lauren loves it). First 5 small businesses get: what's working, the one thing to fix first, a new bio to paste. Trial Reel Sun Jan 3, 7 PM (clip 9213505, marshmallows). Meta "Comment to message - Roast my Instagram" is ON (keyword roast, Messenger + Instagram).
+  - Monday checks: count ROAST comments and DMs, make sure the auto reply really fires on the trial, draft each roast for Lauren to okay. She sends them, or okays each one before it is sent. Tell her when 5 are taken.
+  - She wants it on the real page LATER, after the trial. The feed version needs a different clip and different words.
+  - After: "I roasted 5 Instagrams. Here's what they all got wrong." No names.
+  - Freebie rule: must be something people can't get by asking ChatGPT.
