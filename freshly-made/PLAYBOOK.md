@@ -29,5 +29,6 @@
 
 ## Stories need a reason (Lauren, Dec 30 2026)
 - She loved how the martini vs. espresso martini Story looked but called it useless: nobody will reply. No more cute polls or "reply with your order" Stories.
-- PROPOSED purpose (waiting for her yes): every Story shows a visitor what she can do, and gets saved into a Highlight. If it isn't worth keeping in a Highlight, don't post it. No Story should need a reply to work. "New post" Stories that point to a new carousel are fine.
+- APPROVED: about 2-3 a week, every Story needs a purpose, and assume nobody will reply. Three kinds: (1) quick fix worth a screenshot, saved to Tips; (2) before-and-after from a made-up shop, saved to Services; (3) funny ones that make somebody laugh or pass it on. Funny ones don't have to be saved to a Highlight. "New post" Stories that point to a new carousel are fine.
+- Don't write personal claims about Lauren into captions (she didn't know what "I'm a 5" meant). Keep captions easy to follow.
 - Never use the word "martini" in a Story prompt while the "martini" DM auto reply is on.
