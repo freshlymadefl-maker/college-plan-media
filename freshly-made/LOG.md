@@ -22,3 +22,4 @@
   - After: "I roasted 5 Instagrams. Here's what they all got wrong." No names.
   - Freebie rule: must be something people can't get by asking ChatGPT.
 - 2026-12-30: Roast trial last line is now "only 5 spots" (trial-roast-3). Lauren loves the auto message. She wants to write the actual roasts together.
+- 2026-12-30: Funny Story "January 1 to-do list" (photo 6429585, noodles in bed) scheduled Jan 1, 10 AM, Instagram + Facebook.
