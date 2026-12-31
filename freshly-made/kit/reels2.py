@@ -161,7 +161,7 @@ TR('Glamorous','6586070',.2,[b_('My family thinks',104),s_('I’m on my phone al
 TR('Shop','7308229',.05,[b_('Running a shop',112),s_('is mostly this:',116)],0,y0=530,first=1.5,last=2.4,bub=[('Me','We’re open 9 to 5!',3),('Dana','are you open',0),('Me','yes! 9 to 5!',3),('Dana','like today?',0),('Greg','what time do you close',1)])
 TR('Comeback','3403283',.2,[b_('How to come back',108),s_('to Instagram:',124)],['no apology.','no big announcement.','great shoes.'],y0=1010,gap=122,sz=92)
 TR('Translated','31421662',.1,[b_('Small business owner,',88),s_('translated:',124)],['“day off” (cuter chair)','“quick errand” (supply run)','“one last thing” (there are nine)','“almost done” (no she isn’t)'],y0=520,gap=126,sz=88,eq=(.05,1.15,1.03),slow=4.34)
-TR('Roast','9213505',14,[b_('Let me roast',124),s_('your Instagram.',134)],['nicely. mostly.','you get: what’s working,','what I’d fix first,','and a brand new bio.','comment ROAST. only 5 spots.'],y0=790,gap=116,sz=90,eq=(.05,1.18,1.03),slow=1.25,first=1.6,last=3.4)
+TR('Roast','9213505',14,[b_('Let me roast',124),s_('your Instagram.',134)],['nicely. mostly.','you get: what’s working,','what I’d fix first,','and a brand new bio.','comment ROAST. only 5 spots.'],y0=790,gap=109,sz=82,eq=(.05,1.18,1.03),slow=1.25,first=1.6,last=3.4)
 sp=iu.spec_from_file_location('m','/home/claude/college-plan-media/scripts/make_music.py');m=iu.module_from_spec(sp);sp.loader.exec_module(m);SR=m.SR
 def music(fn,dur,bpm,roots):
     bt=60/bpm;x=np.zeros(int(dur*SR));qn=int(math.ceil(dur/bt))
