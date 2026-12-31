@@ -19,3 +19,10 @@
 - Do it in OUR voice: funny, blunt, a little sarcastic. Not soft, not therapy talk, no "you're not lazy, you're exhausted." Tease the habit, never the person.
 - How: name one small, specific thing she really does (the exact time, the exact app, the exact excuse). If it could be about anybody, it's too vague.
 - Test before scheduling: would a shop owner send this to a friend and say "this is you"? Client rules still apply.
+
+## Reels and trials: where the words go (Lauren, Dec 30 2026)
+- She said the first trial's words were too close to the top and left edge. `kit/reels2.py` now moves everything in and down by itself (SF0): words start about x 106 and y 316 or lower. Don't go back to the old spots.
+
+## Don't repeat photos (Lauren, Dec 30 2026)
+- Same stock photo or clip only once in about 30 days, covers and inside slides, feed, Reels, trials and Stories. Before making anything, look at what's scheduled and what went out in the last month. Get new photos when the folder runs thin.
+- Used a lot already, rest these: french fries table, iced coffee from above with sunglasses, disco ball hands, pink iced drink pour, gold heels, purple tinsel martini, pink coupes, silver heels and confetti.
