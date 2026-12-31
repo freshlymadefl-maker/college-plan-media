@@ -35,7 +35,11 @@ tick=lambda y,a:f'<div style="position:absolute;left:92px;top:{y}px;width:84px;h
 hd=lambda y,sz,t:f'<div style="position:absolute;left:92px;top:{y}px;width:896px;font:900 {sz}px/1.06 \'Inter Tight\';letter-spacing:{-sz*.042:.1f}px;color:{I}">{t}</div>'
 def job(bg,n,head,me,you,ph,pos,chip=N):
     lab=lambda y,s,c:f'<div style="position:absolute;left:92px;top:{y}px;background:{c};color:{I};font:italic 600 60px/1.05 \'Libre Caslon Condensed\';padding:2px 22px 12px 18px;white-space:nowrap">{s}</div>'
-    return (bg,f'<div style="position:absolute;left:88px;top:76px;font:400 150px/1 \'Abril Fatface\';color:{I}">{n}</div>'+hd(236,88,head)+lab(372,'What I do',chip)+t2(92,462,896,47,me,600,1.27)+lab(700,'What you do',W)+t2(92,790,896,47,you,600,1.27)+im(ph,92,946,896,270,pos,'border-radius:34px')+LG(92,1254,320,I)+ar)
+    H=478
+    from PIL import Image as _I
+    w,h=_I.open(ph).size;z=pos.get('z',1);sw=896*z;k=sw/w
+    pic=f'<div style="position:absolute;left:92px;top:750px;width:896px;height:{H}px;border-radius:34px;overflow:hidden"><img src="{q(ph)}" style="position:absolute;width:{sw}px;left:{-pos.get("x",0)*sw}px;top:{-pos["y"]*h*k}px"></div>'
+    return (bg,f'<div style="position:absolute;right:92px;top:78px;font:400 130px/1 \'Abril Fatface\';color:{I}">{n}</div>'+hd(86,88,head)+lab(214,'What I do',chip)+t2(92,300,896,47,me,600,1.27)+lab(510,'What you do',W)+t2(92,596,896,47,you,600,1.27)+pic+LG(92,1262,320,I)+ar)
 D={'HiLauren':[
 (TP,im('img/m_lauren_crop.jpg',0,0,1080,1350,'center','filter:brightness(1.07)')+bx(92,1010,138,'Hi, I’m Lauren.',W)+bx(92,1168,96,'Nice to meet you.',N,'s')+arw),
 (LV,bx(92,90,104,'The short version',W)+''.join(sc(92,300+k*200,900,96,a)+t2(96,408+k*200,880,46,b_,600,1.2) for k,(a,b_) in enumerate([('Florida.','It’s hot. I’m fine.'),('10+ years at this.','Social media. I’ve seen things.'),('Iced coffee.','Year-round. See “Florida.”'),('Small businesses.','My favorite people to post about.')]))+LG(92,1246,320,I)+ar),
@@ -44,12 +48,12 @@ D={'HiLauren':[
 'WhatSMM':[
 (TP,im('ph/31012861.jpg',0,0,1080,1350,'center 80%')+bx(92,90,108,'What does a social',W)+bx(92,216,108,'media manager',W)+bx(92,342,138,'actually do?',N,'s')+LG(660,1240,320,W)),
 (LV,bx(92,90,104,'What people think',W)+sc(92,330,900,150,'posts a photo.')+sc(92,520,900,150,'goes to lunch.')+t2(92,800,880,58,'I mean, I do go to lunch.<br>But a few things happen first.',700)+LG(92,1246,320,I)+ar),
-job(TP,1,'I get to know you.','Send you a short form, then get on a call. Your brand, your customers, your goals, and what’s been driving you crazy.','A little homework. Send me your logo, your photos, and who’s on your team.','ph/10397367.jpg','center 42%'),
-job(BL,2,'I build your plan.','Map out what we’re posting and why, based on everything you told me on that call.','Read it over. Nothing gets made until you give it a thumbs-up.','ph/38993361.jpg','center 74%'),
-job(LV,3,'I make the posts.','Turn your photos and behind-the-scenes clips into a full calendar. It’s about 90% done for you.','The other 10%. Grab the quick in-the-moment stuff only you can get.','ph/36866901.jpg','center 45%'),
-job(TP,4,'You approve it.','Send you the whole schedule, photos and captions, before anything goes up.','Comment right on the post if you want a change. I fix it. You say yes.','ph/29177217.jpg','center 48%'),
-job(BL,5,'I run the page.','Post it all, answer comments and messages, and set up auto replies for the questions you get every day.','Run your business. Look at your phone for fun, if you remember how.','ph/14050805.jpg','center 38%'),
-job(LV,6,'We talk every month.','Show you your numbers in plain English. What worked, what didn’t, and what we’re changing.','Tell me what’s coming up, and what you want more of.','ph/12729603.jpg','center 42%'),
+job(TP,1,'I get to know you.','Send you a short form, then get on a call. Your brand, your customers, your goals, and what’s been driving you crazy.','A little homework. Send me your logo, your photos, and who’s on your team.','ph/10397367.jpg',{'y':.27}),
+job(BL,2,'I build your plan.','Map out what we’re posting and why, based on everything you told me on that call.','Read it over. Nothing gets made until you give it a thumbs-up.','ph/38993361.jpg',{'y':.565}),
+job(LV,3,'I make the posts.','Turn your photos and behind-the-scenes clips into a full calendar. It’s about 90% done for you.','The other 10%. Grab the quick in-the-moment stuff only you can get.','ph/36866901.jpg',{'y':.24}),
+job(TP,4,'You approve it.','Send you the whole schedule, photos and captions, before anything goes up.','Comment right on the post if you want a change. I fix it. You say yes.','ph/29177217.jpg',{'y':.24}),
+job(BL,5,'I run the page.','Post it all, answer comments and messages, and set up auto replies for the questions you get every day.','Run your business. Look at your phone for fun, if you remember how.','ph/14050805.jpg',{'y':.178}),
+job(LV,6,'We talk monthly.','Show you your numbers in plain English. What worked, what didn’t, and what we’re changing.','Tell me what’s coming up, and what you want more of.','ph/6983004.jpg',{'y':.09}),
 (N,bx(92,90,130,'And then, yes,',W)+bx(92,242,146,'lunch.',LV,'s')+t2(92,500,880,64,'Do it yourself? I show you how, right here.',800,1.2)+t2(92,700,880,64,'Rather have your evenings back? DM me “martini.”',800,1.2)+LG(92,1246,320,I))]}
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page(viewport={'width':1080,'height':1350})

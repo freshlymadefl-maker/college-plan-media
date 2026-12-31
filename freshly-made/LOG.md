@@ -14,3 +14,4 @@
 - 2026-12-30: Lauren approved the new "Hi, I'm Lauren" cover; SCHEDULED Jan 1, 1 PM.
 - 2026-12-30: "What does a SMM do" v1 was too obvious ("people know this much"). Rebuilt as whatsmm-b1..b9 from her own Jan 2025 pinned post: form + call, plan, 90% done-for-you content, approval by comment, page management + auto replies, monthly check-in; each slide says what I do / what you do. No prices. DRAFT for Jan 6, 8 AM until she says yes.
 - RULE: posts about her services must show how it really works (steps, who does what), so someone who has no idea what she offers gets it. Use her own words and process, not general facts.
+- 2026-12-30: SMM explainer slides 3-8 redone (whatsmm-c3..c8): taller photos, nothing chopped. Lesson: check that the subject of every inset photo is whole; no skinny photo strips. Still a DRAFT.
