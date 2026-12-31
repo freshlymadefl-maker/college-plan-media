@@ -21,3 +21,4 @@
   - She wants it on the real page LATER, after the trial. The feed version needs a different clip and different words.
   - After: "I roasted 5 Instagrams. Here's what they all got wrong." No names.
   - Freebie rule: must be something people can't get by asking ChatGPT.
+- 2026-12-30: Roast trial last line is now "only 5 spots" (trial-roast-2). Lauren loves the auto message. She wants to write the actual roasts together.
