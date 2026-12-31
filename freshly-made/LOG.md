@@ -10,3 +10,4 @@
 - 2026-12-30: Dec 31 set to three posts: By the Numbers Reel moved to 8 AM; "5 things to fix before midnight" carousel 1 PM; "next year. It's in 6 hours." 6 PM exactly (joke depends on the time). Trial at 7 PM unchanged.
 - 2026-12-30: all main posts Jan 1 to Feb 9 moved from 11 AM to 8 AM. New: Hi I'm Lauren (Jan 1, 1 PM), What does a SMM do (Jan 6, 8 AM); "New here?" fries carousel moved from Jan 6 to Feb 1. Phone logo covered on the Jan 3 cover.
 - 2026-12-30: "Hi, I'm Lauren" (Jan 1, 1 PM) and "What does a SMM do" (Jan 6, 8 AM) are DRAFTS until Lauren says yes. If she says no to the second one, Jan 6 needs a post.
+- 2026-12-30: Lauren OK'd "What does a SMM do" (Jan 6, 8 AM), now scheduled. "Hi, I'm Lauren" cover redone (hilauren-1b): no "I post for a living"; photo cropped above the arms because they are NOT her arms. Never show the arms in that photo. Still a DRAFT until she sees the new cover.

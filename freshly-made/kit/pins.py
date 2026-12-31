@@ -35,7 +35,7 @@ tick=lambda y,a:f'<div style="position:absolute;left:92px;top:{y}px;width:84px;h
 hd=lambda y,sz,t:f'<div style="position:absolute;left:92px;top:{y}px;width:896px;font:900 {sz}px/1.06 \'Inter Tight\';letter-spacing:{-sz*.042:.1f}px;color:{I}">{t}</div>'
 def job(bg,n,head,body,ph,pos): return (bg,f'<div style="position:absolute;left:88px;top:56px;font:400 210px/1 \'Abril Fatface\';color:{I}">{n}</div>'+hd(300,92,head)+t2(92,420,890,52,body,600,1.28)+im(ph,92,640,896,560,pos,'border-radius:34px')+LG(92,1246,320,I)+ar)
 D={'HiLauren':[
-(TP,im('img/m_lauren.jpg',0,0,1080,1350,'center','filter:brightness(1.07)')+bx(92,936,138,'Hi, I’m Lauren.',W)+bx(92,1094,104,'I post for a living.',N,'s')+arw),
+(TP,im('img/m_lauren_crop.jpg',0,0,1080,1350,'center','filter:brightness(1.07)')+bx(92,1010,138,'Hi, I’m Lauren.',W)+bx(92,1168,96,'Nice to meet you.',N,'s')+arw),
 (LV,bx(92,90,104,'The short version',W)+''.join(sc(92,300+k*200,900,96,a)+t2(96,408+k*200,880,46,b_,600,1.2) for k,(a,b_) in enumerate([('Florida.','It’s hot. I’m fine.'),('10+ years at this.','Social media. I’ve seen things.'),('Iced coffee.','Year-round. See “Florida.”'),('Small businesses.','My favorite people to post about.')]))+LG(92,1246,320,I)+ar),
 (TP,bx(92,90,104,'What you’ll',W)+bx(92,212,112,'get around here',N,'s')+''.join(tick(430+k*150,a) for k,a in enumerate(['10-second fixes','captions you can steal','jokes about all of it','no gatekeeping','a martini, occasionally']))+LG(92,1246,320,I)+ar),
 (N,bx(92,90,92,'Want to do it yourself?',W)+sc(92,240,900,92,'Great. Stay here.<br>I’ll tell you everything.')+bx(92,560,92,'Want to hand it over?',W)+sc(92,710,940,88,'Also great. It’s my job.')+t2(92,850,880,56,'DM me “martini” and tell me what you sell.',800)+LG(92,1246,320,I))],
