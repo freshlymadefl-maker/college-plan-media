@@ -9,3 +9,4 @@
 - 2026-12-30: rewrote captions with real advice: live comeback trial (edited on Instagram), trials Jan 5 bio, Jan 12 no face, Jan 19 Friday, and Reel Jan 12 no face.
 - 2026-12-30: Dec 31 set to three posts: By the Numbers Reel moved to 8 AM; "5 things to fix before midnight" carousel 1 PM; "next year. It's in 6 hours." 6 PM exactly (joke depends on the time). Trial at 7 PM unchanged.
 - 2026-12-30: all main posts Jan 1 to Feb 9 moved from 11 AM to 8 AM. New: Hi I'm Lauren (Jan 1, 1 PM), What does a SMM do (Jan 6, 8 AM); "New here?" fries carousel moved from Jan 6 to Feb 1. Phone logo covered on the Jan 3 cover.
+- 2026-12-30: "Hi, I'm Lauren" (Jan 1, 1 PM) and "What does a SMM do" (Jan 6, 8 AM) are DRAFTS until Lauren says yes. If she says no to the second one, Jan 6 needs a post.
