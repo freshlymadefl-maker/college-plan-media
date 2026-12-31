@@ -13,3 +13,9 @@
 - Give the good stuff away; the busy people hire her. Grow first, then services. She'd take ONE new client.
 - Never put a price on the page, in captions or in comments: her current clients follow her. Pricing goes in DMs that she sends.
 - Show how she thinks with made-up shops only (label them made-up). Nothing that sells her services is scheduled until she has seen it.
+
+## Mirrors (Lauren, Dec 30 2026; she saw it on @georgia.socials and thinks it's true)
+- A mirror is a line so accurate the reader feels caught. Add it to the mix; it doesn't replace hooks, tips or jokes.
+- Do it in OUR voice: funny, blunt, a little sarcastic. Not soft, not therapy talk, no "you're not lazy, you're exhausted." Tease the habit, never the person.
+- How: name one small, specific thing she really does (the exact time, the exact app, the exact excuse). If it could be about anybody, it's too vague.
+- Test before scheduling: would a shop owner send this to a friend and say "this is you"? Client rules still apply.
